@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d889f2da-8b7f-499d-b329-e8df3e09ac3e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 128,
+  "height": 128,
+  "platformSettings": {},
+  "subMetas": {
+    "Chess_Item_1": {
+      "ver": "1.0.6",
+      "uuid": "d98b915f-5019-4a9b-bbb1-beea895f9644",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d889f2da-8b7f-499d-b329-e8df3e09ac3e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 2.5,
+      "trimX": 18,
+      "trimY": 19,
+      "width": 92,
+      "height": 85,
+      "rawWidth": 128,
+      "rawHeight": 128,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

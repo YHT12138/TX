@@ -1,0 +1,47 @@
+{
+"skeleton": { "hash": "xwIKBc1JhaXZGMYaBX3SoEKUdtQ", "spine": "3.8.99", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "zj1", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/zhanji_hit_00000", "bone": "zj1" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/zhanji_hit_00000": {
+				"images/zhanji_hit_00000": { "width": 560, "height": 360 },
+				"images/zhanji_hit_00002": { "width": 560, "height": 360 },
+				"images/zhanji_hit_00004": { "width": 560, "height": 360 },
+				"images/zhanji_hit_00006": { "width": 560, "height": 360 },
+				"images/zhanji_hit_00008": { "width": 560, "height": 360 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_general_skill_02": {
+		"slots": {
+			"images/zhanji_hit_00000": {
+				"attachment": [
+					{ "name": "images/zhanji_hit_00000" },
+					{ "time": 0.0667, "name": "images/zhanji_hit_00002" },
+					{ "time": 0.1333, "name": "images/zhanji_hit_00004" },
+					{ "time": 0.2, "name": "images/zhanji_hit_00006" },
+					{ "time": 0.2667, "name": "images/zhanji_hit_00008" },
+					{ "time": 0.3333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"zj1": {
+				"rotate": [
+					{ "angle": 35 }
+				]
+			}
+		}
+	}
+}
+}

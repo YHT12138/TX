@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d2983ecf-fedc-4c24-8104-f0124def84a2",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 2048,
+  "height": 2048,
+  "platformSettings": {},
+  "subMetas": {
+    "common_yuji_skill_01_5": {
+      "ver": "1.0.6",
+      "uuid": "c4ab6d89-6b05-4da1-b047-7bd1177adceb",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d2983ecf-fedc-4c24-8104-f0124def84a2",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 123,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 2044,
+      "height": 1798,
+      "rawWidth": 2048,
+      "rawHeight": 2048,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

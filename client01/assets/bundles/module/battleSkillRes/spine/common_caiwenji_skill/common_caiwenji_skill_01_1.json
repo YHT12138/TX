@@ -1,0 +1,40 @@
+{
+"skeleton": { "hash": "k1qDcvAggvEvHm8ttpMweAot1bk", "spine": "3.8.99", "images": "./images/", "audio": "D:/工作/楚汉/诸葛" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 4, "scaleY": 4 }
+],
+"slots": [
+	{ "name": "effect/zgl_zd_00000", "bone": "gongji_zidan" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/zgl_zd_00000": {
+				"effect/zgl_zd_00000": { "y": 0.5, "width": 264, "height": 101 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_caiwenji_skill_01_1": {
+		"slots": {
+			"effect/zgl_zd_00000": {
+				"attachment": [
+					{ "name": "effect/zgl_zd_00000" }
+				]
+			}
+		},
+		"bones": {
+			"gongji_zidan": {
+				"translate": [
+					{ "x": -274.89 }
+				]
+			}
+		}
+	}
+}
+}

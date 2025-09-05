@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "e5e61e38-cfb0-4488-ac4a-efda05512033",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 1024,
+  "platformSettings": {},
+  "subMetas": {
+    "common_diaochan_skill_02_1": {
+      "ver": "1.0.6",
+      "uuid": "5608ca50-ba34-4d3e-b96b-3f2b722d68a9",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "e5e61e38-cfb0-4488-ac4a-efda05512033",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -20,
+      "offsetY": -25,
+      "trimX": 2,
+      "trimY": 92,
+      "width": 980,
+      "height": 890,
+      "rawWidth": 1024,
+      "rawHeight": 1024,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

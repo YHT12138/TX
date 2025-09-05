@@ -1,0 +1,41 @@
+
+common_gmen.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gm01
+  rotate: true
+  xy: 139, 118
+  size: 137, 15
+  orig: 137, 15
+  offset: 0, 0
+  index: -1
+gm02
+  rotate: false
+  xy: 91, 46
+  size: 43, 94
+  orig: 43, 94
+  offset: 0, 0
+  index: -1
+gm03
+  rotate: true
+  xy: 1, 1
+  size: 44, 94
+  orig: 44, 94
+  offset: 0, 0
+  index: -1
+gm06
+  rotate: false
+  xy: 1, 46
+  size: 89, 94
+  orig: 89, 95
+  offset: 0, 1
+  index: -1
+gm07
+  rotate: false
+  xy: 1, 141
+  size: 137, 114
+  orig: 137, 114
+  offset: 0, 0
+  index: -1

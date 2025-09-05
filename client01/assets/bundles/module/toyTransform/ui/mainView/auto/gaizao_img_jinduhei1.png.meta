@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d2d009c8-80bb-42aa-b374-f6c055df1774",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 120,
+  "height": 22,
+  "platformSettings": {},
+  "subMetas": {
+    "gaizao_img_jinduhei1": {
+      "ver": "1.0.6",
+      "uuid": "8c9143d4-c5dd-44b7-8d2e-2f6f4b198caa",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d2d009c8-80bb-42aa-b374-f6c055df1774",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 120,
+      "height": 22,
+      "rawWidth": 120,
+      "rawHeight": 22,
+      "borderTop": 4,
+      "borderBottom": 4,
+      "borderLeft": 11,
+      "borderRight": 12,
+      "subMetas": {}
+    }
+  }
+}

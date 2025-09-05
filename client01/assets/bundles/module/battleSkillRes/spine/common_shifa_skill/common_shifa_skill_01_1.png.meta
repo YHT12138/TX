@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "336bdbaa-9e6c-4903-b809-80a6e5e6be8b",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_shifa_skill_01_1": {
+      "ver": "1.0.6",
+      "uuid": "9e3e2f6b-1b91-4352-8019-7ddcb3cceb03",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "336bdbaa-9e6c-4903-b809-80a6e5e6be8b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -25,
+      "offsetY": 15,
+      "trimX": 2,
+      "trimY": 22,
+      "width": 458,
+      "height": 438,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

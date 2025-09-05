@@ -1,0 +1,46 @@
+{
+"skeleton": { "hash": "WoMPO4JsINxycFtbzYduFQTaB8A", "spine": "3.8.99", "images": "../3个通用受击特效/法术被击/", "audio": "E:/qtal/1/4.10版本角色提交/3个通用受击特效/法术被击" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "fs1", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/fashu_hit_00000", "bone": "fs1" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/fashu_hit_00000": {
+				"images/fashu_hit_00000": { "width": 600, "height": 600 },
+				"images/fashu_hit_00002": { "width": 600, "height": 600 },
+				"images/fashu_hit_00004": { "width": 600, "height": 600 },
+				"images/fashu_hit_00006": { "width": 600, "height": 600 },
+				"images/fashu_hit_00008": { "width": 600, "height": 600 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_wangzhaojun_skill_01_4": {
+		"slots": {
+			"images/fashu_hit_00000": {
+				"color": [
+					{ "color": "ffed34ff" },
+					{ "time": 0.1, "color": "ffffffff" },
+					{ "time": 0.2333, "color": "ff3a3aff" },
+					{ "time": 0.3333, "color": "ffed34ff" }
+				],
+				"attachment": [
+					{ "name": "images/fashu_hit_00000" },
+					{ "time": 0.0667, "name": "images/fashu_hit_00002" },
+					{ "time": 0.1333, "name": "images/fashu_hit_00004" },
+					{ "time": 0.2, "name": "images/fashu_hit_00006" },
+					{ "time": 0.2667, "name": "images/fashu_hit_00008" },
+					{ "time": 0.3333, "name": null }
+				]
+			}
+		}
+	}
+}
+}

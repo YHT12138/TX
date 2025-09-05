@@ -1,0 +1,27 @@
+{
+  "__type__": "cc.Material",
+  "_name": "battle-spine-role",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "8c5e267d-5dcc-49e8-bb4b-49a0e121ac6d"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {
+        "USE_TINT": false
+      },
+      "props": {
+        "shine_color": {
+          "__type__": "cc.Color",
+          "r": 255,
+          "g": 179,
+          "b": 0,
+          "a": 255
+        },
+        "shine_strength": 0
+      }
+    }
+  }
+}

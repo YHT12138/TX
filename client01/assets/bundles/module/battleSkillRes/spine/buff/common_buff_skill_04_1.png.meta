@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "7ec88009-9bd3-408f-81f5-ac6c015e7c0d",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 2048,
+  "platformSettings": {},
+  "subMetas": {
+    "common_buff_skill_04_1": {
+      "ver": "1.0.6",
+      "uuid": "7f94dfe2-19c8-4108-b174-66d3e5ad6810",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "7ec88009-9bd3-408f-81f5-ac6c015e7c0d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -126.5,
+      "offsetY": 5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 767,
+      "height": 2034,
+      "rawWidth": 1024,
+      "rawHeight": 2048,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

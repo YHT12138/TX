@@ -1,0 +1,89 @@
+{
+"skeleton": { "hash": "hYs6ZNHYHroQcVMLK/cM/DPlUVQ", "spine": "3.8.99", "images": "./images/", "audio": "F:/工作/项目3立绘/楚汉战斗/制作/关羽" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_xuli", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_fashe", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_hit", "parent": "jineng", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/hz_gj_zd_00000", "bone": "gongji_zidan" },
+	{ "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00000", "bone": "jineng_hit" },
+	{ "name": "effect/jineng/hz_jn_s/hz_jn_s_00000", "bone": "jineng_fashe" },
+	{ "name": "effect/jineng/hz_jn_xl/hz_jn_xl_00000", "bone": "jineng_xuli" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/hz_gj_zd_00000": {
+				"effect/gongji/hz_gj_zd_00000": { "width": 558, "height": 116 }
+			},
+			"effect/jineng/hz_jn_hit/hz_jn_hit_00000": {
+				"effect/jineng/hz_jn_hit/hz_jn_hit_00000": { "width": 1100, "height": 1100 },
+				"effect/jineng/hz_jn_hit/hz_jn_hit_00002": { "width": 1100, "height": 1100 },
+				"effect/jineng/hz_jn_hit/hz_jn_hit_00004": { "width": 1100, "height": 1100 },
+				"effect/jineng/hz_jn_hit/hz_jn_hit_00006": { "width": 1100, "height": 1100 },
+				"effect/jineng/hz_jn_hit/hz_jn_hit_00008": { "width": 1100, "height": 1100 },
+				"effect/jineng/hz_jn_hit/hz_jn_hit_00010": { "width": 1100, "height": 1100 }
+			},
+			"effect/jineng/hz_jn_s/hz_jn_s_00000": {
+				"effect/jineng/hz_jn_s/hz_jn_s_00000": { "width": 802, "height": 686 },
+				"effect/jineng/hz_jn_s/hz_jn_s_00002": { "width": 802, "height": 686 },
+				"effect/jineng/hz_jn_s/hz_jn_s_00004": { "width": 802, "height": 686 },
+				"effect/jineng/hz_jn_s/hz_jn_s_00006": { "width": 802, "height": 686 },
+				"effect/jineng/hz_jn_s/hz_jn_s_00008": { "width": 802, "height": 686 }
+			},
+			"effect/jineng/hz_jn_xl/hz_jn_xl_00000": {
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00000": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00002": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00004": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00006": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00008": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00010": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00012": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00014": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00016": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00018": { "width": 1000, "height": 1000 },
+				"effect/jineng/hz_jn_xl/hz_jn_xl_00020": { "width": 1000, "height": 1000 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_huangzhon_skill_01_3": {
+		"slots": {
+			"effect/jineng/hz_jn_hit/hz_jn_hit_00000": {
+				"attachment": [
+					{ "time": 0.1667, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00000" },
+					{ "time": 0.2333, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00002" },
+					{ "time": 0.3, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00004" },
+					{ "time": 0.3667, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00006" },
+					{ "time": 0.4333, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00008" },
+					{ "time": 0.5, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00010" },
+					{ "time": 0.5667, "name": null }
+				]
+			}
+		}
+	},
+	"common_huangzhon_skill_01_4": {
+		"slots": {
+			"effect/jineng/hz_jn_hit/hz_jn_hit_00000": {
+				"attachment": [
+					{ "time": 0.1667, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00000" },
+					{ "time": 0.2333, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00002" },
+					{ "time": 0.3, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00004" },
+					{ "time": 0.3667, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00006" },
+					{ "time": 0.4333, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00008" },
+					{ "time": 0.5, "name": "effect/jineng/hz_jn_hit/hz_jn_hit_00010" },
+					{ "time": 0.5667, "name": null }
+				]
+			}
+		}
+	}
+}
+}

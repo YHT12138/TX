@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "45e40b12-1761-48d0-bc97-9fd124b7aa36",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "ui_bosslaixi_2_01": {
+      "ver": "1.0.6",
+      "uuid": "39c9e0ef-ce6b-405b-9fe1-1f79936ceefa",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "45e40b12-1761-48d0-bc97-9fd124b7aa36",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -3.5,
+      "offsetY": -115,
+      "trimX": 2,
+      "trimY": 239,
+      "width": 501,
+      "height": 264,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

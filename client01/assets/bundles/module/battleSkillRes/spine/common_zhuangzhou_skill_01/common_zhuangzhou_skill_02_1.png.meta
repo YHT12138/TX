@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "d9c61c93-6f6b-4536-922d-9c17886b9efd",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_zhuangzhou_skill_02_1": {
+      "ver": "1.0.6",
+      "uuid": "ed662d0c-be3b-4ce5-bd13-b86602bf4847",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "d9c61c93-6f6b-4536-922d-9c17886b9efd",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -39,
+      "trimX": 2,
+      "trimY": 80,
+      "width": 508,
+      "height": 430,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

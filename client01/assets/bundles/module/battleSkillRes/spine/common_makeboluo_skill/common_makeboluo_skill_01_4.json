@@ -1,0 +1,67 @@
+{
+"skeleton": { "hash": "dylfZHr+ZQd7F31edH+VakVJGLY", "spine": "3.8.99", "images": "./images/", "audio": "F:/工作/不明项目10/战斗/严颜/images" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_hit", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_dg", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "gongji_ci", "parent": "gongji", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/yy_gj_c_00018", "bone": "gongji_ci" },
+	{ "name": "effect/jineng/yy_jn_dg/yy_jn_dg_00026", "bone": "jineng_dg" },
+	{ "name": "effect/jineng/yy_jn_hit/yy_jn_hit_00000", "bone": "jineng_hit" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/yy_gj_c_00018": {
+				"effect/gongji/yy_gj_c_00018": { "width": 838, "height": 296 },
+				"effect/gongji/yy_gj_c_00019": { "width": 838, "height": 296 },
+				"effect/gongji/yy_gj_c_00020": { "width": 838, "height": 296 },
+				"effect/gongji/yy_gj_c_00022": { "width": 838, "height": 296 },
+				"effect/gongji/yy_gj_c_00024": { "width": 838, "height": 296 }
+			},
+			"effect/jineng/yy_jn_dg/yy_jn_dg_00026": {
+				"effect/jineng/yy_jn_dg/yy_jn_dg_00026": { "width": 1214, "height": 926 },
+				"effect/jineng/yy_jn_dg/yy_jn_dg_00028": { "width": 1214, "height": 926 },
+				"effect/jineng/yy_jn_dg/yy_jn_dg_00030": { "width": 1214, "height": 926 },
+				"effect/jineng/yy_jn_dg/yy_jn_dg_00032": { "width": 1214, "height": 926 }
+			},
+			"effect/jineng/yy_jn_hit/yy_jn_hit_00000": {
+				"effect/jineng/yy_jn_hit/yy_jn_hit_00000": { "width": 680, "height": 680 },
+				"effect/jineng/yy_jn_hit/yy_jn_hit_00002": { "width": 680, "height": 680 },
+				"effect/jineng/yy_jn_hit/yy_jn_hit_00004": { "width": 680, "height": 680 },
+				"effect/jineng/yy_jn_hit/yy_jn_hit_00006": { "width": 680, "height": 680 },
+				"effect/jineng/yy_jn_hit/yy_jn_hit_00008": { "width": 680, "height": 680 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_makeboluo_skill_01_4": {
+		"slots": {
+			"effect/jineng/yy_jn_hit/yy_jn_hit_00000": {
+				"attachment": [
+					{ "name": "effect/jineng/yy_jn_hit/yy_jn_hit_00000" },
+					{ "time": 0.0667, "name": "effect/jineng/yy_jn_hit/yy_jn_hit_00002" },
+					{ "time": 0.1333, "name": "effect/jineng/yy_jn_hit/yy_jn_hit_00004" },
+					{ "time": 0.2, "name": "effect/jineng/yy_jn_hit/yy_jn_hit_00006" },
+					{ "time": 0.2667, "name": "effect/jineng/yy_jn_hit/yy_jn_hit_00008" },
+					{ "time": 0.3333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jineng_hit": {
+				"rotate": [
+					{ "angle": 25 }
+				]
+			}
+		}
+	}
+}
+}

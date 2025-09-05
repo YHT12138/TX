@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a385edcb-b3b2-4ab1-983d-436a1a196409",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 128,
+  "height": 1024,
+  "platformSettings": {},
+  "subMetas": {
+    "common_caiwenji_skill_01_2": {
+      "ver": "1.0.6",
+      "uuid": "e7f6a71d-6af7-4d45-8d7a-c40d137e906c",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a385edcb-b3b2-4ab1-983d-436a1a196409",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -13,
+      "offsetY": 57.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 98,
+      "height": 905,
+      "rawWidth": 128,
+      "rawHeight": 1024,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

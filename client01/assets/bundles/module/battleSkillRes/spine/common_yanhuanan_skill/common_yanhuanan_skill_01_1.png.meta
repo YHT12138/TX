@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "bcd9fefa-50e9-440a-af4a-229648d8370b",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_yanhuanan_skill_01_1": {
+      "ver": "1.0.6",
+      "uuid": "a0aaa227-b116-4f51-a9a3-aec9b2c1943d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "bcd9fefa-50e9-440a-af4a-229648d8370b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -36.5,
+      "offsetY": -23,
+      "trimX": 2,
+      "trimY": 121,
+      "width": 435,
+      "height": 316,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+"skeleton": {
+	"hash": "Pl9dsj8GUpN3Gt2rOxkI2+RZu2g",
+	"spine": "3.8.99",
+	"x": -244.46,
+	"y": -56.95,
+	"width": 424.11,
+	"height": 755.75,
+	"images": "./images/",
+	"audio": "F:/工作/不明项目10/战斗/王昭君/images"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/wzj_gj_zd_00000", "bone": "gongji_zidan" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/wzj_gj_zd_00000": {
+				"effect/gongji/wzj_gj_zd_00000": { "width": 396, "height": 424 },
+				"effect/gongji/wzj_gj_zd_00002": { "width": 396, "height": 424 },
+				"effect/gongji/wzj_gj_zd_00004": { "width": 396, "height": 424 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_wangzhaojun_skill_01_1": {
+		"slots": {
+			"effect/gongji/wzj_gj_zd_00000": {
+				"attachment": [
+					{ "name": "effect/gongji/wzj_gj_zd_00000" },
+					{ "time": 0.0667, "name": "effect/gongji/wzj_gj_zd_00002" },
+					{ "time": 0.1333, "name": "effect/gongji/wzj_gj_zd_00004" },
+					{ "time": 0.2, "name": "effect/gongji/wzj_gj_zd_00000" }
+				]
+			}
+		}
+	}
+}
+}

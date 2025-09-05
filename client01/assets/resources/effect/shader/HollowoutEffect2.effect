@@ -1,0 +1,105 @@
+
+
+
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: vs
+      frag: fs
+      blendState:
+        targets:
+        - blend: true
+      rasterizerState:
+        cullMode: none
+      properties:
+        # center1: {value:[0.5,0.5]}
+        # center2: {value:[0.3,0.4]}  
+        # center3: {value:[0.2,0.8]}  
+        # center4: {value:[0.7,0.1]}  
+
+        
+}%
+
+
+
+
+CCProgram vs %{
+  precision highp float;
+
+  #include <cc-global>
+
+  in vec3 a_position;
+  in vec2 a_uv0;
+  in vec4 a_color;
+
+  out vec2 v_uv0;
+  out vec4 v_color;
+
+  void main () {
+    gl_Position = cc_matViewProj * vec4(a_position, 1);
+    v_uv0 = a_uv0;
+    v_color = a_color;
+  }
+}%
+
+
+CCProgram fs %{
+  precision highp float;
+
+  in vec2 v_uv0;
+  in vec4 v_color;
+
+  uniform sampler2D texture;
+
+ 
+
+  uniform Properties { 
+    //预留5个位置
+    vec4 center1[10];
+   
+    
+  };
+
+
+  int IsNeedBlack(in vec2 useCent,in float w,in float h) {
+    if (useCent.x <= 0.001) {
+      return 0;
+    }
+    vec2 size = vec2 (720,1280);
+    float width1 = w / size.x;
+    float height1 = h / size.y;
+
+
+    float minX = useCent.x - (width1 / 2.0);
+    float maxX = useCent.x + (width1 / 2.0);
+    float minY = useCent.y - (height1 / 2.0);
+    float maxY = useCent.y + (height1 / 2.0);
+
+  
+
+    if (v_uv0.x >= minX && v_uv0.x <= maxX && v_uv0.y >= minY && v_uv0.y <= maxY) {
+        return 1;
+    }
+
+    return 0;
+  }
+
+  void main () {
+    vec4 color = v_color;
+    color *= texture(texture, v_uv0);
+    for(int i=0;i<10;i++){
+      vec4 onePos=center1[i];
+      vec2 pos=vec2(onePos.x,onePos.y);
+      int num=IsNeedBlack(pos,onePos.z,onePos.w);
+      if(num>=1){
+        discard;
+      }
+    }
+
+    color.a *= v_color.a;
+    gl_FragColor = color;
+  }
+}%
+
+
+

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "8addbb75-3ef4-4432-9746-40cdb8e7d389",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 2048,
+  "height": 2048,
+  "platformSettings": {},
+  "subMetas": {
+    "common_menshen_skill_01_22": {
+      "ver": "1.0.6",
+      "uuid": "4a21c410-bdee-4e10-83e4-64bd879ad9e9",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "8addbb75-3ef4-4432-9746-40cdb8e7d389",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -96,
+      "offsetY": 121.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 1852,
+      "height": 1801,
+      "rawWidth": 2048,
+      "rawHeight": 2048,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

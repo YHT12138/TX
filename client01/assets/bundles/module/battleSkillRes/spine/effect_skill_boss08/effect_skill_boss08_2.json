@@ -1,0 +1,299 @@
+{
+"skeleton": { "hash": "2SVHE9gAtsGG9ZRXeeSb4+85OXE", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗-青龙/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "jn_sd1", "parent": "effect", "x": 226.62, "y": 657.2 },
+	{ "name": "yun", "parent": "effect", "scaleX": 1.5, "scaleY": 1.5 },
+	{ "name": "jn_sd2", "parent": "effect", "x": -143.53, "y": 540.11, "scaleX": -1 },
+	{ "name": "jn_sd3", "parent": "effect", "x": 75.54, "y": 309.71 },
+	{ "name": "jn_sd4", "parent": "effect", "x": -207.73, "y": 188.85, "scaleX": -1.1, "scaleY": 1.1 },
+	{ "name": "jn_sd5", "parent": "effect", "x": 200.18, "y": 64.21, "scaleX": 1.2, "scaleY": 1.2 }
+],
+"slots": [
+	{ "name": "effect/ql_jn_yun/ql_jn_yun_00", "bone": "yun" },
+	{ "name": "effect/ql_jn_sd/ql_jn_sd_00", "bone": "jn_sd1" },
+	{ "name": "effect/ql_jn_sd/ql_jn_sd_0", "bone": "jn_sd2" },
+	{ "name": "effect/ql_jn_sd/ql_jn_sd_1", "bone": "jn_sd3" },
+	{ "name": "effect/ql_jn_sd/ql_jn_sd_2", "bone": "jn_sd4" },
+	{ "name": "effect/ql_jn_sd/ql_jn_sd_3", "bone": "jn_sd5" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/ql_jn_sd/ql_jn_sd_0": {
+				"effect/ql_jn_sd/ql_jn_sd_00": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_01": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_02": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_04": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_06": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_08": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_10": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_12": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_14": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_16": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_18": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_20": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_22": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_24": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_26": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_28": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_30": { "width": 998, "height": 1090 }
+			},
+			"effect/ql_jn_sd/ql_jn_sd_00": {
+				"effect/ql_jn_sd/ql_jn_sd_00": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_01": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_02": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_04": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_06": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_08": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_10": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_12": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_14": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_16": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_18": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_20": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_22": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_24": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_26": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_28": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_30": { "width": 998, "height": 1090 }
+			},
+			"effect/ql_jn_sd/ql_jn_sd_1": {
+				"effect/ql_jn_sd/ql_jn_sd_00": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_01": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_02": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_04": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_06": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_08": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_10": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_12": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_14": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_16": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_18": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_20": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_22": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_24": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_26": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_28": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_30": { "width": 998, "height": 1090 }
+			},
+			"effect/ql_jn_sd/ql_jn_sd_2": {
+				"effect/ql_jn_sd/ql_jn_sd_00": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_01": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_02": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_04": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_06": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_08": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_10": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_12": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_14": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_16": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_18": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_20": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_22": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_24": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_26": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_28": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_30": { "width": 998, "height": 1090 }
+			},
+			"effect/ql_jn_sd/ql_jn_sd_3": {
+				"effect/ql_jn_sd/ql_jn_sd_00": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_01": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_02": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_04": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_06": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_08": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_10": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_12": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_14": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_16": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_18": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_20": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_22": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_24": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_26": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_28": { "width": 998, "height": 1090 },
+				"effect/ql_jn_sd/ql_jn_sd_30": { "width": 998, "height": 1090 }
+			},
+			"effect/ql_jn_yun/ql_jn_yun_00": {
+				"effect/ql_jn_yun/ql_jn_yun_00": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_02": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_04": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_06": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_08": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_10": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_12": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_14": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_16": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_18": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_20": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_22": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_24": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_26": { "width": 1200, "height": 900 },
+				"effect/ql_jn_yun/ql_jn_yun_28": { "width": 1200, "height": 900 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss08_2": {
+		"slots": {
+			"effect/ql_jn_sd/ql_jn_sd_0": {
+				"attachment": [
+					{ "time": 0.8333, "name": "effect/ql_jn_sd/ql_jn_sd_00" },
+					{ "time": 0.8667, "name": "effect/ql_jn_sd/ql_jn_sd_01" },
+					{ "time": 0.9, "name": "effect/ql_jn_sd/ql_jn_sd_02" },
+					{ "time": 0.9667, "name": "effect/ql_jn_sd/ql_jn_sd_04" },
+					{ "time": 1.0333, "name": "effect/ql_jn_sd/ql_jn_sd_06" },
+					{ "time": 1.1, "name": "effect/ql_jn_sd/ql_jn_sd_08" },
+					{ "time": 1.1667, "name": "effect/ql_jn_sd/ql_jn_sd_10" },
+					{ "time": 1.2333, "name": "effect/ql_jn_sd/ql_jn_sd_12" },
+					{ "time": 1.3, "name": "effect/ql_jn_sd/ql_jn_sd_14" },
+					{ "time": 1.3667, "name": "effect/ql_jn_sd/ql_jn_sd_16" },
+					{ "time": 1.4333, "name": "effect/ql_jn_sd/ql_jn_sd_18" },
+					{ "time": 1.5, "name": "effect/ql_jn_sd/ql_jn_sd_20" },
+					{ "time": 1.5667, "name": "effect/ql_jn_sd/ql_jn_sd_22" },
+					{ "time": 1.6333, "name": "effect/ql_jn_sd/ql_jn_sd_24" },
+					{ "time": 1.7, "name": "effect/ql_jn_sd/ql_jn_sd_26" },
+					{ "time": 1.7667, "name": "effect/ql_jn_sd/ql_jn_sd_28" },
+					{ "time": 1.8333, "name": "effect/ql_jn_sd/ql_jn_sd_30" },
+					{ "time": 1.9, "name": null }
+				]
+			},
+			"effect/ql_jn_sd/ql_jn_sd_00": {
+				"attachment": [
+					{ "time": 0.7667, "name": "effect/ql_jn_sd/ql_jn_sd_00" },
+					{ "time": 0.8, "name": "effect/ql_jn_sd/ql_jn_sd_01" },
+					{ "time": 0.8333, "name": "effect/ql_jn_sd/ql_jn_sd_02" },
+					{ "time": 0.9, "name": "effect/ql_jn_sd/ql_jn_sd_04" },
+					{ "time": 0.9667, "name": "effect/ql_jn_sd/ql_jn_sd_06" },
+					{ "time": 1.0333, "name": "effect/ql_jn_sd/ql_jn_sd_08" },
+					{ "time": 1.1, "name": "effect/ql_jn_sd/ql_jn_sd_10" },
+					{ "time": 1.1667, "name": "effect/ql_jn_sd/ql_jn_sd_12" },
+					{ "time": 1.2333, "name": "effect/ql_jn_sd/ql_jn_sd_14" },
+					{ "time": 1.3, "name": "effect/ql_jn_sd/ql_jn_sd_16" },
+					{ "time": 1.3667, "name": "effect/ql_jn_sd/ql_jn_sd_18" },
+					{ "time": 1.4333, "name": "effect/ql_jn_sd/ql_jn_sd_20" },
+					{ "time": 1.5, "name": "effect/ql_jn_sd/ql_jn_sd_22" },
+					{ "time": 1.5667, "name": "effect/ql_jn_sd/ql_jn_sd_24" },
+					{ "time": 1.6333, "name": "effect/ql_jn_sd/ql_jn_sd_26" },
+					{ "time": 1.7, "name": "effect/ql_jn_sd/ql_jn_sd_28" },
+					{ "time": 1.7667, "name": "effect/ql_jn_sd/ql_jn_sd_30" },
+					{ "time": 1.8333, "name": null }
+				]
+			},
+			"effect/ql_jn_sd/ql_jn_sd_1": {
+				"attachment": [
+					{ "time": 0.7667, "name": "effect/ql_jn_sd/ql_jn_sd_00" },
+					{ "time": 0.8, "name": "effect/ql_jn_sd/ql_jn_sd_01" },
+					{ "time": 0.8333, "name": "effect/ql_jn_sd/ql_jn_sd_02" },
+					{ "time": 0.9, "name": "effect/ql_jn_sd/ql_jn_sd_04" },
+					{ "time": 0.9667, "name": "effect/ql_jn_sd/ql_jn_sd_06" },
+					{ "time": 1.0333, "name": "effect/ql_jn_sd/ql_jn_sd_08" },
+					{ "time": 1.1, "name": "effect/ql_jn_sd/ql_jn_sd_10" },
+					{ "time": 1.1667, "name": "effect/ql_jn_sd/ql_jn_sd_12" },
+					{ "time": 1.2333, "name": "effect/ql_jn_sd/ql_jn_sd_14" },
+					{ "time": 1.3, "name": "effect/ql_jn_sd/ql_jn_sd_16" },
+					{ "time": 1.3667, "name": "effect/ql_jn_sd/ql_jn_sd_18" },
+					{ "time": 1.4333, "name": "effect/ql_jn_sd/ql_jn_sd_20" },
+					{ "time": 1.5, "name": "effect/ql_jn_sd/ql_jn_sd_22" },
+					{ "time": 1.5667, "name": "effect/ql_jn_sd/ql_jn_sd_24" },
+					{ "time": 1.6333, "name": "effect/ql_jn_sd/ql_jn_sd_26" },
+					{ "time": 1.7, "name": "effect/ql_jn_sd/ql_jn_sd_28" },
+					{ "time": 1.7667, "name": "effect/ql_jn_sd/ql_jn_sd_30" },
+					{ "time": 1.8333, "name": null }
+				]
+			},
+			"effect/ql_jn_sd/ql_jn_sd_2": {
+				"attachment": [
+					{ "time": 0.8333, "name": "effect/ql_jn_sd/ql_jn_sd_00" },
+					{ "time": 0.8667, "name": "effect/ql_jn_sd/ql_jn_sd_01" },
+					{ "time": 0.9, "name": "effect/ql_jn_sd/ql_jn_sd_02" },
+					{ "time": 0.9667, "name": "effect/ql_jn_sd/ql_jn_sd_04" },
+					{ "time": 1.0333, "name": "effect/ql_jn_sd/ql_jn_sd_06" },
+					{ "time": 1.1, "name": "effect/ql_jn_sd/ql_jn_sd_08" },
+					{ "time": 1.1667, "name": "effect/ql_jn_sd/ql_jn_sd_10" },
+					{ "time": 1.2333, "name": "effect/ql_jn_sd/ql_jn_sd_12" },
+					{ "time": 1.3, "name": "effect/ql_jn_sd/ql_jn_sd_14" },
+					{ "time": 1.3667, "name": "effect/ql_jn_sd/ql_jn_sd_16" },
+					{ "time": 1.4333, "name": "effect/ql_jn_sd/ql_jn_sd_18" },
+					{ "time": 1.5, "name": "effect/ql_jn_sd/ql_jn_sd_20" },
+					{ "time": 1.5667, "name": "effect/ql_jn_sd/ql_jn_sd_22" },
+					{ "time": 1.6333, "name": "effect/ql_jn_sd/ql_jn_sd_24" },
+					{ "time": 1.7, "name": "effect/ql_jn_sd/ql_jn_sd_26" },
+					{ "time": 1.7667, "name": "effect/ql_jn_sd/ql_jn_sd_28" },
+					{ "time": 1.8333, "name": "effect/ql_jn_sd/ql_jn_sd_30" },
+					{ "time": 1.9, "name": null }
+				]
+			},
+			"effect/ql_jn_sd/ql_jn_sd_3": {
+				"attachment": [
+					{ "time": 0.8667, "name": "effect/ql_jn_sd/ql_jn_sd_00" },
+					{ "time": 0.9, "name": "effect/ql_jn_sd/ql_jn_sd_01" },
+					{ "time": 0.9333, "name": "effect/ql_jn_sd/ql_jn_sd_02" },
+					{ "time": 1, "name": "effect/ql_jn_sd/ql_jn_sd_04" },
+					{ "time": 1.0667, "name": "effect/ql_jn_sd/ql_jn_sd_06" },
+					{ "time": 1.1333, "name": "effect/ql_jn_sd/ql_jn_sd_08" },
+					{ "time": 1.2, "name": "effect/ql_jn_sd/ql_jn_sd_10" },
+					{ "time": 1.2667, "name": "effect/ql_jn_sd/ql_jn_sd_12" },
+					{ "time": 1.3333, "name": "effect/ql_jn_sd/ql_jn_sd_14" },
+					{ "time": 1.4, "name": "effect/ql_jn_sd/ql_jn_sd_16" },
+					{ "time": 1.4667, "name": "effect/ql_jn_sd/ql_jn_sd_18" },
+					{ "time": 1.5333, "name": "effect/ql_jn_sd/ql_jn_sd_20" },
+					{ "time": 1.6, "name": "effect/ql_jn_sd/ql_jn_sd_22" },
+					{ "time": 1.6667, "name": "effect/ql_jn_sd/ql_jn_sd_24" },
+					{ "time": 1.7333, "name": "effect/ql_jn_sd/ql_jn_sd_26" },
+					{ "time": 1.8, "name": "effect/ql_jn_sd/ql_jn_sd_28" },
+					{ "time": 1.8667, "name": "effect/ql_jn_sd/ql_jn_sd_30" },
+					{ "time": 1.9333, "name": null }
+				]
+			},
+			"effect/ql_jn_yun/ql_jn_yun_00": {
+				"color": [
+					{ "time": 0.1667, "color": "ffffff00" },
+					{ "time": 0.5, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.5, "color": "ffffffff" },
+					{ "time": 1.8333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.1667, "name": "effect/ql_jn_yun/ql_jn_yun_00" },
+					{ "time": 0.2333, "name": "effect/ql_jn_yun/ql_jn_yun_02" },
+					{ "time": 0.3, "name": "effect/ql_jn_yun/ql_jn_yun_04" },
+					{ "time": 0.3667, "name": "effect/ql_jn_yun/ql_jn_yun_06" },
+					{ "time": 0.4333, "name": "effect/ql_jn_yun/ql_jn_yun_08" },
+					{ "time": 0.5, "name": "effect/ql_jn_yun/ql_jn_yun_10" },
+					{ "time": 0.5667, "name": "effect/ql_jn_yun/ql_jn_yun_12" },
+					{ "time": 0.6333, "name": "effect/ql_jn_yun/ql_jn_yun_14" },
+					{ "time": 0.7, "name": "effect/ql_jn_yun/ql_jn_yun_16" },
+					{ "time": 0.7667, "name": "effect/ql_jn_yun/ql_jn_yun_18" },
+					{ "time": 0.8333, "name": "effect/ql_jn_yun/ql_jn_yun_20" },
+					{ "time": 0.9, "name": "effect/ql_jn_yun/ql_jn_yun_22" },
+					{ "time": 0.9667, "name": "effect/ql_jn_yun/ql_jn_yun_24" },
+					{ "time": 1.0333, "name": "effect/ql_jn_yun/ql_jn_yun_26" },
+					{ "time": 1.1, "name": "effect/ql_jn_yun/ql_jn_yun_28" },
+					{ "time": 1.1667, "name": "effect/ql_jn_yun/ql_jn_yun_00" },
+					{ "time": 1.2333, "name": "effect/ql_jn_yun/ql_jn_yun_02" },
+					{ "time": 1.3, "name": "effect/ql_jn_yun/ql_jn_yun_04" },
+					{ "time": 1.3667, "name": "effect/ql_jn_yun/ql_jn_yun_06" },
+					{ "time": 1.4333, "name": "effect/ql_jn_yun/ql_jn_yun_08" },
+					{ "time": 1.5, "name": "effect/ql_jn_yun/ql_jn_yun_10" },
+					{ "time": 1.5667, "name": "effect/ql_jn_yun/ql_jn_yun_12" },
+					{ "time": 1.6333, "name": "effect/ql_jn_yun/ql_jn_yun_14" },
+					{ "time": 1.7, "name": "effect/ql_jn_yun/ql_jn_yun_16" },
+					{ "time": 1.7667, "name": "effect/ql_jn_yun/ql_jn_yun_18" },
+					{ "time": 1.8333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"yun": {
+				"translate": [
+					{ "time": 0.1667, "y": 1150 }
+				]
+			}
+		}
+	}
+}
+}

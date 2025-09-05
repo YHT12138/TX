@@ -1,0 +1,47 @@
+{
+"skeleton": { "hash": "A/VS2KkI9bzga3K9Z9wMZ6nkhqg", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗-饕餮/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji_yao", "parent": "effect", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji_hit/hit_00", "bone": "gongji_yao" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji_hit/hit_00": {
+				"effect/gongji_hit/hit_00": { "width": 514, "height": 552 },
+				"effect/gongji_hit/hit_02": { "width": 514, "height": 552 },
+				"effect/gongji_hit/hit_04": { "width": 514, "height": 552 },
+				"effect/gongji_hit/hit_06": { "width": 514, "height": 552 },
+				"effect/gongji_hit/hit_08": { "width": 514, "height": 552 },
+				"effect/gongji_hit/hit_10": { "width": 514, "height": 552 },
+				"effect/gongji_hit/hit_12": { "width": 514, "height": 552 },
+				"effect/gongji_hit/hit_14": { "width": 514, "height": 552 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss05_1": {
+		"slots": {
+			"effect/gongji_hit/hit_00": {
+				"attachment": [
+					{ "name": "effect/gongji_hit/hit_00" },
+					{ "time": 0.0667, "name": "effect/gongji_hit/hit_02" },
+					{ "time": 0.1333, "name": "effect/gongji_hit/hit_04" },
+					{ "time": 0.2, "name": "effect/gongji_hit/hit_06" },
+					{ "time": 0.2667, "name": "effect/gongji_hit/hit_08" },
+					{ "time": 0.3333, "name": "effect/gongji_hit/hit_10" },
+					{ "time": 0.4, "name": "effect/gongji_hit/hit_12" },
+					{ "time": 0.4667, "name": "effect/gongji_hit/hit_14" },
+					{ "time": 0.5333, "name": null }
+				]
+			}
+		}
+	}
+}
+}

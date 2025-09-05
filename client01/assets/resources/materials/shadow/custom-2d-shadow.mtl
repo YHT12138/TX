@@ -1,0 +1,23 @@
+{
+  "__type__": "cc.Material",
+  "_name": "custom-2d-shadow",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "b4db7acb-f82c-4255-a8b2-95930acf4e04"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {
+        "USE_TEXTURE": true
+      }
+    },
+    "1": {
+      "props": {},
+      "defines": {
+        "USE_TEXTURE": true
+      }
+    }
+  }
+}

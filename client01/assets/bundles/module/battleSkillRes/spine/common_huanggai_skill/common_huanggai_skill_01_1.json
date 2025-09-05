@@ -1,0 +1,47 @@
+{
+"skeleton": { "hash": "zpBnwRWDFqvs16yBrsVvFHKt0qU", "spine": "3.8.99", "images": "C:/Users/Administrator/Desktop/楚汉战斗_章邯_打包/楚汉战斗_章邯/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "ci", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/zhanghan_gj_ci_00000", "bone": "ci" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/zhanghan_gj_ci_00000": {
+				"effect/gongji/zhanghan_gj_ci_00000": { "x": 0.5, "width": 754, "height": 428 },
+				"effect/gongji/zhanghan_gj_ci_00002": { "x": 0.5, "width": 754, "height": 428 },
+				"effect/gongji/zhanghan_gj_ci_00004": { "x": 0.5, "width": 754, "height": 428 },
+				"effect/gongji/zhanghan_gj_ci_00006": { "x": 0.5, "width": 754, "height": 428 },
+				"effect/gongji/zhanghan_gj_ci_00008": { "x": 0.5, "width": 754, "height": 428 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_huanggai_skill_01_1": {
+		"slots": {
+			"effect/gongji/zhanghan_gj_ci_00000": {
+				"attachment": [
+					{ "time": 0.5333, "name": "effect/gongji/zhanghan_gj_ci_00000" },
+					{ "time": 0.6, "name": "effect/gongji/zhanghan_gj_ci_00002" },
+					{ "time": 0.6667, "name": "effect/gongji/zhanghan_gj_ci_00004" },
+					{ "time": 0.7333, "name": "effect/gongji/zhanghan_gj_ci_00006" },
+					{ "time": 0.8, "name": "effect/gongji/zhanghan_gj_ci_00008" },
+					{ "time": 0.8667, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"ci": {
+				"translate": [
+					{ "time": 0.5333, "x": 429.62, "y": 421.67 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,179 @@
+{
+"skeleton": { "hash": "t5He5Kvbg0+mp1KroChLjpq6umQ", "spine": "3.8.99", "images": "./images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_hit", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_hit_dilie", "parent": "jineng", "x": -447.93, "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_qiliu1_1", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_qiliu2_1", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_qiliu3_1", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_qiliu1_2", "parent": "jineng", "scaleX": -2, "scaleY": 1.8 },
+	{ "name": "jineng_qiliu2_2", "parent": "jineng", "scaleX": -2, "scaleY": 2 },
+	{ "name": "jineng_qiliu3_2", "parent": "jineng", "scaleX": -2, "scaleY": 2 },
+	{ "name": "gongji_qiliu3_1", "parent": "gongji", "scaleX": 2, "scaleY": -2 },
+	{ "name": "gongji_qiliu1_1", "parent": "gongji", "scaleX": -2, "scaleY": 2 },
+	{ "name": "gongji_qiliu2_1", "parent": "gongji", "scaleX": 1.8, "scaleY": 2 },
+	{ "name": "gongji_qiliu3_2", "parent": "gongji", "scaleX": 2, "scaleY": -2 },
+	{ "name": "gongji_qiliu1_2", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "gongji_qiliu2_2", "parent": "gongji", "scaleX": 1.8, "scaleY": 2 },
+	{ "name": "gongji_qiliu3_3", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "gongji_qiliu3_4", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_qiliu1_3", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_qiliu2_3", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_qiliu3_3", "parent": "jineng", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/jineng/xc_jn_dl_00", "bone": "jineng_hit_dilie" },
+	{ "name": "effect/jineng/xc_jn_bz/xc_jn_bz_00", "bone": "jineng_hit" },
+	{ "name": "effect/jineng/xc_jn_ql1/xc_jn_ql1_00", "bone": "jineng_qiliu1_1" },
+	{ "name": "effect/jineng/xc_jn_ql1/xc_jn_ql1_1", "bone": "gongji_qiliu1_1" },
+	{ "name": "effect/jineng/xc_jn_ql1/xc_jn_ql1_2", "bone": "gongji_qiliu1_2" },
+	{ "name": "effect/jineng/xc_jn_ql1/xc_jn_ql1_0", "bone": "jineng_qiliu1_2" },
+	{ "name": "effect/jineng/xc_jn_ql1/xc_jn_ql1_3", "bone": "jineng_qiliu1_3" },
+	{ "name": "effect/jineng/xc_jn_ql2_00", "bone": "jineng_qiliu2_1" },
+	{ "name": "effect/jineng/xc_jn_ql2_1", "bone": "gongji_qiliu2_1" },
+	{ "name": "effect/jineng/xc_jn_ql2_2", "bone": "gongji_qiliu2_2" },
+	{ "name": "effect/jineng/xc_jn_ql2_0", "bone": "jineng_qiliu2_2" },
+	{ "name": "effect/jineng/xc_jn_ql2_3", "bone": "jineng_qiliu2_3" },
+	{ "name": "effect/jineng/xc_jn_ql3_00", "bone": "jineng_qiliu3_1" },
+	{ "name": "effect/jineng/xc_jn_ql3_0", "bone": "jineng_qiliu3_2" },
+	{ "name": "effect/jineng/xc_jn_ql3_1", "bone": "jineng_qiliu3_3" },
+	{ "name": "effect/gongji/xc_gj_ql1_00", "bone": "gongji_qiliu3_1" },
+	{ "name": "effect/gongji/xc_gj_ql1_1", "bone": "gongji_qiliu3_3" },
+	{ "name": "effect/gongji/xc_gj_ql1_0", "bone": "gongji_qiliu3_2", "blend": "additive" },
+	{ "name": "effect/gongji/xc_gj_ql1_2", "bone": "gongji_qiliu3_4", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/xc_gj_ql1_0": {
+				"effect/gongji/xc_gj_ql1_00": { "x": -227.47, "y": 9.85, "width": 479, "height": 218 }
+			},
+			"effect/gongji/xc_gj_ql1_00": {
+				"effect/gongji/xc_gj_ql1_00": { "x": -227.47, "y": 9.85, "width": 479, "height": 218 }
+			},
+			"effect/gongji/xc_gj_ql1_1": {
+				"effect/gongji/xc_gj_ql1_00": { "x": -227.47, "y": 9.85, "width": 479, "height": 218 }
+			},
+			"effect/gongji/xc_gj_ql1_2": {
+				"effect/gongji/xc_gj_ql1_00": { "x": -227.47, "y": 9.85, "width": 479, "height": 218 }
+			},
+			"effect/jineng/xc_jn_bz/xc_jn_bz_00": {
+				"effect/jineng/xc_jn_bz/xc_jn_bz_00": { "width": 654, "height": 796 },
+				"effect/jineng/xc_jn_bz/xc_jn_bz_02": { "width": 654, "height": 796 },
+				"effect/jineng/xc_jn_bz/xc_jn_bz_04": { "width": 654, "height": 796 },
+				"effect/jineng/xc_jn_bz/xc_jn_bz_06": { "width": 654, "height": 796 },
+				"effect/jineng/xc_jn_bz/xc_jn_bz_08": { "width": 654, "height": 796 },
+				"effect/jineng/xc_jn_bz/xc_jn_bz_10": { "width": 654, "height": 796 },
+				"effect/jineng/xc_jn_bz/xc_jn_bz_12": { "width": 654, "height": 796 },
+				"effect/jineng/xc_jn_bz/xc_jn_bz_14": { "width": 654, "height": 796 },
+				"effect/jineng/xc_jn_bz/xc_jn_bz_16": { "width": 654, "height": 796 }
+			},
+			"effect/jineng/xc_jn_dl_00": {
+				"effect/jineng/xc_jn_dl_00": { "x": 223.96, "y": 0.5, "width": 706, "height": 307 }
+			},
+			"effect/jineng/xc_jn_ql1/xc_jn_ql1_0": {
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_00": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_01": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_02": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_04": { "width": 562, "height": 548 }
+			},
+			"effect/jineng/xc_jn_ql1/xc_jn_ql1_00": {
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_00": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_01": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_02": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_04": { "width": 562, "height": 548 }
+			},
+			"effect/jineng/xc_jn_ql1/xc_jn_ql1_1": {
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_00": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_01": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_02": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_04": { "width": 562, "height": 548 }
+			},
+			"effect/jineng/xc_jn_ql1/xc_jn_ql1_2": {
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_00": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_01": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_02": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_04": { "width": 562, "height": 548 }
+			},
+			"effect/jineng/xc_jn_ql1/xc_jn_ql1_3": {
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_00": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_01": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_02": { "width": 562, "height": 548 },
+				"effect/jineng/xc_jn_ql1/xc_jn_ql1_04": { "width": 562, "height": 548 }
+			},
+			"effect/jineng/xc_jn_ql2_0": {
+				"effect/jineng/xc_jn_ql2_00": { "x": 6.22, "y": 108.36, "width": 191, "height": 240 }
+			},
+			"effect/jineng/xc_jn_ql2_00": {
+				"effect/jineng/xc_jn_ql2_00": { "x": 6.22, "y": 108.36, "width": 191, "height": 240 }
+			},
+			"effect/jineng/xc_jn_ql2_1": {
+				"effect/jineng/xc_jn_ql2_00": { "x": 6.22, "y": 108.36, "width": 191, "height": 240 }
+			},
+			"effect/jineng/xc_jn_ql2_2": {
+				"effect/jineng/xc_jn_ql2_00": { "x": 6.22, "y": 108.36, "width": 191, "height": 240 }
+			},
+			"effect/jineng/xc_jn_ql2_3": {
+				"effect/jineng/xc_jn_ql2_00": { "x": 6.22, "y": 108.36, "width": 191, "height": 240 }
+			},
+			"effect/jineng/xc_jn_ql3_0": {
+				"effect/jineng/xc_jn_ql3_00": { "x": 0.5, "y": 132.57, "width": 225, "height": 292 }
+			},
+			"effect/jineng/xc_jn_ql3_00": {
+				"effect/jineng/xc_jn_ql3_00": { "x": 0.5, "y": 132.57, "width": 225, "height": 292 }
+			},
+			"effect/jineng/xc_jn_ql3_1": {
+				"effect/jineng/xc_jn_ql3_00": { "x": 0.5, "y": 132.57, "width": 225, "height": 292 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_guanyu_skill_02": {
+		"slots": {
+			"effect/jineng/xc_jn_bz/xc_jn_bz_00": {
+				"attachment": [
+					{ "name": "effect/jineng/xc_jn_bz/xc_jn_bz_00" },
+					{ "time": 0.0667, "name": "effect/jineng/xc_jn_bz/xc_jn_bz_02" },
+					{ "time": 0.1333, "name": "effect/jineng/xc_jn_bz/xc_jn_bz_04" },
+					{ "time": 0.2, "name": "effect/jineng/xc_jn_bz/xc_jn_bz_06" },
+					{ "time": 0.2667, "name": "effect/jineng/xc_jn_bz/xc_jn_bz_08" },
+					{ "time": 0.3333, "name": "effect/jineng/xc_jn_bz/xc_jn_bz_10" },
+					{ "time": 0.4, "name": "effect/jineng/xc_jn_bz/xc_jn_bz_12" },
+					{ "time": 0.4667, "name": "effect/jineng/xc_jn_bz/xc_jn_bz_14" },
+					{ "time": 0.5333, "name": "effect/jineng/xc_jn_bz/xc_jn_bz_16" },
+					{ "time": 0.6, "name": null }
+				]
+			},
+			"effect/jineng/xc_jn_dl_00": {
+				"color": [
+					{ "time": 0.3333, "color": "ffffffff" },
+					{ "time": 0.8, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/jineng/xc_jn_dl_00" },
+					{ "time": 0.8, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jineng_hit_dilie": {
+				"scale": [
+					{ "x": 0.5, "y": 0.5 },
+					{ "time": 0.0667 }
+				]
+			},
+			"jineng_hit": {
+				"translate": [
+					{ "y": 579.85 }
+				]
+			}
+		}
+	}
+}
+}

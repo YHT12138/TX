@@ -1,0 +1,95 @@
+{
+"skeleton": {
+	"hash": "IYassrhGixBE2UyaNlltSVXB71E",
+	"spine": "3.8.99",
+	"x": -545.65,
+	"y": -52.36,
+	"width": 933.75,
+	"height": 836.32,
+	"images": "./images/",
+	"audio": "D:/工作/楚汉/孙策"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "gongji_ci", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_daoguang", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_buff", "parent": "jineng", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/sc_gj_ci_00000", "bone": "gongji_ci" },
+	{ "name": "effect/jineng/sc_jn_dg/sc_jn_dg_00015", "bone": "jineng_daoguang" },
+	{ "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00000", "bone": "jineng_buff" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/sc_gj_ci_00000": {
+				"effect/gongji/sc_gj_ci_00000": { "width": 1334, "height": 592 },
+				"effect/gongji/sc_gj_ci_00001": { "width": 1334, "height": 592 },
+				"effect/gongji/sc_gj_ci_00002": { "width": 1334, "height": 592 },
+				"effect/gongji/sc_gj_ci_00004": { "width": 1334, "height": 592 }
+			},
+			"effect/jineng/sc_jn_dg/sc_jn_dg_00015": {
+				"effect/jineng/sc_jn_dg/sc_jn_dg_00015": { "width": 1408, "height": 1300 },
+				"effect/jineng/sc_jn_dg/sc_jn_dg_00017": { "width": 1408, "height": 1300 },
+				"effect/jineng/sc_jn_dg/sc_jn_dg_00019": { "width": 1408, "height": 1300 },
+				"effect/jineng/sc_jn_dg/sc_jn_dg_00021": { "width": 1408, "height": 1300 }
+			},
+			"effect/jineng/sc_jn_hd/sc_jn_hd_00000": {
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00000": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00002": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00004": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00006": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00008": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00010": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00012": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00014": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00016": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00018": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00020": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00022": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00024": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00026": { "width": 508, "height": 566 },
+				"effect/jineng/sc_jn_hd/sc_jn_hd_00028": { "width": 508, "height": 566 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_sunce_skill_01_2": {
+		"slots": {
+			"effect/jineng/sc_jn_hd/sc_jn_hd_00000": {
+				"attachment": [
+					{ "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00000" },
+					{ "time": 0.0667, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00002" },
+					{ "time": 0.1333, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00004" },
+					{ "time": 0.2, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00006" },
+					{ "time": 0.2667, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00008" },
+					{ "time": 0.3333, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00010" },
+					{ "time": 0.4, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00012" },
+					{ "time": 0.4667, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00014" },
+					{ "time": 0.5333, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00016" },
+					{ "time": 0.6, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00018" },
+					{ "time": 0.6667, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00020" },
+					{ "time": 0.7333, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00022" },
+					{ "time": 0.8, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00024" },
+					{ "time": 0.8667, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00026" },
+					{ "time": 0.9333, "name": "effect/jineng/sc_jn_hd/sc_jn_hd_00028" },
+					{ "time": 1, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jineng_buff": {
+				"translate": [
+					{ "x": 148.2, "y": 405.6 }
+				]
+			}
+		}
+	}
+}
+}

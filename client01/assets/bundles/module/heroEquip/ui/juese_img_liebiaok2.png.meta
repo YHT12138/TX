@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "3dc23895-f073-4f96-aa01-bf1c07d3cf5b",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 254,
+  "platformSettings": {},
+  "subMetas": {
+    "juese_img_liebiaok2": {
+      "ver": "1.0.6",
+      "uuid": "c1a73664-5593-43f8-90a6-d6f58581bfe5",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "3dc23895-f073-4f96-aa01-bf1c07d3cf5b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 1,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 256,
+      "height": 252,
+      "rawWidth": 256,
+      "rawHeight": 254,
+      "borderTop": 37,
+      "borderBottom": 202,
+      "borderLeft": 171,
+      "borderRight": 74,
+      "subMetas": {}
+    }
+  }
+}

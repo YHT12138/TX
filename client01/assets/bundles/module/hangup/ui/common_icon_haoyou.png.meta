@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "b7b723e8-429b-4922-8ca8-68e33548e19a",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 130,
+  "height": 130,
+  "platformSettings": {},
+  "subMetas": {
+    "common_icon_haoyou": {
+      "ver": "1.0.6",
+      "uuid": "cd4a2486-573a-46b0-8e7b-aa393b4e7a8c",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "b7b723e8-429b-4922-8ca8-68e33548e19a",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -4.5,
+      "trimX": 18,
+      "trimY": 22,
+      "width": 94,
+      "height": 95,
+      "rawWidth": 130,
+      "rawHeight": 130,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

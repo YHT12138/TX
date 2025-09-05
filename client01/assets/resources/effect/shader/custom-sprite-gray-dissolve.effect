@@ -1,0 +1,158 @@
+// Effect Syntax Guide: https://github.com/cocos-creator/docs-3d/blob/master/zh/material-system/effect-syntax.md
+//灰度溶解，未溶解的部分保留原图并且灰度显示
+CCEffect %{
+  techniques:
+    - passes:
+      - vert: sprite-vs:vert
+        frag: sprite-fs:frag
+        rasterizerState:
+          cullMode: none
+        depthStencilState:
+          depthTest: false
+          depthWrite: false
+        blendState:
+          targets:
+          - blend: true
+            blendSrc: src_alpha
+            blendDst: one_minus_src_alpha
+            blendDstAlpha: one_minus_src_alpha
+        properties: 
+          dissolveTex:         { value: white }
+          dissolveTexTiling:   { value: [1, 1, 0, 0]  }
+          edgeColor:           { value: [1, 1, 1, 1], editor: { type : color }}
+          edgeSize:            { value: 0.02, editor: { slide: true, range: [0, 1.0], step: 0.01 }}
+          progress:            { value: 0, editor: { slide: true, range: [0, 1.0], step: 0.001 }}
+}%
+
+CCProgram sprite-vs %{
+  precision highp float;
+  #include <cc-global>
+  #if USE_LOCAL
+    #include <cc-local>
+  #endif
+  #if SAMPLE_FROM_RT
+    #include <common>
+  #endif
+  in vec3 a_position;
+  in vec2 a_texCoord;
+  in vec4 a_color;
+
+  out vec4 color;
+  out vec2 uv0;
+  out vec2 uv1;
+
+  uniform vsConstants {
+    vec4 dissolveTexTiling;
+  };
+
+  vec4 vert () {
+    vec4 pos = vec4(a_position, 1);
+
+    #if USE_LOCAL
+      pos = cc_matWorld * pos;
+    #endif
+
+    #if USE_PIXEL_ALIGNMENT
+      pos = cc_matView * pos;
+      pos.xyz = floor(pos.xyz);
+      pos = cc_matProj * pos;
+    #else
+      pos = cc_matViewProj * pos;
+    #endif
+
+    uv0 = a_texCoord;
+    uv1 = a_texCoord * dissolveTexTiling.xy + dissolveTexTiling.zw;
+    #if SAMPLE_FROM_RT
+      CC_HANDLE_RT_SAMPLE_FLIP(uv0);
+    #endif
+    color = a_color;
+
+    return pos;
+  }
+}%
+
+CCProgram sprite-fs %{
+  precision highp float;
+  #include <alpha-test>
+
+  in vec4 color;
+
+  #if USE_TEXTURE
+    in vec2 uv0;
+    in vec2 uv1;
+    #pragma builtin(local)
+    layout(set = 2, binding = 11) uniform sampler2D cc_spriteTexture;
+  #endif
+  
+  uniform sampler2D dissolveTex;
+
+  uniform fsConstants {
+    vec4 edgeColor;
+    float edgeSize;
+    float progress;
+  };
+
+  vec4 lerpColor(vec4 aColor, vec4 bColor, float lerpValue) {
+    if (lerpValue <= 0.0) {
+      return aColor;
+    } else if (lerpValue >= 1.0) {
+      return aColor + bColor * bColor.a;
+    }
+
+    return (1.0 - aColor) * lerpValue + bColor * lerpValue;
+  }
+
+  vec4 CCSampleWithAlphaSeparated(sampler2D tex, vec2 uv) {
+  #if CC_USE_EMBEDDED_ALPHA
+    return vec4(texture(tex, uv).rgb, texture(tex, uv + vec2(0.0, 0.5)).r);
+  #else
+    return texture(tex, uv);
+  #endif
+  }
+
+  vec4 frag () {
+    vec4 o = vec4(1, 1, 1, 1);
+
+    #if USE_TEXTURE
+      o *= CCSampleWithAlphaSeparated(cc_spriteTexture, uv0);
+    #endif
+
+    float gray  = 0.2126 * o.r + 0.7152 * o.g + 0.0722 * o.b;
+    vec4 gray_o = vec4(gray, gray, gray, o.a);
+
+    //获取溶解通道
+    float diss_0 = texture(dissolveTex, uv1).r;
+    //加亮颜色以达到扩边的效果
+    float moreDiss = diss_0 + edgeSize;
+
+    //计算原始溶解值
+    float diss = step(progress, diss_0);
+    
+
+    //计算扩边溶解值
+    moreDiss = step(progress, moreDiss);
+
+    //相减求得边缘
+    float edgeDiss = moreDiss - diss;
+    //边缘颜色
+    vec4 edgeDissColor = o.a * edgeColor * edgeDiss;
+    
+
+    //生成结果颜色
+    vec4 resultColor = lerpColor(o, edgeDissColor, edgeDiss);
+    // 
+    if (diss == 0.0 && edgeDiss <= 0.0) {
+      resultColor.r = gray_o.r;
+      resultColor.g = gray_o.g;
+      resultColor.b = gray_o.b;
+    } else {
+      resultColor.a = o.a * moreDiss;
+    }
+
+    resultColor *= color;
+    ALPHA_TEST(resultColor);
+
+    return resultColor;
+    // return o * edgeDiss;
+  }
+}%

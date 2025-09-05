@@ -1,0 +1,140 @@
+{
+"skeleton": { "hash": "4VkQ+VgTUqFae7EZxESFmiYeBZM", "spine": "3.8.99", "images": "./images/", "audio": "D:/工作/楚汉/诸葛" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_fazhen1", "parent": "jineng" },
+	{ "name": "jineng_fazhen", "parent": "jineng_fazhen1", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_jiaxue", "parent": "jineng", "y": 303.73, "scaleX": 4, "scaleY": 4 },
+	{ "name": "f", "parent": "gongji" },
+	{ "name": "xxf", "parent": "f" },
+	{ "name": "xxf2", "parent": "f" },
+	{ "name": "xxf3", "parent": "f" },
+	{ "name": "xxf4", "parent": "f" },
+	{ "name": "xxf5", "parent": "f" }
+],
+"slots": [
+	{ "name": "effect/jineng/zgl_jn_fz_00000", "bone": "jineng_fazhen" },
+	{ "name": "effect/zgl_zd_00000", "bone": "gongji_zidan" },
+	{ "name": "effect/jineng/zgl_jn_jx/zgl_jn_jx_00000", "bone": "jineng_jiaxue" },
+	{ "name": "effect/pugong/3_00000", "bone": "xxf" },
+	{ "name": "effect/pugong/3_00002", "bone": "xxf3", "blend": "additive" },
+	{ "name": "effect/pugong/3_2", "bone": "xxf4", "blend": "additive" },
+	{ "name": "effect/pugong/3_3", "bone": "xxf5", "blend": "additive" },
+	{ "name": "effect/pugong/diceng_26", "bone": "xxf2" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/jineng/zgl_jn_fz_00000": {
+				"effect/jineng/zgl_jn_fz_00000": { "x": 0.5, "y": 0.5, "width": 637, "height": 623 }
+			},
+			"effect/jineng/zgl_jn_jx/zgl_jn_jx_00000": {
+				"effect/jineng/zgl_jn_jx/zgl_jn_jx_00000": { "x": 0.5, "y": 0.5, "width": 215, "height": 275 },
+				"effect/jineng/zgl_jn_jx/zgl_jn_jx_00002": { "x": 0.5, "y": 0.5, "width": 215, "height": 275 },
+				"effect/jineng/zgl_jn_jx/zgl_jn_jx_00004": { "x": 0.5, "y": 0.5, "width": 215, "height": 275 },
+				"effect/jineng/zgl_jn_jx/zgl_jn_jx_00006": { "x": 0.5, "y": 0.5, "width": 215, "height": 275 },
+				"effect/jineng/zgl_jn_jx/zgl_jn_jx_00008": { "x": 0.5, "y": 0.5, "width": 215, "height": 275 },
+				"effect/jineng/zgl_jn_jx/zgl_jn_jx_00010": { "x": 0.5, "y": 0.5, "width": 215, "height": 275 },
+				"effect/jineng/zgl_jn_jx/zgl_jn_jx_00012": { "x": 0.5, "y": 0.5, "width": 215, "height": 275 },
+				"effect/jineng/zgl_jn_jx/zgl_jn_jx_00014": { "x": 0.5, "y": 0.5, "width": 215, "height": 275 }
+			},
+			"effect/pugong/3_00000": {
+				"effect/pugong/3_00002": { "width": 180, "height": 96 },
+				"effect/pugong/3_00004": { "width": 180, "height": 96 },
+				"effect/pugong/3_00006": { "width": 180, "height": 96 },
+				"effect/pugong/3_00008": { "width": 180, "height": 96 },
+				"effect/pugong/3_00010": { "width": 180, "height": 96 },
+				"effect/pugong/3_00012": { "width": 180, "height": 96 },
+				"effect/pugong/3_00014": { "width": 180, "height": 96 },
+				"effect/pugong/3_00016": { "width": 180, "height": 96 },
+				"effect/pugong/3_00018": { "width": 180, "height": 96 },
+				"effect/pugong/3_00020": { "width": 180, "height": 96 },
+				"effect/pugong/3_00022": { "width": 180, "height": 96 },
+				"effect/pugong/3_00024": { "width": 180, "height": 96 }
+			},
+			"effect/pugong/3_00002": {
+				"effect/pugong/3_00000": { "width": 203, "height": 60 },
+				"effect/pugong/3_00001": { "width": 203, "height": 60 },
+				"effect/pugong/3_00003": { "width": 203, "height": 60 },
+				"effect/pugong/3_00005": { "width": 203, "height": 60 },
+				"effect/pugong/3_00007": { "width": 203, "height": 60 },
+				"effect/pugong/3_00009": { "width": 203, "height": 60 },
+				"effect/pugong/3_00011": { "width": 203, "height": 60 },
+				"effect/pugong/3_00013": { "width": 203, "height": 60 },
+				"effect/pugong/3_00015": { "width": 203, "height": 60 },
+				"effect/pugong/3_00017": { "width": 203, "height": 60 }
+			},
+			"effect/pugong/3_2": {
+				"effect/pugong/3_00000": { "width": 203, "height": 60 },
+				"effect/pugong/3_00001": { "width": 203, "height": 60 },
+				"effect/pugong/3_00003": { "width": 203, "height": 60 },
+				"effect/pugong/3_00005": { "width": 203, "height": 60 },
+				"effect/pugong/3_00007": { "width": 203, "height": 60 },
+				"effect/pugong/3_00009": { "width": 203, "height": 60 },
+				"effect/pugong/3_00011": { "width": 203, "height": 60 },
+				"effect/pugong/3_00013": { "width": 203, "height": 60 },
+				"effect/pugong/3_00015": { "width": 203, "height": 60 },
+				"effect/pugong/3_00017": { "width": 203, "height": 60 }
+			},
+			"effect/pugong/3_3": {
+				"effect/pugong/3_00000": { "width": 203, "height": 60 },
+				"effect/pugong/3_00001": { "width": 203, "height": 60 },
+				"effect/pugong/3_00003": { "width": 203, "height": 60 },
+				"effect/pugong/3_00005": { "width": 203, "height": 60 },
+				"effect/pugong/3_00007": { "width": 203, "height": 60 },
+				"effect/pugong/3_00009": { "width": 203, "height": 60 },
+				"effect/pugong/3_00011": { "width": 203, "height": 60 },
+				"effect/pugong/3_00013": { "width": 203, "height": 60 },
+				"effect/pugong/3_00015": { "width": 203, "height": 60 },
+				"effect/pugong/3_00017": { "width": 203, "height": 60 }
+			},
+			"effect/pugong/diceng_26": {
+				"effect/pugong/diceng_26": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.5, 1, 0, 1, 0, 0.66667, 0, 0.33333, 0, 0, 0.5, 0, 1, 0, 1, 0.33333, 1, 0.66667, 0.5, 0.66667, 0.5, 0.33333 ],
+					"triangles": [ 0, 1, 9, 1, 10, 9, 9, 10, 8, 10, 11, 8, 8, 11, 7, 11, 6, 7, 1, 2, 10, 2, 3, 10, 10, 3, 11, 3, 4, 11, 11, 4, 6, 4, 5, 6 ],
+					"vertices": [ 190, -200, 0, -200, -190, -200, -190, -66.67, -190, 66.67, -190, 200, 0, 200, 190, 200, 190, 66.67, 190, -66.67, 0, -66.67, 0, 66.67 ],
+					"hull": 10,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 0 ],
+					"width": 380,
+					"height": 400
+				},
+				"effect/pugong/diceng_28": { "type": "linkedmesh", "parent": "effect/pugong/diceng_26", "width": 380, "height": 400 },
+				"effect/pugong/diceng_30": { "type": "linkedmesh", "parent": "effect/pugong/diceng_26", "width": 380, "height": 400 },
+				"effect/pugong/diceng_32": { "type": "linkedmesh", "parent": "effect/pugong/diceng_26", "width": 380, "height": 400 },
+				"effect/pugong/diceng_34": { "type": "linkedmesh", "parent": "effect/pugong/diceng_26", "width": 380, "height": 400 },
+				"effect/pugong/diceng_36": { "type": "linkedmesh", "parent": "effect/pugong/diceng_26", "width": 380, "height": 400 },
+				"effect/pugong/diceng_38": { "type": "linkedmesh", "parent": "effect/pugong/diceng_26", "width": 380, "height": 400 },
+				"effect/pugong/diceng_40": { "type": "linkedmesh", "parent": "effect/pugong/diceng_26", "width": 380, "height": 400 }
+			},
+			"effect/zgl_zd_00000": {
+				"effect/zgl_zd_00000": { "y": 0.5, "width": 264, "height": 101 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_caiwenji_skill_01_5": {
+		"slots": {
+			"effect/jineng/zgl_jn_jx/zgl_jn_jx_00000": {
+				"attachment": [
+					{ "name": "effect/jineng/zgl_jn_jx/zgl_jn_jx_00000" },
+					{ "time": 0.0667, "name": "effect/jineng/zgl_jn_jx/zgl_jn_jx_00002" },
+					{ "time": 0.1333, "name": "effect/jineng/zgl_jn_jx/zgl_jn_jx_00004" },
+					{ "time": 0.2, "name": "effect/jineng/zgl_jn_jx/zgl_jn_jx_00006" },
+					{ "time": 0.2667, "name": "effect/jineng/zgl_jn_jx/zgl_jn_jx_00008" },
+					{ "time": 0.3333, "name": "effect/jineng/zgl_jn_jx/zgl_jn_jx_00010" },
+					{ "time": 0.4, "name": "effect/jineng/zgl_jn_jx/zgl_jn_jx_00012" },
+					{ "time": 0.4667, "name": "effect/jineng/zgl_jn_jx/zgl_jn_jx_00014" },
+					{ "time": 0.5333, "name": null }
+				]
+			}
+		}
+	}
+}
+}

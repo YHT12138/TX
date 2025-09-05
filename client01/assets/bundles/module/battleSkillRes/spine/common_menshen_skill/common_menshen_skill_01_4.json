@@ -1,0 +1,82 @@
+{
+"skeleton": { "hash": "oaVIsDsPFTeQmv2yKKb05vzrQsM", "spine": "3.8.99", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "xuenu", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00000", "bone": "xuenu" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/effect/zf_bd2_xn/zf_bd2_xn_00000": {
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00000": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00002": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00004": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00006": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00008": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00010": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00012": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00014": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00016": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00018": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00020": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00022": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00024": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00026": { "x": 0.5, "width": 566, "height": 500 },
+				"images/effect/zf_bd2_xn/zf_bd2_xn_00028": { "x": 0.5, "width": 566, "height": 500 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_menshen_skill_01_4": {
+		"slots": {
+			"images/effect/zf_bd2_xn/zf_bd2_xn_00000": {
+				"attachment": [
+					{ "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00000" },
+					{ "time": 0.0667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00002" },
+					{ "time": 0.1333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00004" },
+					{ "time": 0.2, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00006" },
+					{ "time": 0.2667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00008" },
+					{ "time": 0.3333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00010" },
+					{ "time": 0.4, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00012" },
+					{ "time": 0.4667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00014" },
+					{ "time": 0.5333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00016" },
+					{ "time": 0.6, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00018" },
+					{ "time": 0.6667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00020" },
+					{ "time": 0.7333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00022" },
+					{ "time": 0.8, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00024" },
+					{ "time": 0.8667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00026" },
+					{ "time": 0.9333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00028" },
+					{ "time": 1, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00000" },
+					{ "time": 1.0667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00002" },
+					{ "time": 1.1333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00004" },
+					{ "time": 1.2, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00006" },
+					{ "time": 1.2667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00008" },
+					{ "time": 1.3333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00010" },
+					{ "time": 1.4, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00012" },
+					{ "time": 1.4667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00014" },
+					{ "time": 1.5333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00016" },
+					{ "time": 1.6, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00018" },
+					{ "time": 1.6667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00020" },
+					{ "time": 1.7333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00022" },
+					{ "time": 1.8, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00024" },
+					{ "time": 1.8667, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00026" },
+					{ "time": 1.9333, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00028" },
+					{ "time": 2, "name": "images/effect/zf_bd2_xn/zf_bd2_xn_00000" }
+				]
+			}
+		},
+		"bones": {
+			"xuenu": {
+				"translate": [
+					{ "y": 290.24 }
+				]
+			}
+		}
+	}
+}
+}

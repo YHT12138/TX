@@ -1,0 +1,156 @@
+{
+"skeleton": {
+	"hash": "TrrV9Oh5qccbOJAl0wdPibQxEBE",
+	"spine": "3.8.99",
+	"x": -291.11,
+	"y": -50.48,
+	"width": 568.34,
+	"height": 783.87,
+	"images": "./images/",
+	"audio": "G:/工作文件_刘/03月/0327_楚汉战斗_周泰/楚汉战斗_周泰_spine"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "gongji_dg", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_hit1", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_hit2", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_hit3", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_hit4", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_hit5", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_hit6", "parent": "jineng", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/zt_gj_dg_00017", "bone": "gongji_dg" },
+	{ "name": "effect/jineng/zt_jn_hit_00000", "bone": "jineng_hit1" },
+	{ "name": "effect/jineng/zt_jn_hit_2", "bone": "jineng_hit4" },
+	{ "name": "effect/jineng/zt_jn_hit_0", "bone": "jineng_hit2" },
+	{ "name": "effect/jineng/zt_jn_hit_3", "bone": "jineng_hit5" },
+	{ "name": "effect/jineng/zt_jn_hit_1", "bone": "jineng_hit3" },
+	{ "name": "effect/jineng/zt_jn_hit_4", "bone": "jineng_hit6" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/zt_gj_dg_00017": {
+				"effect/gongji/zt_gj_dg_00017": { "width": 974, "height": 740 },
+				"effect/gongji/zt_gj_dg_00019": { "width": 974, "height": 740 },
+				"effect/gongji/zt_gj_dg_00021": { "width": 974, "height": 740 },
+				"effect/gongji/zt_gj_dg_00023": { "width": 974, "height": 740 },
+				"effect/gongji/zt_gj_dg_00025": { "width": 974, "height": 740 }
+			},
+			"effect/jineng/zt_jn_hit_0": {
+				"effect/jineng/zt_jn_hit_00000": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00002": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00004": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00006": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00008": { "width": 800, "height": 800 }
+			},
+			"effect/jineng/zt_jn_hit_00000": {
+				"effect/jineng/zt_jn_hit_00000": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00002": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00004": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00006": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00008": { "width": 800, "height": 800 }
+			},
+			"effect/jineng/zt_jn_hit_1": {
+				"effect/jineng/zt_jn_hit_00000": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00002": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00004": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00006": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00008": { "width": 800, "height": 800 }
+			},
+			"effect/jineng/zt_jn_hit_2": {
+				"effect/jineng/zt_jn_hit_00000": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00002": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00004": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00006": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00008": { "width": 800, "height": 800 }
+			},
+			"effect/jineng/zt_jn_hit_3": {
+				"effect/jineng/zt_jn_hit_00000": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00002": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00004": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00006": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00008": { "width": 800, "height": 800 }
+			},
+			"effect/jineng/zt_jn_hit_4": {
+				"effect/jineng/zt_jn_hit_00000": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00002": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00004": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00006": { "width": 800, "height": 800 },
+				"effect/jineng/zt_jn_hit_00008": { "width": 800, "height": 800 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_zhangfei_skill_02": {
+		"slots": {
+			"effect/jineng/zt_jn_hit_0": {
+				"attachment": [
+					{ "time": 0.1667, "name": "effect/jineng/zt_jn_hit_00000" },
+					{ "time": 0.2333, "name": "effect/jineng/zt_jn_hit_00002" },
+					{ "time": 0.3, "name": "effect/jineng/zt_jn_hit_00004" },
+					{ "time": 0.3667, "name": "effect/jineng/zt_jn_hit_00006" },
+					{ "time": 0.4333, "name": "effect/jineng/zt_jn_hit_00008" },
+					{ "time": 0.5, "name": null }
+				]
+			},
+			"effect/jineng/zt_jn_hit_00000": {
+				"attachment": [
+					{ "name": "effect/jineng/zt_jn_hit_00000" },
+					{ "time": 0.0667, "name": "effect/jineng/zt_jn_hit_00002" },
+					{ "time": 0.1333, "name": "effect/jineng/zt_jn_hit_00004" },
+					{ "time": 0.2, "name": "effect/jineng/zt_jn_hit_00006" },
+					{ "time": 0.2667, "name": "effect/jineng/zt_jn_hit_00008" },
+					{ "time": 0.3333, "name": null }
+				]
+			},
+			"effect/jineng/zt_jn_hit_1": {
+				"attachment": [
+					{ "time": 0.3333, "name": "effect/jineng/zt_jn_hit_00000" },
+					{ "time": 0.4, "name": "effect/jineng/zt_jn_hit_00002" },
+					{ "time": 0.4667, "name": "effect/jineng/zt_jn_hit_00004" },
+					{ "time": 0.5333, "name": "effect/jineng/zt_jn_hit_00006" },
+					{ "time": 0.6, "name": "effect/jineng/zt_jn_hit_00008" },
+					{ "time": 0.6667, "name": null }
+				]
+			},
+			"effect/jineng/zt_jn_hit_2": {
+				"attachment": [
+					{ "time": 0.5, "name": "effect/jineng/zt_jn_hit_00000" },
+					{ "time": 0.5667, "name": "effect/jineng/zt_jn_hit_00002" },
+					{ "time": 0.6333, "name": "effect/jineng/zt_jn_hit_00004" },
+					{ "time": 0.7, "name": "effect/jineng/zt_jn_hit_00006" },
+					{ "time": 0.7667, "name": "effect/jineng/zt_jn_hit_00008" },
+					{ "time": 0.8333, "name": null }
+				]
+			},
+			"effect/jineng/zt_jn_hit_3": {
+				"attachment": [
+					{ "time": 0.6667, "name": "effect/jineng/zt_jn_hit_00000" },
+					{ "time": 0.7333, "name": "effect/jineng/zt_jn_hit_00002" },
+					{ "time": 0.8, "name": "effect/jineng/zt_jn_hit_00004" },
+					{ "time": 0.8667, "name": "effect/jineng/zt_jn_hit_00006" },
+					{ "time": 0.9333, "name": "effect/jineng/zt_jn_hit_00008" },
+					{ "time": 1, "name": null }
+				]
+			},
+			"effect/jineng/zt_jn_hit_4": {
+				"attachment": [
+					{ "time": 0.8333, "name": "effect/jineng/zt_jn_hit_00000" },
+					{ "time": 0.9, "name": "effect/jineng/zt_jn_hit_00002" },
+					{ "time": 0.9667, "name": "effect/jineng/zt_jn_hit_00004" },
+					{ "time": 1.0333, "name": "effect/jineng/zt_jn_hit_00006" },
+					{ "time": 1.1, "name": "effect/jineng/zt_jn_hit_00008" },
+					{ "time": 1.1667, "name": null }
+				]
+			}
+		}
+	}
+}
+}

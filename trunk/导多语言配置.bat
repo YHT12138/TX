@@ -1,0 +1,2 @@
+ExcelExport.exe --packLang
+pause

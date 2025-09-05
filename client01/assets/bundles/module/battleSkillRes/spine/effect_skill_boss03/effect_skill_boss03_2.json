@@ -1,0 +1,114 @@
+{
+"skeleton": { "hash": "2iHSpOLnQOh3AtzjhiUg3hRr99Q", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗-梼杌/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "qiu", "parent": "effect", "scaleX": 2, "scaleY": 2 },
+	{ "name": "baozha", "parent": "effect", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/jineng/shuiqiu/shuiqiu_00", "bone": "qiu" },
+	{ "name": "effect/jineng/hit/hit2_00", "bone": "baozha" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/jineng/hit/hit2_00": {
+				"effect/jineng/hit/hit2_00": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_02": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_04": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_06": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_08": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_10": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_12": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_14": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_16": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_18": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_20": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_22": { "width": 1136, "height": 934 },
+				"effect/jineng/hit/hit2_24": { "width": 1136, "height": 934 }
+			},
+			"effect/jineng/shuiqiu/shuiqiu_00": {
+				"effect/jineng/shuiqiu/shuiqiu_00": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_02": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_04": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_06": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_08": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_10": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_12": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_14": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_16": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_18": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_20": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_22": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_24": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_26": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_28": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_30": { "width": 504, "height": 700 },
+				"effect/jineng/shuiqiu/shuiqiu_32": { "width": 504, "height": 700 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss03_2": {
+		"slots": {
+			"effect/jineng/hit/hit2_00": {
+				"attachment": [
+					{ "time": 1.1, "name": "effect/jineng/hit/hit2_00" },
+					{ "time": 1.1333, "name": "effect/jineng/hit/hit2_02" },
+					{ "time": 1.2, "name": "effect/jineng/hit/hit2_04" },
+					{ "time": 1.2667, "name": "effect/jineng/hit/hit2_06" },
+					{ "time": 1.3333, "name": "effect/jineng/hit/hit2_08" },
+					{ "time": 1.4, "name": "effect/jineng/hit/hit2_10" },
+					{ "time": 1.4667, "name": "effect/jineng/hit/hit2_12" },
+					{ "time": 1.5333, "name": "effect/jineng/hit/hit2_14" },
+					{ "time": 1.6, "name": "effect/jineng/hit/hit2_16" },
+					{ "time": 1.6667, "name": "effect/jineng/hit/hit2_18" },
+					{ "time": 1.7333, "name": "effect/jineng/hit/hit2_20" },
+					{ "time": 1.8, "name": "effect/jineng/hit/hit2_22" },
+					{ "time": 1.8667, "name": "effect/jineng/hit/hit2_24" },
+					{ "time": 1.9333, "name": null }
+				]
+			},
+			"effect/jineng/shuiqiu/shuiqiu_00": {
+				"attachment": [
+					{ "name": "effect/jineng/shuiqiu/shuiqiu_00" },
+					{ "time": 0.0667, "name": "effect/jineng/shuiqiu/shuiqiu_02" },
+					{ "time": 0.1333, "name": "effect/jineng/shuiqiu/shuiqiu_04" },
+					{ "time": 0.2, "name": "effect/jineng/shuiqiu/shuiqiu_06" },
+					{ "time": 0.2667, "name": "effect/jineng/shuiqiu/shuiqiu_08" },
+					{ "time": 0.3333, "name": "effect/jineng/shuiqiu/shuiqiu_10" },
+					{ "time": 0.4, "name": "effect/jineng/shuiqiu/shuiqiu_12" },
+					{ "time": 0.4667, "name": "effect/jineng/shuiqiu/shuiqiu_14" },
+					{ "time": 0.5333, "name": "effect/jineng/shuiqiu/shuiqiu_16" },
+					{ "time": 0.6, "name": "effect/jineng/shuiqiu/shuiqiu_18" },
+					{ "time": 0.6667, "name": "effect/jineng/shuiqiu/shuiqiu_20" },
+					{ "time": 0.7333, "name": "effect/jineng/shuiqiu/shuiqiu_22" },
+					{ "time": 0.8, "name": "effect/jineng/shuiqiu/shuiqiu_24" },
+					{ "time": 0.8667, "name": "effect/jineng/shuiqiu/shuiqiu_26" },
+					{ "time": 0.9333, "name": "effect/jineng/shuiqiu/shuiqiu_28" },
+					{ "time": 1, "name": "effect/jineng/shuiqiu/shuiqiu_30" },
+					{ "time": 1.0667, "name": "effect/jineng/shuiqiu/shuiqiu_32" },
+					{ "time": 1.1, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"baozha": {
+				"translate": [
+					{ "time": 1.1, "x": 105.1, "y": 233.99 }
+				]
+			},
+			"qiu": {
+				"translate": [
+					{ "y": 1309.82, "curve": "stepped" },
+					{ "time": 0.9667, "y": 1309.82 },
+					{ "time": 1.0667, "y": -203.31 }
+				]
+			}
+		}
+	}
+}
+}

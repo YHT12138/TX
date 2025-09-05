@@ -1,0 +1,714 @@
+{
+"skeleton": { "hash": "TASoM8WxNi3xZFjt05tHVux6ros", "spine": "3.8.99", "images": "./images/", "audio": "F:/工作/不明项目10/战斗/韩信/images" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "skill", "parent": "effect" },
+	{ "name": "skill_daoguang", "parent": "skill", "scaleX": 2, "scaleY": 2 },
+	{ "name": "gongji_ci", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "pose", "parent": "skill" },
+	{ "name": "dg", "parent": "skill" },
+	{ "name": "lizi", "parent": "skill" },
+	{ "name": "sz", "parent": "skill" },
+	{ "name": "pose2", "parent": "skill" },
+	{ "name": "pose3", "parent": "skill" },
+	{ "name": "pose4", "parent": "skill" },
+	{ "name": "pose5", "parent": "skill" },
+	{ "name": "dg2", "parent": "skill" },
+	{ "name": "dg3", "parent": "skill" },
+	{ "name": "dg4", "parent": "skill" }
+],
+"slots": [
+	{ "name": "effect/gongji/hx_gj_ci_00013", "bone": "gongji_ci" },
+	{ "name": "effect/jineng/hx_jn_dg_00020", "bone": "skill_daoguang" },
+	{ "name": "effect/jineng2/hx_jn2_pose_00", "bone": "pose", "blend": "additive" },
+	{ "name": "effect/jineng2/hx_jn2_pose_0", "bone": "pose2", "blend": "additive" },
+	{ "name": "effect/jineng2/hx_jn2_pose_1", "bone": "pose3", "blend": "additive" },
+	{ "name": "effect/jineng2/hx_jn2_pose_2", "bone": "pose4", "blend": "additive" },
+	{ "name": "effect/jineng2/hx_jn2_pose_3", "bone": "pose5", "blend": "additive" },
+	{ "name": "effect/jineng2/hx_jn2_guang_00", "bone": "dg" },
+	{ "name": "effect/jineng2/hx_jn2_guang_2", "bone": "dg4" },
+	{ "name": "effect/jineng2/hx_jn2_guang_0", "bone": "dg2" },
+	{ "name": "effect/jineng2/hx_jn2_guang_1", "bone": "dg3" },
+	{ "name": "effect/jineng2/hx_jn2_lizi_01", "bone": "lizi", "blend": "additive" },
+	{ "name": "effect/jineng2/hx_jn2_sz_02", "bone": "sz", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/hx_gj_ci_00013": {
+				"effect/gongji/hx_gj_ci_00013": { "width": 1118, "height": 358 },
+				"effect/gongji/hx_gj_ci_00015": { "width": 1118, "height": 358 },
+				"effect/gongji/hx_gj_ci_00017": { "width": 1118, "height": 358 },
+				"effect/gongji/hx_gj_ci_00019": { "width": 1118, "height": 358 }
+			},
+			"effect/jineng/hx_jn_dg_00020": {
+				"effect/jineng/hx_jn_dg_00020": { "width": 1384, "height": 1154 },
+				"effect/jineng/hx_jn_dg_00022": { "width": 1384, "height": 1154 },
+				"effect/jineng/hx_jn_dg_00024": { "width": 1384, "height": 1154 },
+				"effect/jineng/hx_jn_dg_00026": { "width": 1384, "height": 1154 },
+				"effect/jineng/hx_jn_dg_00028": { "width": 1384, "height": 1154 },
+				"effect/jineng/hx_jn_dg_00030": { "width": 1384, "height": 1154 },
+				"effect/jineng/hx_jn_dg_00032": { "width": 1384, "height": 1154 },
+				"effect/jineng/hx_jn_dg_00034": { "width": 1384, "height": 1154 }
+			},
+			"effect/jineng2/hx_jn2_guang_0": {
+				"effect/jineng2/hx_jn2_guang_00": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_01": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_02": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_03": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_04": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_05": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_06": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_07": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_08": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_09": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_10": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_11": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_12": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_13": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_14": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_15": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_16": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_17": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_18": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_19": { "width": 600, "height": 157 }
+			},
+			"effect/jineng2/hx_jn2_guang_00": {
+				"effect/jineng2/hx_jn2_guang_00": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_01": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_02": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_03": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_04": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_05": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_06": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_07": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_08": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_09": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_10": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_11": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_12": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_13": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_14": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_15": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_16": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_17": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_18": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_19": { "width": 600, "height": 157 }
+			},
+			"effect/jineng2/hx_jn2_guang_1": {
+				"effect/jineng2/hx_jn2_guang_00": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_01": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_02": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_03": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_04": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_05": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_06": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_07": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_08": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_09": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_10": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_11": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_12": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_13": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_14": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_15": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_16": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_17": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_18": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_19": { "width": 600, "height": 157 }
+			},
+			"effect/jineng2/hx_jn2_guang_2": {
+				"effect/jineng2/hx_jn2_guang_00": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_01": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_02": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_03": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_04": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_05": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_06": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_07": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_08": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_09": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_10": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_11": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_12": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_13": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_14": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_15": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_16": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_17": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_18": { "width": 600, "height": 157 },
+				"effect/jineng2/hx_jn2_guang_19": { "width": 600, "height": 157 }
+			},
+			"effect/jineng2/hx_jn2_lizi_01": {
+				"effect/jineng2/hx_jn2_lizi_01": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_02": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_03": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_04": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_05": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_06": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_07": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_08": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_09": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_10": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_11": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_12": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_13": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_14": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_15": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_16": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_17": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_18": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_19": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_20": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_21": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_22": { "width": 500, "height": 591 },
+				"effect/jineng2/hx_jn2_lizi_23": { "width": 500, "height": 591 }
+			},
+			"effect/jineng2/hx_jn2_pose_0": {
+				"effect/jineng2/hx_jn2_pose_00": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_01": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_02": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_03": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_04": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_05": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_06": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_07": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_08": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_09": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_10": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_11": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_12": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_13": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_14": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_15": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_16": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_17": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_18": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_19": { "width": 531, "height": 300 }
+			},
+			"effect/jineng2/hx_jn2_pose_00": {
+				"effect/jineng2/hx_jn2_pose_00": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_01": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_02": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_03": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_04": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_05": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_06": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_07": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_08": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_09": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_10": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_11": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_12": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_13": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_14": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_15": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_16": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_17": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_18": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_19": { "width": 531, "height": 300 }
+			},
+			"effect/jineng2/hx_jn2_pose_1": {
+				"effect/jineng2/hx_jn2_pose_00": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_01": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_02": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_03": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_04": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_05": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_06": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_07": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_08": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_09": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_10": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_11": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_12": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_13": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_14": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_15": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_16": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_17": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_18": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_19": { "width": 531, "height": 300 }
+			},
+			"effect/jineng2/hx_jn2_pose_2": {
+				"effect/jineng2/hx_jn2_pose_00": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_01": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_02": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_03": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_04": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_05": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_06": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_07": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_08": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_09": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_10": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_11": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_12": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_13": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_14": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_15": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_16": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_17": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_18": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_19": { "width": 531, "height": 300 }
+			},
+			"effect/jineng2/hx_jn2_pose_3": {
+				"effect/jineng2/hx_jn2_pose_00": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_01": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_02": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_03": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_04": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_05": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_06": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_07": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_08": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_09": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_10": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_11": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_12": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_13": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_14": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_15": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_16": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_17": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_18": { "width": 531, "height": 300 },
+				"effect/jineng2/hx_jn2_pose_19": { "width": 531, "height": 300 }
+			},
+			"effect/jineng2/hx_jn2_sz_02": {
+				"effect/jineng2/hx_jn2_sz_02": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_03": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_04": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_05": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_06": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_07": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_08": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_09": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_10": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_11": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_12": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_13": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_14": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_15": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_16": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_17": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_18": { "width": 600, "height": 600 },
+				"effect/jineng2/hx_jn2_sz_19": { "width": 600, "height": 600 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_xiangyu_skill_02": {
+		"slots": {
+			"effect/jineng2/hx_jn2_guang_0": {
+				"color": [
+					{ "time": 0.8333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.9667, "color": "ffffffff" },
+					{ "time": 1.1667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_guang_10" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_guang_11" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_guang_12" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_guang_13" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_guang_14" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_guang_15" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_guang_16" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_guang_17" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_guang_18" },
+					{ "time": 1.1333, "name": "effect/jineng2/hx_jn2_guang_19" }
+				]
+			},
+			"effect/jineng2/hx_jn2_guang_00": {
+				"color": [
+					{ "time": 0.8, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffffff" },
+					{ "time": 1.1333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.8, "name": "effect/jineng2/hx_jn2_guang_10" },
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_guang_11" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_guang_12" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_guang_13" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_guang_14" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_guang_15" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_guang_16" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_guang_17" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_guang_18" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_guang_19" }
+				]
+			},
+			"effect/jineng2/hx_jn2_guang_1": {
+				"color": [
+					{ "time": 0.8333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.9667, "color": "ffffffff" },
+					{ "time": 1.1667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_guang_10" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_guang_11" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_guang_12" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_guang_13" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_guang_14" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_guang_15" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_guang_16" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_guang_17" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_guang_18" },
+					{ "time": 1.1333, "name": "effect/jineng2/hx_jn2_guang_19" }
+				]
+			},
+			"effect/jineng2/hx_jn2_guang_2": {
+				"color": [
+					{ "time": 0.8, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 0.9333, "color": "ffffffff" },
+					{ "time": 1.1333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.8, "name": "effect/jineng2/hx_jn2_guang_10" },
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_guang_11" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_guang_12" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_guang_13" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_guang_14" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_guang_15" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_guang_16" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_guang_17" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_guang_18" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_guang_19" }
+				]
+			},
+			"effect/jineng2/hx_jn2_lizi_01": {
+				"color": [
+					{ "time": 0.8, "color": "fff876ff" }
+				],
+				"attachment": [
+					{ "name": null },
+					{ "time": 0.8, "name": "effect/jineng2/hx_jn2_lizi_02" },
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_lizi_04" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_lizi_06" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_lizi_08" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_lizi_10" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_lizi_11" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_lizi_12" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_lizi_13" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_lizi_14" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_lizi_15" },
+					{ "time": 1.1333, "name": "effect/jineng2/hx_jn2_lizi_16" },
+					{ "time": 1.1667, "name": "effect/jineng2/hx_jn2_lizi_17" },
+					{ "time": 1.2, "name": "effect/jineng2/hx_jn2_lizi_18" },
+					{ "time": 1.2333, "name": "effect/jineng2/hx_jn2_lizi_19" },
+					{ "time": 1.2667, "name": "effect/jineng2/hx_jn2_lizi_20" },
+					{ "time": 1.3, "name": "effect/jineng2/hx_jn2_lizi_21" },
+					{ "time": 1.3333, "name": "effect/jineng2/hx_jn2_lizi_22" },
+					{ "time": 1.3667, "name": "effect/jineng2/hx_jn2_lizi_23" },
+					{ "time": 1.4, "name": null }
+				]
+			},
+			"effect/jineng2/hx_jn2_pose_0": {
+				"color": [
+					{ "time": 0.6667, "color": "00d1ff00" },
+					{ "time": 0.9333, "color": "00d2ffff" },
+					{ "time": 1.2, "color": "00d1ff00" }
+				],
+				"attachment": [
+					{ "time": 0.6667, "name": "effect/jineng2/hx_jn2_pose_00" },
+					{ "time": 0.7, "name": "effect/jineng2/hx_jn2_pose_01" },
+					{ "time": 0.7333, "name": "effect/jineng2/hx_jn2_pose_02" },
+					{ "time": 0.7667, "name": "effect/jineng2/hx_jn2_pose_03" },
+					{ "time": 0.8, "name": "effect/jineng2/hx_jn2_pose_04" },
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_pose_05" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_pose_06" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_pose_07" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_pose_08" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_pose_09" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_pose_10" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_pose_11" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_pose_12" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_pose_13" },
+					{ "time": 1.1333, "name": "effect/jineng2/hx_jn2_pose_14" },
+					{ "time": 1.1667, "name": "effect/jineng2/hx_jn2_pose_15" },
+					{ "time": 1.2, "name": "effect/jineng2/hx_jn2_pose_16" },
+					{ "time": 1.2333, "name": "effect/jineng2/hx_jn2_pose_17" },
+					{ "time": 1.2667, "name": "effect/jineng2/hx_jn2_pose_18" },
+					{ "time": 1.3, "name": "effect/jineng2/hx_jn2_pose_19" }
+				]
+			},
+			"effect/jineng2/hx_jn2_pose_00": {
+				"color": [
+					{ "time": 0.6333, "color": "ffffff00" },
+					{ "time": 0.9, "color": "ffffffff" },
+					{ "time": 1.1667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.6333, "name": "effect/jineng2/hx_jn2_pose_00" },
+					{ "time": 0.6667, "name": "effect/jineng2/hx_jn2_pose_01" },
+					{ "time": 0.7, "name": "effect/jineng2/hx_jn2_pose_02" },
+					{ "time": 0.7333, "name": "effect/jineng2/hx_jn2_pose_03" },
+					{ "time": 0.7667, "name": "effect/jineng2/hx_jn2_pose_04" },
+					{ "time": 0.8, "name": "effect/jineng2/hx_jn2_pose_05" },
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_pose_06" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_pose_07" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_pose_08" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_pose_09" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_pose_10" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_pose_11" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_pose_12" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_pose_13" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_pose_14" },
+					{ "time": 1.1333, "name": "effect/jineng2/hx_jn2_pose_15" },
+					{ "time": 1.1667, "name": "effect/jineng2/hx_jn2_pose_16" },
+					{ "time": 1.2, "name": "effect/jineng2/hx_jn2_pose_17" },
+					{ "time": 1.2333, "name": "effect/jineng2/hx_jn2_pose_18" },
+					{ "time": 1.2667, "name": "effect/jineng2/hx_jn2_pose_19" },
+					{ "time": 1.3, "name": "effect/jineng2/hx_jn2_pose_00" },
+					{ "time": 1.3333, "name": "effect/jineng2/hx_jn2_pose_01" },
+					{ "time": 1.3667, "name": "effect/jineng2/hx_jn2_pose_02" },
+					{ "time": 1.4, "name": "effect/jineng2/hx_jn2_pose_03" },
+					{ "time": 1.4333, "name": "effect/jineng2/hx_jn2_pose_04" },
+					{ "time": 1.4667, "name": "effect/jineng2/hx_jn2_pose_05" },
+					{ "time": 1.5, "name": "effect/jineng2/hx_jn2_pose_06" }
+				]
+			},
+			"effect/jineng2/hx_jn2_pose_1": {
+				"color": [
+					{ "time": 0.7, "color": "00d1ff00" },
+					{ "time": 0.9667, "color": "009cffff" },
+					{ "time": 1.2333, "color": "00d1ff00" }
+				],
+				"attachment": [
+					{ "time": 0.7, "name": "effect/jineng2/hx_jn2_pose_00" },
+					{ "time": 0.7333, "name": "effect/jineng2/hx_jn2_pose_01" },
+					{ "time": 0.7667, "name": "effect/jineng2/hx_jn2_pose_02" },
+					{ "time": 0.8, "name": "effect/jineng2/hx_jn2_pose_03" },
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_pose_04" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_pose_05" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_pose_06" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_pose_07" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_pose_08" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_pose_09" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_pose_10" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_pose_11" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_pose_12" },
+					{ "time": 1.1333, "name": "effect/jineng2/hx_jn2_pose_13" },
+					{ "time": 1.1667, "name": "effect/jineng2/hx_jn2_pose_14" },
+					{ "time": 1.2, "name": "effect/jineng2/hx_jn2_pose_15" },
+					{ "time": 1.2333, "name": "effect/jineng2/hx_jn2_pose_16" },
+					{ "time": 1.2667, "name": "effect/jineng2/hx_jn2_pose_17" },
+					{ "time": 1.3, "name": "effect/jineng2/hx_jn2_pose_18" },
+					{ "time": 1.3333, "name": "effect/jineng2/hx_jn2_pose_19" }
+				]
+			},
+			"effect/jineng2/hx_jn2_pose_2": {
+				"color": [
+					{ "time": 0.7333, "color": "00d1ff00" },
+					{ "time": 1, "color": "008bffff" },
+					{ "time": 1.2667, "color": "00d1ff00" }
+				],
+				"attachment": [
+					{ "time": 0.7333, "name": "effect/jineng2/hx_jn2_pose_00" },
+					{ "time": 0.7667, "name": "effect/jineng2/hx_jn2_pose_01" },
+					{ "time": 0.8, "name": "effect/jineng2/hx_jn2_pose_02" },
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_pose_03" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_pose_04" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_pose_05" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_pose_06" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_pose_07" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_pose_08" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_pose_09" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_pose_10" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_pose_11" },
+					{ "time": 1.1333, "name": "effect/jineng2/hx_jn2_pose_12" },
+					{ "time": 1.1667, "name": "effect/jineng2/hx_jn2_pose_13" },
+					{ "time": 1.2, "name": "effect/jineng2/hx_jn2_pose_14" },
+					{ "time": 1.2333, "name": "effect/jineng2/hx_jn2_pose_15" },
+					{ "time": 1.2667, "name": "effect/jineng2/hx_jn2_pose_16" },
+					{ "time": 1.3, "name": "effect/jineng2/hx_jn2_pose_17" },
+					{ "time": 1.3333, "name": "effect/jineng2/hx_jn2_pose_18" },
+					{ "time": 1.3667, "name": "effect/jineng2/hx_jn2_pose_19" }
+				]
+			},
+			"effect/jineng2/hx_jn2_pose_3": {
+				"color": [
+					{ "time": 0.7667, "color": "00d1ff00" },
+					{ "time": 1.0333, "color": "0077ffff" },
+					{ "time": 1.3, "color": "00d1ff00" }
+				],
+				"attachment": [
+					{ "time": 0.7333, "name": null },
+					{ "time": 0.7667, "name": "effect/jineng2/hx_jn2_pose_01" },
+					{ "time": 0.8, "name": "effect/jineng2/hx_jn2_pose_02" },
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_pose_03" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_pose_04" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_pose_05" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_pose_06" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_pose_07" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_pose_08" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_pose_09" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_pose_10" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_pose_11" },
+					{ "time": 1.1333, "name": "effect/jineng2/hx_jn2_pose_12" },
+					{ "time": 1.1667, "name": "effect/jineng2/hx_jn2_pose_13" },
+					{ "time": 1.2, "name": "effect/jineng2/hx_jn2_pose_14" },
+					{ "time": 1.2333, "name": "effect/jineng2/hx_jn2_pose_15" },
+					{ "time": 1.2667, "name": "effect/jineng2/hx_jn2_pose_16" },
+					{ "time": 1.3, "name": "effect/jineng2/hx_jn2_pose_17" },
+					{ "time": 1.3333, "name": "effect/jineng2/hx_jn2_pose_18" },
+					{ "time": 1.3667, "name": "effect/jineng2/hx_jn2_pose_19" }
+				]
+			},
+			"effect/jineng2/hx_jn2_sz_02": {
+				"color": [
+					{ "time": 1.2333, "color": "ffffffff" },
+					{ "time": 1.4, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.8, "name": "effect/jineng2/hx_jn2_sz_02" },
+					{ "time": 0.8333, "name": "effect/jineng2/hx_jn2_sz_03" },
+					{ "time": 0.8667, "name": "effect/jineng2/hx_jn2_sz_04" },
+					{ "time": 0.9, "name": "effect/jineng2/hx_jn2_sz_05" },
+					{ "time": 0.9333, "name": "effect/jineng2/hx_jn2_sz_06" },
+					{ "time": 0.9667, "name": "effect/jineng2/hx_jn2_sz_07" },
+					{ "time": 1, "name": "effect/jineng2/hx_jn2_sz_08" },
+					{ "time": 1.0333, "name": "effect/jineng2/hx_jn2_sz_09" },
+					{ "time": 1.0667, "name": "effect/jineng2/hx_jn2_sz_10" },
+					{ "time": 1.1, "name": "effect/jineng2/hx_jn2_sz_11" },
+					{ "time": 1.1333, "name": "effect/jineng2/hx_jn2_sz_12" },
+					{ "time": 1.1667, "name": "effect/jineng2/hx_jn2_sz_13" },
+					{ "time": 1.2, "name": "effect/jineng2/hx_jn2_sz_14" },
+					{ "time": 1.2333, "name": "effect/jineng2/hx_jn2_sz_15" },
+					{ "time": 1.2667, "name": "effect/jineng2/hx_jn2_sz_16" },
+					{ "time": 1.3, "name": "effect/jineng2/hx_jn2_sz_17" },
+					{ "time": 1.3333, "name": "effect/jineng2/hx_jn2_sz_18" },
+					{ "time": 1.3667, "name": "effect/jineng2/hx_jn2_sz_19" }
+				]
+			}
+		},
+		"bones": {
+			"pose": {
+				"translate": [
+					{ "time": 0.6333, "x": 468.19, "y": 338.75, "curve": 0.25, "c3": 0.75 },
+					{ "time": 0.9, "x": 1220.84, "y": 338.75 }
+				],
+				"scale": [
+					{ "time": 0.6333, "x": 3, "y": 3 }
+				]
+			},
+			"pose2": {
+				"translate": [
+					{ "time": 0.6667, "x": 653.3, "y": 338.75, "curve": 0.298, "c2": 0.2, "c3": 0.756 },
+					{ "time": 0.9333, "x": 1220.84, "y": 338.75 }
+				],
+				"scale": [
+					{ "time": 0.6667, "x": 4, "y": 3 },
+					{ "time": 0.9333, "x": 3, "y": 3 }
+				]
+			},
+			"pose3": {
+				"translate": [
+					{ "time": 0.7, "x": 653.3, "y": 338.75, "curve": 0.298, "c2": 0.2, "c3": 0.756 },
+					{ "time": 0.9667, "x": 1220.84, "y": 338.75 }
+				],
+				"scale": [
+					{ "time": 0.7, "x": 4, "y": 3 },
+					{ "time": 0.9667, "x": 3, "y": 3 }
+				]
+			},
+			"pose4": {
+				"translate": [
+					{ "time": 0.7333, "x": 653.3, "y": 338.75, "curve": 0.298, "c2": 0.2, "c3": 0.756 },
+					{ "time": 1, "x": 1220.84, "y": 338.75 }
+				],
+				"scale": [
+					{ "time": 0.7333, "x": 4, "y": 3 },
+					{ "time": 1, "x": 3, "y": 3 }
+				]
+			},
+			"pose5": {
+				"translate": [
+					{ "time": 0.7667, "x": 653.3, "y": 338.75, "curve": 0.298, "c2": 0.2, "c3": 0.756 },
+					{ "time": 1.0333, "x": 1220.84, "y": 338.75 }
+				],
+				"scale": [
+					{ "time": 0.7667, "x": 4, "y": 3 },
+					{ "time": 1.0333, "x": 3, "y": 3 }
+				]
+			},
+			"lizi": {
+				"translate": [
+					{ "time": 0.8, "x": 1515.12, "y": 431.88 }
+				],
+				"scale": [
+					{ "time": 0.8, "x": 3, "y": 3 }
+				]
+			},
+			"sz": {
+				"translate": [
+					{ "time": 0.8, "x": 1596.54, "y": 431.88 }
+				],
+				"scale": [
+					{ "time": 0.8, "x": 2, "y": 2 },
+					{ "time": 1.4, "x": 3, "y": 3 }
+				]
+			},
+			"dg": {
+				"rotate": [
+					{ "time": 0.8, "angle": -42.26 }
+				],
+				"translate": [
+					{ "time": 0.8, "x": 1530.81, "y": 506.94 }
+				],
+				"scale": [
+					{ "time": 0.8 },
+					{ "time": 0.9, "x": 3, "y": 3 },
+					{ "time": 1.1333, "x": 6, "y": 2 }
+				]
+			},
+			"dg2": {
+				"rotate": [
+					{ "time": 0.8333, "angle": 43.78 }
+				],
+				"translate": [
+					{ "time": 0.8333, "x": 1642.56, "y": 435.42 }
+				],
+				"scale": [
+					{ "time": 0.8333, "x": 0.441, "y": 0.441 },
+					{ "time": 0.9333, "x": 2.441, "y": 2.441 },
+					{ "time": 1.1667, "x": 3, "y": 1.441 }
+				]
+			},
+			"dg3": {
+				"rotate": [
+					{ "time": 0.8333, "angle": 102.47 }
+				],
+				"translate": [
+					{ "time": 0.8333, "x": 1615.74, "y": 462.24 }
+				],
+				"scale": [
+					{ "time": 0.8333, "x": 0.441, "y": 0.441 },
+					{ "time": 0.9333, "x": 1.5 },
+					{ "time": 1.1667, "x": 3, "y": 1.441 }
+				]
+			},
+			"dg4": {
+				"rotate": [
+					{ "time": 0.8, "angle": 20.52 }
+				],
+				"translate": [
+					{ "time": 0.8, "x": 1092.75, "y": 234.27 }
+				],
+				"scale": [
+					{ "time": 0.8 },
+					{ "time": 0.9, "x": 3, "y": 3 },
+					{ "time": 1.1333, "x": 6, "y": 2 }
+				]
+			}
+		},
+		"drawOrder": [
+			{ "time": 0.1333 },
+			{ "time": 0.7 }
+		]
+	}
+}
+}

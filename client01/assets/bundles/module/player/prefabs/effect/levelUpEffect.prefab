@@ -1,0 +1,572 @@
+[
+   {
+      "__type__": "cc.Prefab", 
+      "_name": "", 
+      "_native": "", 
+      "_objFlags": 0, 
+      "asyncLoadAssets": false, 
+      "data": {
+         "__id__": 1
+      }, 
+      "optimizationPolicy": 0, 
+      "readonly": false
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [
+         {
+            "__id__": 2
+         }, 
+         {
+            "__id__": 5
+         }, 
+         {
+            "__id__": 11
+         }
+      ], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [
+         {
+            "__id__": 14
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 84, 
+         "width": 43
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "levelUpEffect", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": null, 
+      "_prefab": {
+         "__id__": 15
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            0, 
+            100, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [
+         {
+            "__id__": 3
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 64, 
+         "width": 215
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "levelUpEffectSpine", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": {
+         "__id__": 1
+      }, 
+      "_prefab": {
+         "__id__": 4
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            0, 
+            0, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "_N$_defaultCacheMode": 0, 
+      "_N$debugBones": false, 
+      "_N$debugMesh": false, 
+      "_N$debugSlots": false, 
+      "_N$enableBatch": false, 
+      "_N$skeletonData": null, 
+      "_N$useTint": false, 
+      "__type__": "2febaj20bhOU7ukbli3i+xo", 
+      "_accTime": 0, 
+      "_animationName": "", 
+      "_animationQueue": [], 
+      "_cacheMode": 0, 
+      "_curFrame": null, 
+      "_enabled": true, 
+      "_frameCache": null, 
+      "_headAniInfo": null, 
+      "_id": "", 
+      "_isAniComplete": true, 
+      "_materials": [
+         {
+            "__uuid__": "7afd064b-113f-480e-b793-8817d19f63c3"
+         }
+      ], 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_playCount": 0, 
+      "_playTimes": 0, 
+      "_preCacheMode": 0, 
+      "_skeletonCache": null, 
+      "_source": "resources/spine/ui/common_tyz_tishengxji/common_tyz_tishengxji.json", 
+      "defaultAnimation": "", 
+      "defaultSkin": "default", 
+      "loop": true, 
+      "node": {
+         "__id__": 2
+      }, 
+      "paused": false, 
+      "premultipliedAlpha": true, 
+      "timeScale": 1
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__uuid__": "cd0b782f-b989-4954-a051-9638f5342980"
+      }, 
+      "fileId": "2eKqa4BNZJMZz7APYWQZHT", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [
+         {
+            "__id__": 6
+         }
+      ], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [
+         {
+            "__id__": 9
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 80, 
+         "width": 43
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "levelUpNumEffects", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": {
+         "__id__": 1
+      }, 
+      "_prefab": {
+         "__id__": 10
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            22, 
+            0, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [
+         {
+            "__id__": 7
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 84, 
+         "width": 43
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "levelUpNumEffect", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": {
+         "__id__": 5
+      }, 
+      "_prefab": {
+         "__id__": 8
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            0, 
+            0, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "_N$_defaultCacheMode": 0, 
+      "_N$debugBones": false, 
+      "_N$debugMesh": false, 
+      "_N$debugSlots": false, 
+      "_N$enableBatch": false, 
+      "_N$skeletonData": null, 
+      "_N$useTint": false, 
+      "__type__": "2febaj20bhOU7ukbli3i+xo", 
+      "_accTime": 0, 
+      "_animationName": "common_tyz_tishengxjisz", 
+      "_animationQueue": [], 
+      "_cacheMode": 0, 
+      "_curFrame": null, 
+      "_enabled": true, 
+      "_frameCache": null, 
+      "_headAniInfo": null, 
+      "_id": "", 
+      "_isAniComplete": true, 
+      "_materials": [
+         {
+            "__uuid__": "7afd064b-113f-480e-b793-8817d19f63c3"
+         }
+      ], 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_playCount": 0, 
+      "_playTimes": 0, 
+      "_preCacheMode": 0, 
+      "_skeletonCache": null, 
+      "_source": "resources/spine/ui/common_tyz_tishengxjisz/common_tyz_tishengxjisz.json", 
+      "defaultAnimation": "", 
+      "defaultSkin": "default", 
+      "loop": true, 
+      "node": {
+         "__id__": 6
+      }, 
+      "paused": false, 
+      "premultipliedAlpha": true, 
+      "timeScale": 1
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__uuid__": "cd0b782f-b989-4954-a051-9638f5342980"
+      }, 
+      "fileId": "7dX+Xtiz9EmZVblFl/qeV1", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }, 
+   {
+      "_N$affectedByScale": false, 
+      "_N$cellSize": {
+         "__type__": "cc.Size", 
+         "height": 40, 
+         "width": 40
+      }, 
+      "_N$horizontalDirection": 0, 
+      "_N$layoutType": 1, 
+      "_N$paddingBottom": 0, 
+      "_N$paddingLeft": 0, 
+      "_N$paddingRight": 0, 
+      "_N$paddingTop": 0, 
+      "_N$spacingX": -12, 
+      "_N$spacingY": 0, 
+      "_N$startAxis": 0, 
+      "_N$verticalDirection": 1, 
+      "__type__": "cc.Layout", 
+      "_enabled": true, 
+      "_id": "", 
+      "_layoutSize": {
+         "__type__": "cc.Size", 
+         "height": 80, 
+         "width": 43
+      }, 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_resize": 1, 
+      "node": {
+         "__id__": 5
+      }
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__uuid__": "cd0b782f-b989-4954-a051-9638f5342980"
+      }, 
+      "fileId": "fbSacGvYtEMI9ZWOKm42+U", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [
+         {
+            "__id__": 12
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 40, 
+         "width": 72
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "levelUpNum", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": {
+         "__id__": 1
+      }, 
+      "_prefab": {
+         "__id__": 13
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            22, 
+            2, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "_N$cacheMode": 0, 
+      "_N$file": {
+         "__uuid__": "2f657827-a727-4cc6-8f7f-a655dcc5c1be"
+      }, 
+      "_N$fontFamily": "Arial", 
+      "_N$horizontalAlign": 1, 
+      "_N$overflow": 0, 
+      "_N$string": "99", 
+      "_N$verticalAlign": 1, 
+      "__type__": "37b6eH3tItKWJynwOXvDJlg", 
+      "_batchAsBitmap": false, 
+      "_dstBlendFactor": 771, 
+      "_enableWrapText": true, 
+      "_enabled": true, 
+      "_fontSize": 52, 
+      "_id": "", 
+      "_isSystemFontUsed": false, 
+      "_lineHeight": 40, 
+      "_materials": [
+         {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+         }
+      ], 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_spacingX": -10, 
+      "_srcBlendFactor": 770, 
+      "_string": "99", 
+      "_styleFlags": 0, 
+      "_underlineHeight": 0, 
+      "node": {
+         "__id__": 11
+      }
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__uuid__": "cd0b782f-b989-4954-a051-9638f5342980"
+      }, 
+      "fileId": "bcAPd/8xFHJbb3RHOPwZ1g", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }, 
+   {
+      "__type__": "0f95c/owHZHMYMRFgAruTs4", 
+      "_enabled": true, 
+      "_id": "", 
+      "_name": "", 
+      "_objFlags": 0, 
+      "levelUpEffect": {
+         "__id__": 3
+      }, 
+      "levelUpNum": {
+         "__id__": 12
+      }, 
+      "levelUpNumEffect": {
+         "__id__": 7
+      }, 
+      "levelUpNumEffects": {
+         "__id__": 5
+      }, 
+      "node": {
+         "__id__": 1
+      }
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__uuid__": "cd0b782f-b989-4954-a051-9638f5342980"
+      }, 
+      "fileId": "", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }
+]

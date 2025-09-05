@@ -1,0 +1,51 @@
+{
+"skeleton": { "hash": "3nhREVOOj0+z3xMPFXewOF7LaHg", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗_玄武/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji_hit", "parent": "effect" }
+],
+"slots": [
+	{ "name": "effect/xw_gj_hit/xw_gj_hit_00", "bone": "gongji_hit" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/xw_gj_hit/xw_gj_hit_00": {
+				"effect/xw_gj_hit/xw_gj_hit_00": { "width": 1200, "height": 1200 },
+				"effect/xw_gj_hit/xw_gj_hit_02": { "width": 1200, "height": 1200 },
+				"effect/xw_gj_hit/xw_gj_hit_04": { "width": 1200, "height": 1200 },
+				"effect/xw_gj_hit/xw_gj_hit_06": { "width": 1200, "height": 1200 },
+				"effect/xw_gj_hit/xw_gj_hit_08": { "width": 1200, "height": 1200 },
+				"effect/xw_gj_hit/xw_gj_hit_10": { "width": 1200, "height": 1200 },
+				"effect/xw_gj_hit/xw_gj_hit_12": { "width": 1200, "height": 1200 },
+				"effect/xw_gj_hit/xw_gj_hit_14": { "width": 1200, "height": 1200 },
+				"effect/xw_gj_hit/xw_gj_hit_16": { "width": 1200, "height": 1200 },
+				"effect/xw_gj_hit/xw_gj_hit_18": { "width": 1200, "height": 1200 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss07_1": {
+		"slots": {
+			"effect/xw_gj_hit/xw_gj_hit_00": {
+				"attachment": [
+					{ "name": "effect/xw_gj_hit/xw_gj_hit_00" },
+					{ "time": 0.0667, "name": "effect/xw_gj_hit/xw_gj_hit_02" },
+					{ "time": 0.1333, "name": "effect/xw_gj_hit/xw_gj_hit_04" },
+					{ "time": 0.2, "name": "effect/xw_gj_hit/xw_gj_hit_06" },
+					{ "time": 0.2667, "name": "effect/xw_gj_hit/xw_gj_hit_08" },
+					{ "time": 0.3333, "name": "effect/xw_gj_hit/xw_gj_hit_10" },
+					{ "time": 0.4, "name": "effect/xw_gj_hit/xw_gj_hit_12" },
+					{ "time": 0.4667, "name": "effect/xw_gj_hit/xw_gj_hit_14" },
+					{ "time": 0.5333, "name": "effect/xw_gj_hit/xw_gj_hit_16" },
+					{ "time": 0.6, "name": "effect/xw_gj_hit/xw_gj_hit_18" },
+					{ "time": 0.6667, "name": null }
+				]
+			}
+		}
+	}
+}
+}

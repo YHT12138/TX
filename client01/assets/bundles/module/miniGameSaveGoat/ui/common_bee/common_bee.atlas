@@ -1,0 +1,27 @@
+
+common_bee.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bee1
+  rotate: false
+  xy: 77, 38
+  size: 43, 29
+  orig: 43, 29
+  offset: 0, 0
+  index: -1
+bee2
+  rotate: true
+  xy: 77, 9
+  size: 28, 43
+  orig: 28, 43
+  offset: 0, 0
+  index: -1
+bee3
+  rotate: false
+  xy: 1, 1
+  size: 75, 66
+  orig: 75, 66
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,38 @@
+{
+  "__type__": "cc.Material",
+  "_name": "power-save-bg-mat",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "5e8121c3-3f0d-4cd2-a75e-ea91be5ac04a"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "mid_color": {
+          "__type__": "cc.Color",
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        },
+        "side_color": {
+          "__type__": "cc.Color",
+          "r": 28,
+          "g": 21,
+          "b": 0,
+          "a": 255
+        },
+        "side_position": 0.9,
+        "repeat_tex": {
+          "__uuid__": "e0dcc1ba-c056-4a65-a846-b2f163a31fd2"
+        },
+        "repeat_tex_blend": 0
+      },
+      "defines": {
+        "USE_TEXTURE": false
+      }
+    }
+  }
+}

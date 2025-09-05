@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "1006f88b-c2d1-49b8-8923-be35cb9b2ed5",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_haidao_skill_01_1": {
+      "ver": "1.0.6",
+      "uuid": "b666fa32-d1aa-4bcc-b302-9aee53c3c55d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "1006f88b-c2d1-49b8-8923-be35cb9b2ed5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -2,
+      "offsetY": -25,
+      "trimX": 2,
+      "trimY": 56,
+      "width": 504,
+      "height": 450,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

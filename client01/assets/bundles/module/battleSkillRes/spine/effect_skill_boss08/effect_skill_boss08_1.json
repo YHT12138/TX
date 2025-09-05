@@ -1,0 +1,62 @@
+{
+"skeleton": { "hash": "m/cQXC4gugqVFqJ+BtWJaNi0TVk", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗-青龙/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gj_sd", "parent": "effect" }
+],
+"slots": [
+	{ "name": "effect/ql_gj_sd/ql_gj_sd_07", "bone": "gj_sd" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/ql_gj_sd/ql_gj_sd_07": {
+				"effect/ql_gj_sd/ql_gj_sd_08": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_10": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_12": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_14": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_16": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_18": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_20": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_22": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_24": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_26": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_28": { "width": 1148, "height": 1480 },
+				"effect/ql_gj_sd/ql_gj_sd_30": { "width": 1148, "height": 1480 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss08_1": {
+		"slots": {
+			"effect/ql_gj_sd/ql_gj_sd_07": {
+				"attachment": [
+					{ "time": 0.2667, "name": "effect/ql_gj_sd/ql_gj_sd_08" },
+					{ "time": 0.3333, "name": "effect/ql_gj_sd/ql_gj_sd_10" },
+					{ "time": 0.4, "name": "effect/ql_gj_sd/ql_gj_sd_12" },
+					{ "time": 0.4667, "name": "effect/ql_gj_sd/ql_gj_sd_14" },
+					{ "time": 0.5333, "name": "effect/ql_gj_sd/ql_gj_sd_16" },
+					{ "time": 0.6, "name": "effect/ql_gj_sd/ql_gj_sd_18" },
+					{ "time": 0.6667, "name": "effect/ql_gj_sd/ql_gj_sd_20" },
+					{ "time": 0.7333, "name": "effect/ql_gj_sd/ql_gj_sd_22" },
+					{ "time": 0.8, "name": "effect/ql_gj_sd/ql_gj_sd_24" },
+					{ "time": 0.8667, "name": "effect/ql_gj_sd/ql_gj_sd_26" },
+					{ "time": 0.9333, "name": "effect/ql_gj_sd/ql_gj_sd_28" },
+					{ "time": 1, "name": "effect/ql_gj_sd/ql_gj_sd_30" },
+					{ "time": 1.0667, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"gj_sd": {
+				"translate": [
+					{ "time": 0.2667, "x": -32.42, "y": 505.35 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a96e6e91-da3a-41c5-be77-d691ee10b39e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 69,
+  "height": 64,
+  "platformSettings": {},
+  "subMetas": {
+    "gaizao_icon_quganhui3": {
+      "ver": "1.0.6",
+      "uuid": "17a4baf7-a2b8-4ba5-94c2-ca1886a328be",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a96e6e91-da3a-41c5-be77-d691ee10b39e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 6,
+      "width": 68,
+      "height": 52,
+      "rawWidth": 69,
+      "rawHeight": 64,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

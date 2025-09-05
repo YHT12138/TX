@@ -1,0 +1,77 @@
+{
+"skeleton": { "hash": "O+G+YRdmz/HVjnT4p91MA8wB5ak", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/黄月英_补充技能特效", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "buff_sl", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/hyy_bd2_sl/hyy_bd2_sl_00", "bone": "buff_sl" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/hyy_bd2_sl/hyy_bd2_sl_00": {
+				"images/hyy_bd2_sl/hyy_bd2_sl_00": { "width": 638, "height": 514 },
+				"images/hyy_bd2_sl/hyy_bd2_sl_02": { "width": 638, "height": 514 },
+				"images/hyy_bd2_sl/hyy_bd2_sl_04": { "width": 638, "height": 514 },
+				"images/hyy_bd2_sl/hyy_bd2_sl_06": { "width": 638, "height": 514 },
+				"images/hyy_bd2_sl/hyy_bd2_sl_08": { "width": 638, "height": 514 },
+				"images/hyy_bd2_sl/hyy_bd2_sl_10": { "width": 638, "height": 514 },
+				"images/hyy_bd2_sl/hyy_bd2_sl_12": { "width": 638, "height": 514 },
+				"images/hyy_bd2_sl/hyy_bd2_sl_14": { "width": 638, "height": 514 },
+				"images/hyy_bd2_sl/hyy_bd2_sl_16": { "width": 638, "height": 514 },
+				"images/hyy_bd2_sl/hyy_bd2_sl_18": { "width": 638, "height": 514 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_buff_skill_04_1": {
+		"slots": {
+			"images/hyy_bd2_sl/hyy_bd2_sl_00": {
+				"attachment": [
+					{ "name": "images/hyy_bd2_sl/hyy_bd2_sl_00" },
+					{ "time": 0.0667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_02" },
+					{ "time": 0.1333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_04" },
+					{ "time": 0.2, "name": "images/hyy_bd2_sl/hyy_bd2_sl_06" },
+					{ "time": 0.2667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_08" },
+					{ "time": 0.3333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_10" },
+					{ "time": 0.4, "name": "images/hyy_bd2_sl/hyy_bd2_sl_12" },
+					{ "time": 0.4667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_14" },
+					{ "time": 0.5333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_16" },
+					{ "time": 0.6, "name": "images/hyy_bd2_sl/hyy_bd2_sl_18" },
+					{ "time": 0.6667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_00" },
+					{ "time": 0.7333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_02" },
+					{ "time": 0.8, "name": "images/hyy_bd2_sl/hyy_bd2_sl_04" },
+					{ "time": 0.8667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_06" },
+					{ "time": 0.9333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_08" },
+					{ "time": 1, "name": "images/hyy_bd2_sl/hyy_bd2_sl_10" },
+					{ "time": 1.0667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_12" },
+					{ "time": 1.1333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_14" },
+					{ "time": 1.2, "name": "images/hyy_bd2_sl/hyy_bd2_sl_16" },
+					{ "time": 1.2667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_18" },
+					{ "time": 1.3333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_00" },
+					{ "time": 1.4, "name": "images/hyy_bd2_sl/hyy_bd2_sl_02" },
+					{ "time": 1.4667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_04" },
+					{ "time": 1.5333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_06" },
+					{ "time": 1.6, "name": "images/hyy_bd2_sl/hyy_bd2_sl_08" },
+					{ "time": 1.6667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_10" },
+					{ "time": 1.7333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_12" },
+					{ "time": 1.8, "name": "images/hyy_bd2_sl/hyy_bd2_sl_14" },
+					{ "time": 1.8667, "name": "images/hyy_bd2_sl/hyy_bd2_sl_16" },
+					{ "time": 1.9333, "name": "images/hyy_bd2_sl/hyy_bd2_sl_18" },
+					{ "time": 2, "name": "images/hyy_bd2_sl/hyy_bd2_sl_00" }
+				]
+			}
+		},
+		"bones": {
+			"buff_sl": {
+				"translate": [
+					{ "y": 253.24 }
+				]
+			}
+		}
+	}
+}
+}

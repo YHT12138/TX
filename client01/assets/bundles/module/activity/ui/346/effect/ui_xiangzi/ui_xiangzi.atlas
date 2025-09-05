@@ -1,0 +1,27 @@
+
+ui_xiangzi.png
+size: 256, 256
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+huangxing_00000
+  rotate: true
+  xy: 2, 2
+  size: 26, 32
+  orig: 720, 1280
+  offset: 543, 241
+  index: -1
+lizi_00000
+  rotate: false
+  xy: 36, 2
+  size: 26, 26
+  orig: 720, 1280
+  offset: 350, 626
+  index: -1
+xiangzi
+  rotate: false
+  xy: 2, 30
+  size: 102, 104
+  orig: 720, 1280
+  offset: 603, 711
+  index: -1

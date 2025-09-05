@@ -1,0 +1,34 @@
+# CocosCreator3.0资源管理方案
+## CocosCreator3.0内置的资源管理方案([传送门](https://docs.cocos.com/creator/3.0/manual/zh/asset/release-manager.html))
+### 核心要点
+- 资源引用计数
+   - 只对静态依赖进行引用计数（静态依赖指的是运行前就可以知道的依赖关系——比如meta、Scene或者Prefab文件中记录的依赖关系）
+   - 代码中动态加载的资源不自动进行引用计数，但是该资源依赖的其他资源会自动引用计数处理（因为这层依赖关系是静态依赖关系，参考上面一条）
+   - 所有资源类型的类均继承cc.Asset，都有addRef和decRef的增/减引用计数的方法
+- 依赖关系记录
+   - 引擎会记录每一个资源的依赖情况，可通过cc.assetManager.dependUtil这个工具类去获取每一个资源的依赖关系记录
+   - 如果出现Prefab嵌套，我们依然能够通过cc.assetManager.dependUtil.getDepsRecursively获取包含内部嵌套Prefab的依赖关系记录
+- 基于Scene的资源自动释放
+   - 每一个Scene文件在Hierachy窗口(非Asset窗口)选择后，会出现AutoReleaseAssets的选项，默认不勾选，不勾选时，切换Scene上一个Scene加载的资源缓存不会清理。
+   - 动态加载的资源切换场景不会被自动清理，无论你在加载后有否增加其引用计数
+   - 清理的资源有静态依赖，引擎会自动检查被依赖资源是否能够进行清理（Prefab、SpriteFrame等）
+- 手动释放API
+   - 如果资源还显示在界面，手动清理会导致渲染报错，必须要先移除或者Destroy对应的node后再清理
+   - 动态加载的资源，调用其decRef方法可能会触发其自动清理（refCount为0）
+   - 调用cc.assetManager.releaseAsset不会检查当前资源引用计数，会直接释放
+- 基于AssetBundle的资源分包
+   - 类似于资源Group，将不同的资源打包到同一个文件
+   - Asset/resources目录是内置的一个AssetBundle
+   - 对于Bundle依赖的外部资源，可以通过内联打到包内（占用空间和内存变大），或者依赖外部bundle的方式实现。但是依赖的Bundle不会自动加载
+   - 加载bundle不会加载bundle的资源，只会加载一个索引，内部资源需要额外加载
+- 类架构
+   - 无论cc.resource还是cc.bundle，最终都是调用到cc.AssetManager，所以这个类是核心
+   - 缓存的资源放在了cc.assetManager的assets变量，缓存的bundle放在bundles字段
+   - cc.assetManager内部的pipeline可以插入任务，以便自定义加载流程或者监控流程
+- 资源的类型
+   - 所有继承cc.Asset的都是资源
+
+### 总结
+- 引擎只会在Scene勾选AutoReleaseAssets情况下，在切换Scene时，清理静态依赖的资源（即Scene中原本有的以及依赖的）
+- 手动加载的资源必须手动清理，引擎不会自动清理（即使切换了场景）
+- Scene、Bundle、Prefab均可看作是资源的集合

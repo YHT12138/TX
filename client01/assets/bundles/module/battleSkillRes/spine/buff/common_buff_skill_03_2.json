@@ -1,0 +1,67 @@
+{
+"skeleton": { "hash": "zEZ0tmi4V0y6f/EdOfvirdtnRmE", "spine": "3.8.99", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bd", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/bingdong_00000", "bone": "bd" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/bingdong_00000": {
+				"images/bingdong_00000": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00002": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00004": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00006": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00008": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00010": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00012": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00014": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00016": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00018": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00020": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00022": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00024": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00026": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 },
+				"images/bingdong_00028": { "x": 0.5, "y": 0.5, "width": 446, "height": 502 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"images/bingdong_00000": {
+				"attachment": [
+					{ "name": "images/bingdong_00000" },
+					{ "time": 0.0667, "name": "images/bingdong_00002" },
+					{ "time": 0.1333, "name": "images/bingdong_00004" },
+					{ "time": 0.2, "name": "images/bingdong_00006" },
+					{ "time": 0.2667, "name": "images/bingdong_00008" },
+					{ "time": 0.3333, "name": "images/bingdong_00010" },
+					{ "time": 0.4, "name": "images/bingdong_00012" },
+					{ "time": 0.4667, "name": "images/bingdong_00014" },
+					{ "time": 0.5333, "name": "images/bingdong_00016" },
+					{ "time": 0.6, "name": "images/bingdong_00018" },
+					{ "time": 0.6667, "name": "images/bingdong_00020" },
+					{ "time": 0.7333, "name": "images/bingdong_00022" },
+					{ "time": 0.8, "name": "images/bingdong_00024" },
+					{ "time": 0.8667, "name": "images/bingdong_00026" },
+					{ "time": 0.9333, "name": "images/bingdong_00028" },
+					{ "time": 1, "name": "images/bingdong_00000" }
+				]
+			}
+		},
+		"bones": {
+			"bd": {
+				"translate": [
+					{ "y": 251.33 }
+				]
+			}
+		}
+	}
+}
+}

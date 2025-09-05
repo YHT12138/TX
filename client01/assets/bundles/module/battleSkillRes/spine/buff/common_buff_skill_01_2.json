@@ -1,0 +1,67 @@
+{
+"skeleton": { "hash": "fg8BV71GK48qQqjCrmYL1ZHoTeE", "spine": "3.8.99", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "hf", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/huifu_00000", "bone": "hf" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/huifu_00000": {
+				"images/huifu_00000": { "width": 560, "height": 752 },
+				"images/huifu_00002": { "width": 560, "height": 752 },
+				"images/huifu_00004": { "width": 560, "height": 752 },
+				"images/huifu_00006": { "width": 560, "height": 752 },
+				"images/huifu_00008": { "width": 560, "height": 752 },
+				"images/huifu_00010": { "width": 560, "height": 752 },
+				"images/huifu_00012": { "width": 560, "height": 752 },
+				"images/huifu_00014": { "width": 560, "height": 752 },
+				"images/huifu_00016": { "width": 560, "height": 752 },
+				"images/huifu_00018": { "width": 560, "height": 752 },
+				"images/huifu_00020": { "width": 560, "height": 752 },
+				"images/huifu_00022": { "width": 560, "height": 752 },
+				"images/huifu_00024": { "width": 560, "height": 752 },
+				"images/huifu_00026": { "width": 560, "height": 752 },
+				"images/huifu_00028": { "width": 560, "height": 752 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"images/huifu_00000": {
+				"attachment": [
+					{ "name": "images/huifu_00000" },
+					{ "time": 0.0667, "name": "images/huifu_00002" },
+					{ "time": 0.1333, "name": "images/huifu_00004" },
+					{ "time": 0.2, "name": "images/huifu_00006" },
+					{ "time": 0.2667, "name": "images/huifu_00008" },
+					{ "time": 0.3333, "name": "images/huifu_00010" },
+					{ "time": 0.4, "name": "images/huifu_00012" },
+					{ "time": 0.4667, "name": "images/huifu_00014" },
+					{ "time": 0.5333, "name": "images/huifu_00016" },
+					{ "time": 0.6, "name": "images/huifu_00018" },
+					{ "time": 0.6667, "name": "images/huifu_00020" },
+					{ "time": 0.7333, "name": "images/huifu_00022" },
+					{ "time": 0.8, "name": "images/huifu_00024" },
+					{ "time": 0.8667, "name": "images/huifu_00026" },
+					{ "time": 0.9333, "name": "images/huifu_00028" },
+					{ "time": 1, "name": "images/huifu_00000" }
+				]
+			}
+		},
+		"bones": {
+			"hf": {
+				"translate": [
+					{ "y": 558.9 }
+				]
+			}
+		}
+	}
+}
+}

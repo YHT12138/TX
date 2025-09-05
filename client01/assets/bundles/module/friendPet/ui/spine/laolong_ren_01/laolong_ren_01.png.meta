@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "53e5e617-a047-488a-8b5a-07c356950ef7",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "laolong_ren_01": {
+      "ver": "1.0.6",
+      "uuid": "c67a682a-694c-4109-9995-ccd7b8d706b2",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "53e5e617-a047-488a-8b5a-07c356950ef7",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 24.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 507,
+      "height": 459,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

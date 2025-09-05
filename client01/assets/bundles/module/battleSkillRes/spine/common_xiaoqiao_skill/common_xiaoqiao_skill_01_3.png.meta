@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "ffcc65e6-f079-497d-b9d0-6a13573c86bc",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_xiaoqiao_skill_01_3": {
+      "ver": "1.0.6",
+      "uuid": "92f0a4ed-6390-41a3-be71-82bfe4cb6fb7",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "ffcc65e6-f079-497d-b9d0-6a13573c86bc",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -32,
+      "offsetY": 22.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 188,
+      "height": 463,
+      "rawWidth": 256,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

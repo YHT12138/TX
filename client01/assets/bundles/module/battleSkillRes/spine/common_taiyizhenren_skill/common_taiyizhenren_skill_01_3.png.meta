@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "4e156195-f964-419c-8064-052f8fdba4a4",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 2048,
+  "height": 2048,
+  "platformSettings": {},
+  "subMetas": {
+    "common_taiyizhenren_skill_01_3": {
+      "ver": "1.0.6",
+      "uuid": "52de3814-1bed-4a56-92d2-bfe63f15037d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "4e156195-f964-419c-8064-052f8fdba4a4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -3,
+      "offsetY": 510.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 2038,
+      "height": 1023,
+      "rawWidth": 2048,
+      "rawHeight": 2048,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

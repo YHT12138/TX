@@ -1,0 +1,25 @@
+{
+  "name": "buildoccupy-gizmo",
+  "version": "0.0.1",
+  "description": "The package template for getting started.",
+  "author": "Cocos Creator",
+  "main": "main.js",
+  "main-menu": {
+    "i18n:MAIN_MENU.package.title/buildoccupy-gizmo/open": {
+      "message": "buildoccupy-gizmo:open"
+    },
+    "i18n:MAIN_MENU.package.title/buildoccupy-gizmo/hello": {
+      "message": "buildoccupy-gizmo:say-hello"
+    }
+  },
+  "panel": {
+    "main": "panel/index.js",
+    "type": "dockable",
+    "title": "buildoccupy-gizmo",
+    "width": 400,
+    "height": 300
+  },
+  "gizmos": {
+    "BuildOccupy": "packages://buildoccupy-gizmo/buildoccupy-gizmo.js"
+}
+}

@@ -1,0 +1,128 @@
+[
+   {
+      "__type__": "cc.Prefab", 
+      "_name": "", 
+      "_native": "", 
+      "_objFlags": 0, 
+      "asyncLoadAssets": false, 
+      "data": {
+         "__id__": 1
+      }, 
+      "optimizationPolicy": 0, 
+      "readonly": false
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 252, 
+         "g": 252, 
+         "r": 252
+      }, 
+      "_components": [
+         {
+            "__id__": 2
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 805.59, 
+         "width": 908.31
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "common_skill_huikan_1", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": null, 
+      "_prefab": {
+         "__id__": 3
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            0, 
+            0, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "_N$_defaultCacheMode": 1, 
+      "_N$debugBones": false, 
+      "_N$debugMesh": false, 
+      "_N$debugSlots": false, 
+      "_N$enableBatch": false, 
+      "_N$skeletonData": null, 
+      "_N$useTint": false, 
+      "__type__": "2febaj20bhOU7ukbli3i+xo", 
+      "_accTime": 0, 
+      "_animationName": "common_wudalang_skill_01_1", 
+      "_animationQueue": [], 
+      "_cacheMode": 1, 
+      "_curFrame": null, 
+      "_enabled": true, 
+      "_frameCache": null, 
+      "_headAniInfo": null, 
+      "_id": "", 
+      "_isAniComplete": true, 
+      "_materials": [
+         {
+            "__uuid__": "7afd064b-113f-480e-b793-8817d19f63c3"
+         }
+      ], 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_playCount": 0, 
+      "_playTimes": 1, 
+      "_preCacheMode": 1, 
+      "_skeletonCache": null, 
+      "_source": "battleSkillRes/spine/common_wudalang_skill/common_wudalang_skill_01_1.json", 
+      "defaultAnimation": "common_wudalang_skill_01_1", 
+      "defaultSkin": "default", 
+      "loop": false, 
+      "node": {
+         "__id__": 1
+      }, 
+      "paused": false, 
+      "premultipliedAlpha": true, 
+      "timeScale": 1
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__id__": 0
+      }, 
+      "fileId": "", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }
+]

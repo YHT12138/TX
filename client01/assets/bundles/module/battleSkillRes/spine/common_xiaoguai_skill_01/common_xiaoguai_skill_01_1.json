@@ -1,0 +1,40 @@
+{
+"skeleton": { "hash": "h4zu+Jp/+sm1PumYNOEpVrl35UE", "spine": "3.8.99", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "cc", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/chuanci_hit_00000", "bone": "cc" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/chuanci_hit_00000": {
+				"images/chuanci_hit_00000": { "width": 600, "height": 600 },
+				"images/chuanci_hit_00002": { "width": 600, "height": 600 },
+				"images/chuanci_hit_00004": { "width": 600, "height": 600 },
+				"images/chuanci_hit_00006": { "width": 600, "height": 600 },
+				"images/chuanci_hit_00008": { "width": 600, "height": 600 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_xiaoguai_skill_01_1": {
+		"slots": {
+			"images/chuanci_hit_00000": {
+				"attachment": [
+					{ "name": "images/chuanci_hit_00000" },
+					{ "time": 0.0667, "name": "images/chuanci_hit_00002" },
+					{ "time": 0.1333, "name": "images/chuanci_hit_00004" },
+					{ "time": 0.2, "name": "images/chuanci_hit_00006" },
+					{ "time": 0.2667, "name": "images/chuanci_hit_00008" },
+					{ "time": 0.3333, "name": null }
+				]
+			}
+		}
+	}
+}
+}

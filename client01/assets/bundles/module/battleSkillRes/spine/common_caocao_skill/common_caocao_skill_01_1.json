@@ -1,0 +1,73 @@
+{
+"skeleton": { "hash": "6yUZIyHV2zGHZuKTs9B4YI6nF6s", "spine": "3.8.99", "images": "./images/", "audio": "E:/工作/春节/36楚汉战斗/制作/项羽" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_hit", "parent": "jineng", "x": 53.35, "y": 36.94, "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_dg", "parent": "jineng", "scaleX": 4, "scaleY": 4 },
+	{ "name": "gongji_dg", "parent": "gongji", "scaleX": 4, "scaleY": 4 }
+],
+"slots": [
+	{ "name": "effect/jineng/xy_jn_dg/xy_jn_dg_00025", "bone": "jineng_dg" },
+	{ "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00000", "bone": "jineng_hit" },
+	{ "name": "effect/xy_gj_dg/xy_gj_dg_00012", "bone": "gongji_dg" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/jineng/xy_jn_dg/xy_jn_dg_00025": {
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00025": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00026": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00027": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00028": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00029": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00030": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00031": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00032": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 }
+			},
+			"effect/jineng/xy_jn_hit/xy_jn_hit_00000": {
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00000": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00001": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00002": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00003": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00004": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00005": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00006": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00007": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 }
+			},
+			"effect/xy_gj_dg/xy_gj_dg_00012": {
+				"effect/xy_gj_dg/xy_gj_dg_00012": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00013": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00014": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00015": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00016": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00017": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00018": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00019": { "y": 0.5, "width": 576, "height": 475 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_caocao_skill_01_1": {
+		"slots": {
+			"effect/jineng/xy_jn_hit/xy_jn_hit_00000": {
+				"attachment": [
+					{ "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00000" },
+					{ "time": 0.0333, "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00001" },
+					{ "time": 0.0667, "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00002" },
+					{ "time": 0.1, "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00003" },
+					{ "time": 0.1333, "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00004" },
+					{ "time": 0.1667, "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00005" },
+					{ "time": 0.2, "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00006" },
+					{ "time": 0.2333, "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00007" },
+					{ "time": 0.2667, "name": null }
+				]
+			}
+		}
+	}
+}
+}

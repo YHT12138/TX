@@ -1,0 +1,80 @@
+{
+"skeleton": { "hash": "NmyarQwAw5Dv+6FAw06enCVVo+U", "spine": "3.8.99", "images": "../images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "gongji_dg", "parent": "gongji", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_hit", "parent": "jineng", "rotation": 40, "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_dg", "parent": "jineng", "scaleX": 4, "scaleY": 4 }
+],
+"slots": [
+	{ "name": "effect/gy_gj_dg/gy_gj_dg_00026", "bone": "gongji_dg" },
+	{ "name": "effect/jineng/gy_jn_dg/gy_jn_dg_00020", "bone": "jineng_dg" },
+	{ "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00000", "bone": "jineng_hit" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gy_gj_dg/gy_gj_dg_00026": {
+				"effect/gy_gj_dg/gy_gj_dg_00026": { "y": 0.5, "width": 554, "height": 463 },
+				"effect/gy_gj_dg/gy_gj_dg_00027": { "y": 0.5, "width": 554, "height": 463 },
+				"effect/gy_gj_dg/gy_gj_dg_00028": { "y": 0.5, "width": 554, "height": 463 },
+				"effect/gy_gj_dg/gy_gj_dg_00029": { "y": 0.5, "width": 554, "height": 463 },
+				"effect/gy_gj_dg/gy_gj_dg_00030": { "y": 0.5, "width": 554, "height": 463 },
+				"effect/gy_gj_dg/gy_gj_dg_00031": { "y": 0.5, "width": 554, "height": 463 },
+				"effect/gy_gj_dg/gy_gj_dg_00032": { "y": 0.5, "width": 554, "height": 463 },
+				"effect/gy_gj_dg/gy_gj_dg_00033": { "y": 0.5, "width": 554, "height": 463 },
+				"effect/gy_gj_dg/gy_gj_dg_00034": { "y": 0.5, "width": 554, "height": 463 }
+			},
+			"effect/jineng/gy_jn_dg/gy_jn_dg_00020": {
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00020": { "y": 0.5, "width": 692, "height": 607 },
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00021": { "y": 0.5, "width": 692, "height": 607 },
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00022": { "y": 0.5, "width": 692, "height": 607 },
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00023": { "y": 0.5, "width": 692, "height": 607 },
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00024": { "y": 0.5, "width": 692, "height": 607 },
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00025": { "y": 0.5, "width": 692, "height": 607 },
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00026": { "y": 0.5, "width": 692, "height": 607 },
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00027": { "y": 0.5, "width": 692, "height": 607 },
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00028": { "y": 0.5, "width": 692, "height": 607 },
+				"effect/jineng/gy_jn_dg/gy_jn_dg_00029": { "y": 0.5, "width": 692, "height": 607 }
+			},
+			"effect/jineng/gy_jn_hit/gy_jn_hit_00000": {
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00000": { "width": 500, "height": 350 },
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00001": { "width": 500, "height": 350 },
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00002": { "width": 500, "height": 350 },
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00003": { "width": 500, "height": 350 },
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00004": { "width": 500, "height": 350 },
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00005": { "width": 500, "height": 350 },
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00006": { "width": 500, "height": 350 },
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00007": { "width": 500, "height": 350 },
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00008": { "width": 500, "height": 350 },
+				"effect/jineng/gy_jn_hit/gy_jn_hit_00009": { "width": 500, "height": 350 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_baiqi_skill_01_2": {
+		"slots": {
+			"effect/jineng/gy_jn_hit/gy_jn_hit_00000": {
+				"attachment": [
+					{ "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00000" },
+					{ "time": 0.0333, "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00001" },
+					{ "time": 0.0667, "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00002" },
+					{ "time": 0.1, "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00003" },
+					{ "time": 0.1333, "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00004" },
+					{ "time": 0.1667, "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00005" },
+					{ "time": 0.2, "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00006" },
+					{ "time": 0.2333, "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00007" },
+					{ "time": 0.2667, "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00008" },
+					{ "time": 0.3, "name": "effect/jineng/gy_jn_hit/gy_jn_hit_00009" },
+					{ "time": 0.3333, "name": null }
+				]
+			}
+		}
+	}
+}
+}

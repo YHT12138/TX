@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "aa0d23f7-c11d-4a9f-a22e-37a00fc90927",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "common_wuzetian_skill_02_ck1_2": {
+      "ver": "1.0.6",
+      "uuid": "63f5b0ed-fca9-4bad-adf5-0e0e06ba6968",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "aa0d23f7-c11d-4a9f-a22e-37a00fc90927",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -29,
+      "offsetY": 9.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 194,
+      "height": 233,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

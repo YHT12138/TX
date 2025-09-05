@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "22cdf79d-69ed-4b43-bd6b-1ce736ca054b",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 300,
+  "height": 200,
+  "platformSettings": {},
+  "subMetas": {
+    "logo_caohua": {
+      "ver": "1.0.6",
+      "uuid": "e9a3266a-f6fe-451a-9a2c-d10a4a8f339d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "22cdf79d-69ed-4b43-bd6b-1ce736ca054b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 14,
+      "trimX": 9,
+      "trimY": 8,
+      "width": 282,
+      "height": 156,
+      "rawWidth": 300,
+      "rawHeight": 200,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

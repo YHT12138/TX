@@ -1,0 +1,21 @@
+{
+    "name": "config",
+    "version": "0.0.1",
+    "description": "The package template for getting started.",
+    "author": "Cocos Creator",
+    "main": "main.js",
+    "main-menu": {
+        "i18n:MAIN_MENU.package.title/config/open": {
+            "message": "config:open-search-bar",
+            "accelerator": "F9"
+        },
+        "i18n:MAIN_MENU.package.title/config/reload": {
+            "message": "config:reload",
+            "accelerator": "F10"
+        }
+    },
+    "scene-script": "scene-walker.js",
+    "dependencies": {
+        "gridmanager-vue": "^1.11.0"
+    }
+}

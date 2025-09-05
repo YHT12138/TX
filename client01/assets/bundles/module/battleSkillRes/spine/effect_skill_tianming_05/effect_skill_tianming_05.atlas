@@ -1,0 +1,62 @@
+
+effect_skill_tianming_05.png
+size: 512,560
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cast1/十字星
+  rotate: false
+  xy: 422, 67
+  size: 74, 74
+  orig: 128, 128
+  offset: 27, 27
+  index: -1
+cast1/流体/0005
+  rotate: false
+  xy: 227, 142
+  size: 145, 188
+  orig: 256, 256
+  offset: 35, 25
+  index: -1
+cast1/流体/0006
+  rotate: true
+  xy: 2, 2
+  size: 132, 203
+  orig: 256, 256
+  offset: 39, 11
+  index: -1
+cast1/流体/0007
+  rotate: false
+  xy: 374, 143
+  size: 131, 187
+  orig: 256, 256
+  offset: 47, 9
+  index: -1
+cast1/盾/0001
+  rotate: false
+  xy: 227, 38
+  size: 193, 102
+  orig: 512, 512
+  offset: 152, 287
+  index: -1
+cast1/盾/0015
+  rotate: false
+  xy: 2, 351
+  size: 316, 207
+  orig: 512, 512
+  offset: 94, 151
+  index: -1
+cast1/罩子
+  rotate: true
+  xy: 320, 332
+  size: 226, 190
+  orig: 256, 256
+  offset: 15, 51
+  index: -1
+cast1/罩子2
+  rotate: false
+  xy: 2, 136
+  size: 223, 213
+  orig: 256, 256
+  offset: 31, 39
+  index: -1

@@ -1,0 +1,71 @@
+{
+"skeleton": {
+	"hash": "IrWIm3MMnKy8CBWEzvXL3FHTNnA",
+	"spine": "3.8.99",
+	"x": -289.79,
+	"y": -49.31,
+	"width": 496.4,
+	"height": 787.19,
+	"images": "./images/",
+	"audio": "G:/XX/楚汉战斗/小乔"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_hit", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/xq_gj_zd_00000", "bone": "gongji_zidan" },
+	{ "name": "effect/jineng/xq_jn_xf_00000", "bone": "jineng_hit" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/xq_gj_zd_00000": {
+				"effect/gongji/xq_gj_zd_00000": { "y": 0.5, "width": 712, "height": 530 },
+				"effect/gongji/xq_gj_zd_00002": { "y": 0.5, "width": 712, "height": 530 },
+				"effect/gongji/xq_gj_zd_00004": { "y": 0.5, "width": 712, "height": 530 },
+				"effect/gongji/xq_gj_zd_00006": { "y": 0.5, "width": 712, "height": 530 }
+			},
+			"effect/jineng/xq_jn_xf_00000": {
+				"effect/jineng/xq_jn_xf_00000": { "y": 0.5, "width": 868, "height": 710 },
+				"effect/jineng/xq_jn_xf_00002": { "y": 0.5, "width": 868, "height": 710 },
+				"effect/jineng/xq_jn_xf_00004": { "y": 0.5, "width": 868, "height": 710 },
+				"effect/jineng/xq_jn_xf_00006": { "y": 0.5, "width": 868, "height": 710 },
+				"effect/jineng/xq_jn_xf_00008": { "y": 0.5, "width": 868, "height": 710 },
+				"effect/jineng/xq_jn_xf_00010": { "y": 0.5, "width": 868, "height": 710 },
+				"effect/jineng/xq_jn_xf_00012": { "y": 0.5, "width": 868, "height": 710 },
+				"effect/jineng/xq_jn_xf_00014": { "y": 0.5, "width": 868, "height": 710 },
+				"effect/jineng/xq_jn_xf_00016": { "y": 0.5, "width": 868, "height": 710 },
+				"effect/jineng/xq_jn_xf_00018": { "y": 0.5, "width": 868, "height": 710 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_xiaoqiao_skill_01_1": {
+		"slots": {
+			"effect/gongji/xq_gj_zd_00000": {
+				"attachment": [
+					{ "name": "effect/gongji/xq_gj_zd_00000" },
+					{ "time": 0.0667, "name": "effect/gongji/xq_gj_zd_00002" },
+					{ "time": 0.1333, "name": "effect/gongji/xq_gj_zd_00004" },
+					{ "time": 0.2, "name": "effect/gongji/xq_gj_zd_00006" },
+					{ "time": 0.2667, "name": "effect/gongji/xq_gj_zd_00000" }
+				]
+			}
+		},
+		"bones": {
+			"gongji_zidan": {
+				"translate": [
+					{ "x": -247.86 }
+				]
+			}
+		}
+	}
+}
+}

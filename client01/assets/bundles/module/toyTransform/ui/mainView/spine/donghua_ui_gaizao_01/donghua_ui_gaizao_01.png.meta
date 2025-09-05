@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a375fe2a-72c6-4632-9b86-3a4c43023c78",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 529,
+  "height": 529,
+  "platformSettings": {},
+  "subMetas": {
+    "donghua_ui_gaizao_01": {
+      "ver": "1.0.6",
+      "uuid": "027fa122-3be6-4ba7-ad78-266515fd837b",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a375fe2a-72c6-4632-9b86-3a4c43023c78",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -1.5,
+      "trimX": 2,
+      "trimY": 5,
+      "width": 525,
+      "height": 522,
+      "rawWidth": 529,
+      "rawHeight": 529,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

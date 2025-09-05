@@ -1,0 +1,49 @@
+{
+"skeleton": { "hash": "Pkahh1KaPn9eYsh403l5aCrpJIQ", "spine": "3.8.99", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "cf", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/chaofeng_00000", "bone": "cf" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/chaofeng_00000": {
+				"images/chaofeng_00000": { "width": 440, "height": 440 },
+				"images/chaofeng_00002": { "width": 440, "height": 440 },
+				"images/chaofeng_00004": { "width": 440, "height": 440 },
+				"images/chaofeng_00006": { "width": 440, "height": 440 },
+				"images/chaofeng_00008": { "width": 440, "height": 440 },
+				"images/chaofeng_00010": { "width": 440, "height": 440 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"images/chaofeng_00000": {
+				"attachment": [
+					{ "name": "images/chaofeng_00000" },
+					{ "time": 0.0667, "name": "images/chaofeng_00002" },
+					{ "time": 0.1333, "name": "images/chaofeng_00004" },
+					{ "time": 0.2, "name": "images/chaofeng_00006" },
+					{ "time": 0.2667, "name": "images/chaofeng_00008" },
+					{ "time": 0.3333, "name": "images/chaofeng_00010" },
+					{ "time": 0.4, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"cf": {
+				"translate": [
+					{ "x": 28, "y": 258 }
+				]
+			}
+		}
+	}
+}
+}

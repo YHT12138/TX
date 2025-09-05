@@ -1,0 +1,167 @@
+[
+   {
+      "__type__": "cc.Prefab", 
+      "_name": "", 
+      "_native": "", 
+      "_objFlags": 0, 
+      "asyncLoadAssets": false, 
+      "data": {
+         "__id__": 1
+      }, 
+      "optimizationPolicy": 0, 
+      "readonly": false
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 252, 
+         "g": 252, 
+         "r": 252
+      }, 
+      "_components": [
+         {
+            "__id__": 2
+         }, 
+         {
+            "__id__": 3
+         }, 
+         {
+            "__id__": 4
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 80, 
+         "width": 111
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "backBtn", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": null, 
+      "_prefab": {
+         "__id__": 5
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            660.668, 
+            42.346000000000004, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "__type__": "2ccac4t1hxHpIIJdylpbN1H", 
+      "_atlas": null, 
+      "_dstBlendFactor": 771, 
+      "_enabled": true, 
+      "_fillCenter": {
+         "__type__": "cc.Vec2", 
+         "x": 0, 
+         "y": 0
+      }, 
+      "_fillRange": 0, 
+      "_fillStart": 0, 
+      "_fillType": 0, 
+      "_id": "", 
+      "_isFlipX": false, 
+      "_isTrimmedMode": true, 
+      "_materials": [
+         {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+         }
+      ], 
+      "_name": "ColorBtn<GameSprite>", 
+      "_objFlags": 0, 
+      "_scale": 1, 
+      "_sizeMode": 1, 
+      "_source": "fishing/ui/zhaomu_btn_likai.png", 
+      "_spriteFrame": null, 
+      "_srcBlendFactor": 770, 
+      "_type": 0, 
+      "node": {
+         "__id__": 1
+      }
+   }, 
+   {
+      "ClickSound": "", 
+      "PressSound": "UI_Click1", 
+      "Scale": 0.95, 
+      "__type__": "eb164MnSI1C3rdr/fgBLaSY", 
+      "_enabled": true, 
+      "_id": "", 
+      "_name": "", 
+      "_objFlags": 0, 
+      "node": {
+         "__id__": 1
+      }, 
+      "shakeEnable": true
+   }, 
+   {
+      "__type__": "cc.Widget", 
+      "_alignFlags": 36, 
+      "_bottom": 2.3460000000000036, 
+      "_enabled": true, 
+      "_horizontalCenter": 0, 
+      "_id": "", 
+      "_isAbsBottom": true, 
+      "_isAbsHorizontalCenter": true, 
+      "_isAbsLeft": true, 
+      "_isAbsRight": true, 
+      "_isAbsTop": true, 
+      "_isAbsVerticalCenter": true, 
+      "_left": 0, 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_originalHeight": 0, 
+      "_originalWidth": 0, 
+      "_right": 3.8319999999999936, 
+      "_target": null, 
+      "_top": 0, 
+      "_verticalCenter": 0, 
+      "alignMode": 1, 
+      "node": {
+         "__id__": 1
+      }
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__id__": 0
+      }, 
+      "fileId": "", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }
+]

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "393f8b1f-7b3e-4c36-b1f1-ab0801f61f84",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "ui_daxigua_1": {
+      "ver": "1.0.6",
+      "uuid": "c03fb88e-fe80-41fe-af75-349a6cf3a321",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "393f8b1f-7b3e-4c36-b1f1-ab0801f61f84",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -56.5,
+      "offsetY": 7.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 139,
+      "height": 237,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

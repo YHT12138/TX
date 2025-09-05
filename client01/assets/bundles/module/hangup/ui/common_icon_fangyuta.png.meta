@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "faeebbbf-ad3d-4257-9d22-2f069bc986a4",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 107,
+  "height": 89,
+  "platformSettings": {},
+  "subMetas": {
+    "common_icon_fangyuta": {
+      "ver": "1.0.6",
+      "uuid": "df951a7a-d3ee-4d00-9397-fbed5cebc0f5",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "faeebbbf-ad3d-4257-9d22-2f069bc986a4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 0,
+      "trimX": 14,
+      "trimY": 1,
+      "width": 80,
+      "height": 87,
+      "rawWidth": 107,
+      "rawHeight": 89,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

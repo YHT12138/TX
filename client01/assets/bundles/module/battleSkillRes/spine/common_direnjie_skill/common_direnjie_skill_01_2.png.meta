@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "8f822fc1-718d-4141-9bd7-f63d9fe19bc9",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "common_direnjie_skill_01_2": {
+      "ver": "1.0.6",
+      "uuid": "54579c98-06d5-4a83-a7dc-1f766cb14834",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "8f822fc1-718d-4141-9bd7-f63d9fe19bc9",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -7.5,
+      "offsetY": 62,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 493,
+      "height": 128,
+      "rawWidth": 512,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+"skeleton": { "hash": "mEZf1YMAEVbxVjiEDMUY2uvVf3Y", "spine": "3.8.99", "images": "./images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "laohu", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00000", "bone": "laohu" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/jineng/zf_jn_ht/zf_jn_ht_00000": {
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00000": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00002": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00004": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00006": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00008": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00010": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00012": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00014": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00016": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00018": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00020": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00022": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00024": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00026": { "width": 580, "height": 526 },
+				"effect/jineng/zf_jn_ht/zf_jn_ht_00028": { "width": 580, "height": 526 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_menshen_skill_02_1": {
+		"slots": {
+			"effect/jineng/zf_jn_ht/zf_jn_ht_00000": {
+				"color": [
+					{ "time": 1.8667, "color": "ffffffff" },
+					{ "time": 2.1333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 1.1333, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00000" },
+					{ "time": 1.2, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00002" },
+					{ "time": 1.2667, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00004" },
+					{ "time": 1.3333, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00006" },
+					{ "time": 1.4, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00008" },
+					{ "time": 1.4667, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00010" },
+					{ "time": 1.5333, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00012" },
+					{ "time": 1.6, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00014" },
+					{ "time": 1.6667, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00016" },
+					{ "time": 1.7333, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00018" },
+					{ "time": 1.8, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00020" },
+					{ "time": 1.8667, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00022" },
+					{ "time": 1.9333, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00024" },
+					{ "time": 2, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00026" },
+					{ "time": 2.0667, "name": "effect/jineng/zf_jn_ht/zf_jn_ht_00028" },
+					{ "time": 2.1333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"laohu": {
+				"translate": [
+					{ "time": 1.1333, "x": 120.65, "y": 786.04 }
+				],
+				"scale": [
+					{ "time": 1.1333, "x": 0, "y": 0 },
+					{ "time": 1.2 }
+				]
+			}
+		}
+	}
+}
+}

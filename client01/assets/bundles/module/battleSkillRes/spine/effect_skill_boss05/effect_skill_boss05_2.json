@@ -1,0 +1,183 @@
+{
+"skeleton": { "hash": "ILv3BnqIPlBu8+H6n8cWP8uPOiE", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗-饕餮/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "jineng_yao1", "parent": "effect" },
+	{ "name": "jineng_yao2", "parent": "effect" },
+	{ "name": "jineng_yao3", "parent": "effect" }
+],
+"slots": [
+	{ "name": "effect/jineng/hit2_00", "bone": "jineng_yao1" },
+	{ "name": "effect/jineng/hit2_0", "bone": "jineng_yao2" },
+	{ "name": "effect/jineng/hit2_1", "bone": "jineng_yao3" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/jineng/hit2_0": {
+				"effect/jineng/hit2_00": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_02": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_04": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_06": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_08": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_10": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_12": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_14": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_16": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_18": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_20": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_22": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_24": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_26": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_28": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_30": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_32": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_34": { "width": 1004, "height": 992 }
+			},
+			"effect/jineng/hit2_00": {
+				"effect/jineng/hit2_00": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_02": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_04": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_06": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_08": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_10": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_12": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_14": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_16": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_18": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_20": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_22": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_24": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_26": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_28": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_30": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_32": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_34": { "width": 1004, "height": 992 }
+			},
+			"effect/jineng/hit2_1": {
+				"effect/jineng/hit2_00": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_02": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_04": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_06": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_08": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_10": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_12": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_14": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_16": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_18": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_20": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_22": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_24": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_26": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_28": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_30": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_32": { "width": 1004, "height": 992 },
+				"effect/jineng/hit2_34": { "width": 1004, "height": 992 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss05_2": {
+		"slots": {
+			"effect/jineng/hit2_0": {
+				"attachment": [
+					{ "time": 0.5333, "name": "effect/jineng/hit2_00" },
+					{ "time": 0.6, "name": "effect/jineng/hit2_02" },
+					{ "time": 0.6667, "name": "effect/jineng/hit2_04" },
+					{ "time": 0.7333, "name": "effect/jineng/hit2_06" },
+					{ "time": 0.8, "name": "effect/jineng/hit2_08" },
+					{ "time": 0.8667, "name": "effect/jineng/hit2_10" },
+					{ "time": 0.9333, "name": "effect/jineng/hit2_12" },
+					{ "time": 1, "name": "effect/jineng/hit2_14" },
+					{ "time": 1.0667, "name": "effect/jineng/hit2_16" },
+					{ "time": 1.1333, "name": "effect/jineng/hit2_18" },
+					{ "time": 1.2, "name": "effect/jineng/hit2_20" },
+					{ "time": 1.2667, "name": "effect/jineng/hit2_22" },
+					{ "time": 1.3333, "name": "effect/jineng/hit2_24" },
+					{ "time": 1.4, "name": "effect/jineng/hit2_26" },
+					{ "time": 1.4667, "name": "effect/jineng/hit2_28" },
+					{ "time": 1.5333, "name": "effect/jineng/hit2_30" },
+					{ "time": 1.6, "name": "effect/jineng/hit2_32" },
+					{ "time": 1.6667, "name": "effect/jineng/hit2_34" },
+					{ "time": 1.7333, "name": null }
+				]
+			},
+			"effect/jineng/hit2_00": {
+				"attachment": [
+					{ "time": 0.5333, "name": "effect/jineng/hit2_00" },
+					{ "time": 0.6, "name": "effect/jineng/hit2_02" },
+					{ "time": 0.6667, "name": "effect/jineng/hit2_04" },
+					{ "time": 0.7333, "name": "effect/jineng/hit2_06" },
+					{ "time": 0.8, "name": "effect/jineng/hit2_08" },
+					{ "time": 0.8667, "name": "effect/jineng/hit2_10" },
+					{ "time": 0.9333, "name": "effect/jineng/hit2_12" },
+					{ "time": 1, "name": "effect/jineng/hit2_14" },
+					{ "time": 1.0667, "name": "effect/jineng/hit2_16" },
+					{ "time": 1.1333, "name": "effect/jineng/hit2_18" },
+					{ "time": 1.2, "name": "effect/jineng/hit2_20" },
+					{ "time": 1.2667, "name": "effect/jineng/hit2_22" },
+					{ "time": 1.3333, "name": "effect/jineng/hit2_24" },
+					{ "time": 1.4, "name": "effect/jineng/hit2_26" },
+					{ "time": 1.4667, "name": "effect/jineng/hit2_28" },
+					{ "time": 1.5333, "name": "effect/jineng/hit2_30" },
+					{ "time": 1.6, "name": "effect/jineng/hit2_32" },
+					{ "time": 1.6667, "name": "effect/jineng/hit2_34" },
+					{ "time": 1.7333, "name": null }
+				]
+			},
+			"effect/jineng/hit2_1": {
+				"attachment": [
+					{ "time": 0.5333, "name": "effect/jineng/hit2_00" },
+					{ "time": 0.6, "name": "effect/jineng/hit2_02" },
+					{ "time": 0.6667, "name": "effect/jineng/hit2_04" },
+					{ "time": 0.7333, "name": "effect/jineng/hit2_06" },
+					{ "time": 0.8, "name": "effect/jineng/hit2_08" },
+					{ "time": 0.8667, "name": "effect/jineng/hit2_10" },
+					{ "time": 0.9333, "name": "effect/jineng/hit2_12" },
+					{ "time": 1, "name": "effect/jineng/hit2_14" },
+					{ "time": 1.0667, "name": "effect/jineng/hit2_16" },
+					{ "time": 1.1333, "name": "effect/jineng/hit2_18" },
+					{ "time": 1.2, "name": "effect/jineng/hit2_20" },
+					{ "time": 1.2667, "name": "effect/jineng/hit2_22" },
+					{ "time": 1.3333, "name": "effect/jineng/hit2_24" },
+					{ "time": 1.4, "name": "effect/jineng/hit2_26" },
+					{ "time": 1.4667, "name": "effect/jineng/hit2_28" },
+					{ "time": 1.5333, "name": "effect/jineng/hit2_30" },
+					{ "time": 1.6, "name": "effect/jineng/hit2_32" },
+					{ "time": 1.6667, "name": "effect/jineng/hit2_34" },
+					{ "time": 1.7333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jineng_yao2": {
+				"rotate": [
+					{ "time": 0.5333, "angle": -20 }
+				],
+				"translate": [
+					{ "time": 0.5333, "x": 13.12, "y": 259.35 }
+				]
+			},
+			"jineng_yao1": {
+				"translate": [
+					{ "time": 0.5333, "x": -210.68, "y": -120.63 }
+				]
+			},
+			"jineng_yao3": {
+				"rotate": [
+					{ "time": 0.5333, "angle": 20 }
+				],
+				"translate": [
+					{ "time": 0.5333, "x": 212.66, "y": -20.03 }
+				],
+				"scale": [
+					{ "time": 0.5333, "x": -1 }
+				]
+			}
+		}
+	}
+}
+}

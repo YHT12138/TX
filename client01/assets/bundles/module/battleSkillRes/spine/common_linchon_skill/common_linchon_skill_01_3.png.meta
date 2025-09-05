@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "8bd82629-e73e-49f9-acaf-bb47b3d84b6e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_linchon_skill_01_3": {
+      "ver": "1.0.6",
+      "uuid": "fa477c7e-d248-4903-bd9d-d67715cee097",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "8bd82629-e73e-49f9-acaf-bb47b3d84b6e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -3,
+      "offsetY": 114,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 502,
+      "height": 280,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

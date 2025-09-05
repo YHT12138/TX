@@ -1,0 +1,93 @@
+{
+"skeleton": { "hash": "nb+8uDUhv/bXo9GyreKTXb4/7Fk", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗_穷奇/images", "audio": "G:/工作文件_刘/04月/0424_楚汉战斗_穷奇" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_ljf", "parent": "jineng", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_00", "bone": "jineng_ljf" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/jineng/qq_jn_ljf/qq_jn_ljf_00": {
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_00": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_02": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_04": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_06": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_08": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_10": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_12": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_14": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_16": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_18": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_20": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_28": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_30": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_32": { "width": 900, "height": 900 },
+				"effect/jineng/qq_jn_ljf/qq_jn_ljf_34": { "width": 900, "height": 900 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss01_2": {
+		"slots": {
+			"effect/jineng/qq_jn_ljf/qq_jn_ljf_00": {
+				"color": [
+					{ "time": 1.8, "color": "ffffffff" },
+					{ "time": 2.0667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_00" },
+					{ "time": 0.0667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_02" },
+					{ "time": 0.1333, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_04" },
+					{ "time": 0.2, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_06" },
+					{ "time": 0.2667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_08" },
+					{ "time": 0.3333, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_10" },
+					{ "time": 0.4, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_12" },
+					{ "time": 0.4667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_14" },
+					{ "time": 0.5333, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_16" },
+					{ "time": 0.6, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_18" },
+					{ "time": 0.6667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_20" },
+					{ "time": 0.7333, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_14" },
+					{ "time": 0.8, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_16" },
+					{ "time": 0.8667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_18" },
+					{ "time": 0.9333, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_20" },
+					{ "time": 1, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_14" },
+					{ "time": 1.0667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_16" },
+					{ "time": 1.1333, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_18" },
+					{ "time": 1.2, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_20" },
+					{ "time": 1.2667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_14" },
+					{ "time": 1.3333, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_16" },
+					{ "time": 1.4, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_18" },
+					{ "time": 1.4667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_20" },
+					{ "time": 1.5, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_14" },
+					{ "time": 1.5333, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_16" },
+					{ "time": 1.5667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_18" },
+					{ "time": 1.6, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_20" },
+					{ "time": 1.6667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_28" },
+					{ "time": 1.7333, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_30" },
+					{ "time": 1.8, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_32" },
+					{ "time": 1.8667, "name": "effect/jineng/qq_jn_ljf/qq_jn_ljf_34" },
+					{ "time": 2.0667, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jineng_ljf": {
+				"translate": [
+					{ "time": 0.5 },
+					{ "time": 0.8, "x": 246.6, "y": 438.4 },
+					{ "time": 1.1 },
+					{ "time": 1.4, "x": 246.6, "y": 438.4 },
+					{ "time": 1.6667 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "9237415b-c5cd-4d32-8048-e4832b68b5ea",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 205,
+  "height": 69,
+  "platformSettings": {},
+  "subMetas": {
+    "wushen1_font_wushendahui": {
+      "ver": "1.0.6",
+      "uuid": "7ad54ee7-5d9a-4d2f-8d5f-76f0f3a63f97",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "9237415b-c5cd-4d32-8048-e4832b68b5ea",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": 0,
+      "trimX": 2,
+      "trimY": 0,
+      "width": 203,
+      "height": 69,
+      "rawWidth": 205,
+      "rawHeight": 69,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

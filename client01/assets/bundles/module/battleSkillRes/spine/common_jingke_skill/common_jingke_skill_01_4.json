@@ -1,0 +1,73 @@
+{
+"skeleton": { "hash": "5sfEhcpaZPq/5blMK00IJG1/fYE", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/赵云_补充技能特效", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "baiyan", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/zy_bd2_by/zy_bd2_by_04", "bone": "baiyan" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/zy_bd2_by/zy_bd2_by_04": {
+				"images/zy_bd2_by/zy_bd2_by_04": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_06": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_08": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_10": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_12": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_14": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_16": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_18": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_20": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_22": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_24": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_26": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_28": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_30": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_32": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_34": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_36": { "width": 912, "height": 928 },
+				"images/zy_bd2_by/zy_bd2_by_38": { "width": 912, "height": 928 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_jingke_skill_01_4": {
+		"slots": {
+			"images/zy_bd2_by/zy_bd2_by_04": {
+				"attachment": [
+					{ "name": "images/zy_bd2_by/zy_bd2_by_04" },
+					{ "time": 0.0667, "name": "images/zy_bd2_by/zy_bd2_by_06" },
+					{ "time": 0.1333, "name": "images/zy_bd2_by/zy_bd2_by_08" },
+					{ "time": 0.2, "name": "images/zy_bd2_by/zy_bd2_by_10" },
+					{ "time": 0.2667, "name": "images/zy_bd2_by/zy_bd2_by_12" },
+					{ "time": 0.3333, "name": "images/zy_bd2_by/zy_bd2_by_14" },
+					{ "time": 0.4, "name": "images/zy_bd2_by/zy_bd2_by_16" },
+					{ "time": 0.4667, "name": "images/zy_bd2_by/zy_bd2_by_18" },
+					{ "time": 0.5333, "name": "images/zy_bd2_by/zy_bd2_by_20" },
+					{ "time": 0.6, "name": "images/zy_bd2_by/zy_bd2_by_22" },
+					{ "time": 0.6667, "name": "images/zy_bd2_by/zy_bd2_by_24" },
+					{ "time": 0.7333, "name": "images/zy_bd2_by/zy_bd2_by_26" },
+					{ "time": 0.8, "name": "images/zy_bd2_by/zy_bd2_by_28" },
+					{ "time": 0.8667, "name": "images/zy_bd2_by/zy_bd2_by_30" },
+					{ "time": 0.9333, "name": "images/zy_bd2_by/zy_bd2_by_32" },
+					{ "time": 1, "name": "images/zy_bd2_by/zy_bd2_by_34" },
+					{ "time": 1.0667, "name": "images/zy_bd2_by/zy_bd2_by_36" },
+					{ "time": 1.1333, "name": "images/zy_bd2_by/zy_bd2_by_38" },
+					{ "time": 1.2, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"baiyan": {
+				"translate": [
+					{ "y": 510.14 }
+				]
+			}
+		}
+	}
+}
+}

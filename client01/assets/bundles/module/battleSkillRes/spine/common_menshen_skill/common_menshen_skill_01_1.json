@@ -1,0 +1,49 @@
+{
+"skeleton": { "hash": "nvt4RHVYb0DMjD9ajv42yqcnjsw", "spine": "3.8.99", "images": "./images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "ci", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/zf_gj_c/zf_gj_c_00000", "bone": "ci" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/zf_gj_c/zf_gj_c_00000": {
+				"effect/gongji/zf_gj_c/zf_gj_c_00000": { "x": 0.5, "y": 0.5, "width": 1286, "height": 626 },
+				"effect/gongji/zf_gj_c/zf_gj_c_00001": { "x": 0.5, "y": 0.5, "width": 1286, "height": 626 },
+				"effect/gongji/zf_gj_c/zf_gj_c_00002": { "x": 0.5, "y": 0.5, "width": 1286, "height": 626 },
+				"effect/gongji/zf_gj_c/zf_gj_c_00003": { "x": 0.5, "y": 0.5, "width": 1286, "height": 626 },
+				"effect/gongji/zf_gj_c/zf_gj_c_00004": { "x": 0.5, "y": 0.5, "width": 1286, "height": 626 },
+				"effect/gongji/zf_gj_c/zf_gj_c_00005": { "x": 0.5, "y": 0.5, "width": 1286, "height": 626 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_menshen_skill_01_1": {
+		"slots": {
+			"effect/gongji/zf_gj_c/zf_gj_c_00000": {
+				"attachment": [
+					{ "time": 0.3333, "name": "effect/gongji/zf_gj_c/zf_gj_c_00000" },
+					{ "time": 0.3667, "name": "effect/gongji/zf_gj_c/zf_gj_c_00001" },
+					{ "time": 0.4, "name": "effect/gongji/zf_gj_c/zf_gj_c_00002" },
+					{ "time": 0.4333, "name": "effect/gongji/zf_gj_c/zf_gj_c_00003" },
+					{ "time": 0.4667, "name": "effect/gongji/zf_gj_c/zf_gj_c_00004" },
+					{ "time": 0.5, "name": "effect/gongji/zf_gj_c/zf_gj_c_00005" },
+					{ "time": 0.5333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"ci": {
+				"translate": [
+					{ "time": 0.3333, "x": 264.42, "y": 474.32 }
+				]
+			}
+		}
+	}
+}
+}

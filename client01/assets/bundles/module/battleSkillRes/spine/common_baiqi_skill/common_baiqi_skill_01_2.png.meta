@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "9cb96a46-f37f-42aa-9e89-97203e02757e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 2048,
+  "height": 2048,
+  "platformSettings": {},
+  "subMetas": {
+    "common_baiqi_skill_01_2": {
+      "ver": "1.0.6",
+      "uuid": "c22ed702-1b7a-46c3-811f-90f8bffe6a03",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "9cb96a46-f37f-42aa-9e89-97203e02757e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -3.5,
+      "offsetY": 10,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 2037,
+      "height": 2024,
+      "rawWidth": 2048,
+      "rawHeight": 2048,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,62 @@
+
+effect_skill_boss05_1.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effect/gongji_hit/hit_00
+  rotate: true
+  xy: 1735, 242
+  size: 270, 269
+  orig: 514, 552
+  offset: 121, 139
+  index: -1
+effect/gongji_hit/hit_02
+  rotate: false
+  xy: 1192, 218
+  size: 262, 294
+  orig: 514, 552
+  offset: 121, 135
+  index: -1
+effect/gongji_hit/hit_04
+  rotate: false
+  xy: 895, 175
+  size: 295, 337
+  orig: 514, 552
+  offset: 99, 116
+  index: -1
+effect/gongji_hit/hit_06
+  rotate: false
+  xy: 593, 161
+  size: 300, 351
+  orig: 514, 552
+  offset: 99, 112
+  index: -1
+effect/gongji_hit/hit_08
+  rotate: false
+  xy: 297, 144
+  size: 294, 368
+  orig: 514, 552
+  offset: 100, 114
+  index: -1
+effect/gongji_hit/hit_10
+  rotate: false
+  xy: 2, 128
+  size: 293, 384
+  orig: 514, 552
+  offset: 107, 110
+  index: -1
+effect/gongji_hit/hit_12
+  rotate: true
+  xy: 1456, 234
+  size: 278, 277
+  orig: 514, 552
+  offset: 108, 115
+  index: -1
+effect/gongji_hit/hit_14
+  rotate: true
+  xy: 1735, 2
+  size: 238, 243
+  orig: 514, 552
+  offset: 132, 140
+  index: -1

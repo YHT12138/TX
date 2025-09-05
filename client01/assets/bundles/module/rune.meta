@@ -1,0 +1,25 @@
+{
+  "ver": "1.1.3",
+  "uuid": "d3afe867-d79d-44c7-ad62-0457ac20e9bc",
+  "importer": "folder",
+  "isBundle": true,
+  "bundleName": "",
+  "priority": "7",
+  "compressionType": {
+    "web-mobile": "merge_all_json",
+    "wechatgame": "merge_all_json"
+  },
+  "optimizeHotUpdate": {
+    "web-mobile": false,
+    "wechatgame": false
+  },
+  "inlineSpriteFrames": {
+    "web-mobile": false,
+    "wechatgame": false
+  },
+  "isRemoteBundle": {
+    "web-mobile": false,
+    "wechatgame": true
+  },
+  "subMetas": {}
+}

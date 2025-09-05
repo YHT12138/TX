@@ -1,0 +1,69 @@
+{
+"skeleton": { "hash": "Ble/8cJAdAVddp2ZfCTAFQvDsCI", "spine": "3.8.99", "images": "./images/", "audio": "F:/工作/不明项目10/战斗/黄月英/images" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_zidan", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "gongji_xuli", "parent": "gongji", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/hyy_gj_cx/hyy_gj_cx_00000", "bone": "gongji_xuli" },
+	{ "name": "effect/gongji/hyy_gj_n/hyy_gj_n_00000", "bone": "gongji_zidan" },
+	{ "name": "effect/jineng/hyy_jn_niu_00000", "bone": "jineng_zidan" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/hyy_gj_cx/hyy_gj_cx_00000": {
+				"effect/gongji/hyy_gj_cx/hyy_gj_cx_00000": { "width": 720, "height": 720 },
+				"effect/gongji/hyy_gj_cx/hyy_gj_cx_00002": { "width": 720, "height": 720 },
+				"effect/gongji/hyy_gj_cx/hyy_gj_cx_00004": { "width": 720, "height": 720 },
+				"effect/gongji/hyy_gj_cx/hyy_gj_cx_00006": { "width": 720, "height": 720 },
+				"effect/gongji/hyy_gj_cx/hyy_gj_cx_00008": { "width": 720, "height": 720 },
+				"effect/gongji/hyy_gj_cx/hyy_gj_cx_00010": { "width": 720, "height": 720 },
+				"effect/gongji/hyy_gj_cx/hyy_gj_cx_00012": { "width": 720, "height": 720 },
+				"effect/gongji/hyy_gj_cx/hyy_gj_cx_00014": { "width": 720, "height": 720 }
+			},
+			"effect/gongji/hyy_gj_n/hyy_gj_n_00000": {
+				"effect/gongji/hyy_gj_n/hyy_gj_n_00000": { "width": 602, "height": 296 },
+				"effect/gongji/hyy_gj_n/hyy_gj_n_00002": { "width": 602, "height": 296 },
+				"effect/gongji/hyy_gj_n/hyy_gj_n_00004": { "width": 602, "height": 296 }
+			},
+			"effect/jineng/hyy_jn_niu_00000": {
+				"effect/jineng/hyy_jn_niu_00000": { "width": 1426, "height": 766 },
+				"effect/jineng/hyy_jn_niu_00002": { "width": 1426, "height": 766 },
+				"effect/jineng/hyy_jn_niu_00004": { "width": 1426, "height": 766 },
+				"effect/jineng/hyy_jn_niu_00006": { "width": 1426, "height": 766 },
+				"effect/jineng/hyy_jn_niu_00008": { "width": 1426, "height": 766 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_change_skill_01_2": {
+		"slots": {
+			"effect/jineng/hyy_jn_niu_00000": {
+				"attachment": [
+					{ "name": "effect/jineng/hyy_jn_niu_00000" },
+					{ "time": 0.0667, "name": "effect/jineng/hyy_jn_niu_00002" },
+					{ "time": 0.1333, "name": "effect/jineng/hyy_jn_niu_00004" },
+					{ "time": 0.2, "name": "effect/jineng/hyy_jn_niu_00006" },
+					{ "time": 0.2667, "name": "effect/jineng/hyy_jn_niu_00008" },
+					{ "time": 0.3333, "name": "effect/jineng/hyy_jn_niu_00000" }
+				]
+			}
+		},
+		"bones": {
+			"jineng_zidan": {
+				"translate": [
+					{ "x": -406.86, "y": 179.3 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,581 @@
+[
+   {
+      "__type__": "cc.Prefab", 
+      "_name": "", 
+      "_native": "", 
+      "_objFlags": 0, 
+      "asyncLoadAssets": false, 
+      "data": {
+         "__id__": 1
+      }, 
+      "optimizationPolicy": 0, 
+      "readonly": false
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [
+         {
+            "__id__": 2
+         }, 
+         {
+            "__id__": 6
+         }, 
+         {
+            "__id__": 8
+         }, 
+         {
+            "__id__": 11
+         }
+      ], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [
+         {
+            "__id__": 14
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 0, 
+         "width": 0
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "jumpBlock3", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": null, 
+      "_prefab": {
+         "__id__": 15
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            0, 
+            0, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [
+         {
+            "__id__": 3
+         }, 
+         {
+            "__id__": 4
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 212, 
+         "width": 220
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "icon", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": {
+         "__id__": 1
+      }, 
+      "_prefab": {
+         "__id__": 5
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            0, 
+            90.1, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            0.85, 
+            0.85, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "__type__": "2ccac4t1hxHpIIJdylpbN1H", 
+      "_atlas": null, 
+      "_dstBlendFactor": 771, 
+      "_enabled": true, 
+      "_fillCenter": {
+         "__type__": "cc.Vec2", 
+         "x": 0, 
+         "y": 0
+      }, 
+      "_fillRange": 0, 
+      "_fillStart": 0, 
+      "_fillType": 0, 
+      "_id": "", 
+      "_isFlipX": false, 
+      "_isTrimmedMode": true, 
+      "_materials": [
+         {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+         }
+      ], 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_scale": 1, 
+      "_sizeMode": 1, 
+      "_source": "activity/ui/71/ui/auto/sdj_img_gz3.png", 
+      "_spriteFrame": null, 
+      "_srcBlendFactor": 770, 
+      "_type": 0, 
+      "node": {
+         "__id__": 2
+      }
+   }, 
+   {
+      "__type__": "cc.Widget", 
+      "_alignFlags": 4, 
+      "_bottom": 0, 
+      "_enabled": true, 
+      "_horizontalCenter": 0, 
+      "_id": "", 
+      "_isAbsBottom": true, 
+      "_isAbsHorizontalCenter": true, 
+      "_isAbsLeft": true, 
+      "_isAbsRight": true, 
+      "_isAbsTop": true, 
+      "_isAbsVerticalCenter": true, 
+      "_left": 0, 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_originalHeight": 0, 
+      "_originalWidth": 0, 
+      "_right": 0, 
+      "_target": null, 
+      "_top": 0, 
+      "_verticalCenter": 0, 
+      "alignMode": 1, 
+      "node": {
+         "__id__": 2
+      }
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__id__": 0
+      }, 
+      "fileId": "51gR5p1GtOp70Z3YoSoUJT", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 0, 
+         "width": 0
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "mid", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": {
+         "__id__": 1
+      }, 
+      "_prefab": {
+         "__id__": 7
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            1.499, 
+            134.203, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__id__": 0
+      }, 
+      "fileId": "c7x/oTF+VBkZVEaz8zjF/6", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [
+         {
+            "__id__": 9
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 74, 
+         "width": 238
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "cloud", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": {
+         "__id__": 1
+      }, 
+      "_prefab": {
+         "__id__": 10
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            0, 
+            27, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "__type__": "2ccac4t1hxHpIIJdylpbN1H", 
+      "_atlas": null, 
+      "_dstBlendFactor": 771, 
+      "_enabled": true, 
+      "_fillCenter": {
+         "__type__": "cc.Vec2", 
+         "x": 0, 
+         "y": 0
+      }, 
+      "_fillRange": 0, 
+      "_fillStart": 0, 
+      "_fillType": 0, 
+      "_id": "", 
+      "_isFlipX": false, 
+      "_isTrimmedMode": true, 
+      "_materials": [
+         {
+            "__uuid__": "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432"
+         }
+      ], 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_scale": 1, 
+      "_sizeMode": 1, 
+      "_source": "activity/ui/71/ui/auto/sdj_img_xue2.png", 
+      "_spriteFrame": null, 
+      "_srcBlendFactor": 770, 
+      "_type": 0, 
+      "node": {
+         "__id__": 8
+      }
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__id__": 0
+      }, 
+      "fileId": "b1QhGfnjRJ7I+cynpnYFJI", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }, 
+   {
+      "__type__": "cc.Node", 
+      "_active": true, 
+      "_anchorPoint": {
+         "__type__": "cc.Vec2", 
+         "x": 0.5, 
+         "y": 0.5
+      }, 
+      "_children": [], 
+      "_color": {
+         "__type__": "cc.Color", 
+         "a": 255, 
+         "b": 255, 
+         "g": 255, 
+         "r": 255
+      }, 
+      "_components": [
+         {
+            "__id__": 12
+         }
+      ], 
+      "_contentSize": {
+         "__type__": "cc.Size", 
+         "height": 1406.53, 
+         "width": 980.19
+      }, 
+      "_eulerAngles": {
+         "__type__": "cc.Vec3", 
+         "x": 0, 
+         "y": 0, 
+         "z": 0
+      }, 
+      "_groupIndex": 0, 
+      "_id": "", 
+      "_is3DNode": false, 
+      "_name": "New Node", 
+      "_objFlags": 0, 
+      "_opacity": 255, 
+      "_parent": {
+         "__id__": 1
+      }, 
+      "_prefab": {
+         "__id__": 13
+      }, 
+      "_skewX": 0, 
+      "_skewY": 0, 
+      "_trs": {
+         "__type__": "TypedArray", 
+         "array": [
+            0, 
+            64.306, 
+            0, 
+            0, 
+            0, 
+            0, 
+            1, 
+            1, 
+            1, 
+            1
+         ], 
+         "ctor": "Float64Array"
+      }, 
+      "groupIndex": 0
+   }, 
+   {
+      "_N$_defaultCacheMode": 0, 
+      "_N$debugBones": false, 
+      "_N$debugMesh": false, 
+      "_N$debugSlots": false, 
+      "_N$enableBatch": false, 
+      "_N$skeletonData": null, 
+      "_N$useTint": false, 
+      "__type__": "2febaj20bhOU7ukbli3i+xo", 
+      "_accTime": 0, 
+      "_animationName": "ui_xiangzizhuiluo", 
+      "_animationQueue": [], 
+      "_cacheMode": 0, 
+      "_curFrame": null, 
+      "_enabled": true, 
+      "_frameCache": null, 
+      "_headAniInfo": null, 
+      "_id": "", 
+      "_isAniComplete": true, 
+      "_materials": [
+         {
+            "__uuid__": "7afd064b-113f-480e-b793-8817d19f63c3"
+         }
+      ], 
+      "_name": "", 
+      "_objFlags": 0, 
+      "_playCount": 0, 
+      "_playTimes": 0, 
+      "_preCacheMode": 0, 
+      "_qualityLevel": 1, 
+      "_skeletonCache": null, 
+      "_source": "activity/ui/71/spine/ui_xiangzizhuiluo.json", 
+      "defaultAnimation": "ui_xiangzizhuiluo", 
+      "defaultSkin": "default", 
+      "loop": true, 
+      "node": {
+         "__id__": 11
+      }, 
+      "paused": false, 
+      "premultipliedAlpha": true, 
+      "timeScale": 1
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__id__": 0
+      }, 
+      "fileId": "fa5Q916HNHxY7Tt9dxMB2n", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }, 
+   {
+      "__type__": "27984QrKUZKCrAoaZ7DIKJe", 
+      "_enabled": true, 
+      "_id": "", 
+      "_name": "", 
+      "_objFlags": 0, 
+      "a": 0, 
+      "b": 0, 
+      "blockPosUse": [
+         {
+            "__type__": "cc.Vec2", 
+            "x": -86, 
+            "y": 132
+         }, 
+         {
+            "__type__": "cc.Vec2", 
+            "x": 86, 
+            "y": 132
+         }, 
+         {
+            "__type__": "cc.Vec2", 
+            "x": 0, 
+            "y": 177
+         }, 
+         {
+            "__type__": "cc.Vec2", 
+            "x": 0, 
+            "y": 86
+         }
+      ], 
+      "cloud": {
+         "__id__": 8
+      }, 
+      "cloudSpine": {
+         "__id__": 12
+      }, 
+      "iconBlock": {
+         "__id__": 2
+      }, 
+      "mid": {
+         "__id__": 6
+      }, 
+      "node": {
+         "__id__": 1
+      }, 
+      "typeShape": 1
+   }, 
+   {
+      "__type__": "cc.PrefabInfo", 
+      "asset": {
+         "__id__": 0
+      }, 
+      "fileId": "", 
+      "root": {
+         "__id__": 1
+      }, 
+      "sync": false
+   }
+]

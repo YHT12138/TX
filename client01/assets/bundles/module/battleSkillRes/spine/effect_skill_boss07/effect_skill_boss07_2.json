@@ -1,0 +1,84 @@
+{
+"skeleton": { "hash": "7oBf9J90QoIe3FF+ret1BWbFoio", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗_玄武/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "xuanwo", "parent": "effect", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/xw_jn_xw/xw_jn_xw_00", "bone": "xuanwo" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/xw_jn_xw/xw_jn_xw_00": {
+				"effect/xw_jn_xw/xw_jn_xw_00": { "width": 1000, "height": 708 },
+				"effect/xw_jn_xw/xw_jn_xw_02": { "width": 1000, "height": 708 },
+				"effect/xw_jn_xw/xw_jn_xw_04": { "width": 1000, "height": 708 },
+				"effect/xw_jn_xw/xw_jn_xw_06": { "width": 1000, "height": 708 },
+				"effect/xw_jn_xw/xw_jn_xw_08": { "width": 1000, "height": 708 },
+				"effect/xw_jn_xw/xw_jn_xw_10": { "width": 1000, "height": 708 },
+				"effect/xw_jn_xw/xw_jn_xw_12": { "width": 1000, "height": 708 },
+				"effect/xw_jn_xw/xw_jn_xw_14": { "width": 1000, "height": 708 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss07_2": {
+		"slots": {
+			"effect/xw_jn_xw/xw_jn_xw_00": {
+				"color": [
+					{ "time": 0.3333, "color": "ffffff00" },
+					{ "time": 0.5333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.8333, "color": "ffffffff" },
+					{ "time": 2.4, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.3333, "name": "effect/xw_jn_xw/xw_jn_xw_00" },
+					{ "time": 0.4, "name": "effect/xw_jn_xw/xw_jn_xw_02" },
+					{ "time": 0.4667, "name": "effect/xw_jn_xw/xw_jn_xw_04" },
+					{ "time": 0.5333, "name": "effect/xw_jn_xw/xw_jn_xw_06" },
+					{ "time": 0.6, "name": "effect/xw_jn_xw/xw_jn_xw_08" },
+					{ "time": 0.6667, "name": "effect/xw_jn_xw/xw_jn_xw_10" },
+					{ "time": 0.7333, "name": "effect/xw_jn_xw/xw_jn_xw_12" },
+					{ "time": 0.8, "name": "effect/xw_jn_xw/xw_jn_xw_14" },
+					{ "time": 0.8667, "name": "effect/xw_jn_xw/xw_jn_xw_00" },
+					{ "time": 0.9333, "name": "effect/xw_jn_xw/xw_jn_xw_02" },
+					{ "time": 1, "name": "effect/xw_jn_xw/xw_jn_xw_04" },
+					{ "time": 1.0667, "name": "effect/xw_jn_xw/xw_jn_xw_06" },
+					{ "time": 1.1333, "name": "effect/xw_jn_xw/xw_jn_xw_08" },
+					{ "time": 1.2, "name": "effect/xw_jn_xw/xw_jn_xw_10" },
+					{ "time": 1.2667, "name": "effect/xw_jn_xw/xw_jn_xw_12" },
+					{ "time": 1.3333, "name": "effect/xw_jn_xw/xw_jn_xw_14" },
+					{ "time": 1.4, "name": "effect/xw_jn_xw/xw_jn_xw_00" },
+					{ "time": 1.4667, "name": "effect/xw_jn_xw/xw_jn_xw_02" },
+					{ "time": 1.5333, "name": "effect/xw_jn_xw/xw_jn_xw_04" },
+					{ "time": 1.6, "name": "effect/xw_jn_xw/xw_jn_xw_06" },
+					{ "time": 1.6667, "name": "effect/xw_jn_xw/xw_jn_xw_08" },
+					{ "time": 1.7333, "name": "effect/xw_jn_xw/xw_jn_xw_10" },
+					{ "time": 1.8, "name": "effect/xw_jn_xw/xw_jn_xw_12" },
+					{ "time": 1.8667, "name": "effect/xw_jn_xw/xw_jn_xw_14" },
+					{ "time": 1.9333, "name": "effect/xw_jn_xw/xw_jn_xw_00" },
+					{ "time": 2, "name": "effect/xw_jn_xw/xw_jn_xw_02" },
+					{ "time": 2.0667, "name": "effect/xw_jn_xw/xw_jn_xw_04" },
+					{ "time": 2.1333, "name": "effect/xw_jn_xw/xw_jn_xw_06" },
+					{ "time": 2.2, "name": "effect/xw_jn_xw/xw_jn_xw_08" },
+					{ "time": 2.2667, "name": "effect/xw_jn_xw/xw_jn_xw_10" },
+					{ "time": 2.3333, "name": "effect/xw_jn_xw/xw_jn_xw_12" },
+					{ "time": 2.4, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"xuanwo": {
+				"scale": [
+					{ "time": 0.3333, "x": 0, "y": 0 },
+					{ "time": 0.5333 }
+				]
+			}
+		}
+	}
+}
+}

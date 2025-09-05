@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "79be554f-d4c6-4e1a-98f9-4b597161b9d6",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_kaifeiji_skill_01_1": {
+      "ver": "1.0.6",
+      "uuid": "eecb2a9c-d36d-4de2-89c6-a5924e2cc68a",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "79be554f-d4c6-4e1a-98f9-4b597161b9d6",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -67.5,
+      "offsetY": -11.5,
+      "trimX": 2,
+      "trimY": 160,
+      "width": 373,
+      "height": 215,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

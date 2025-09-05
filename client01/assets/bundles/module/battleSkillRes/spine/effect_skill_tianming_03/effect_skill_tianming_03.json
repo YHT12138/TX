@@ -1,0 +1,85 @@
+{
+"skeleton": { "hash": "UoKEVrYCoKjUP+kO6opPshAZG14", "spine": "3.8.99", "images": "./images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "shifa", "parent": "root", "x": 5.21, "y": 119 }
+],
+"slots": [
+	{ "name": "shifa", "bone": "shifa" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"shifa": {
+				"cast1/shifa/0001": { "width": 400, "height": 400 },
+				"cast1/shifa/0002": { "width": 400, "height": 400 },
+				"cast1/shifa/0003": { "width": 400, "height": 400 },
+				"cast1/shifa/0004": { "width": 400, "height": 400 },
+				"cast1/shifa/0005": { "width": 400, "height": 400 },
+				"cast1/shifa/0006": { "width": 400, "height": 400 },
+				"cast1/shifa/0007": { "width": 400, "height": 400 },
+				"cast1/shifa/0008": { "width": 400, "height": 400 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_tianming_03": {
+		"slots": {
+			"shifa": {
+				"color": [
+					{ "color": "ffffff78", "curve": 0, "c2": 0.28, "c3": 0.75 },
+					{ "time": 0.1333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.9333, "color": "ffffffff", "curve": 0, "c2": 0.25, "c3": 0.409, "c4": 0.62 },
+					{ "time": 2, "color": "ffffff77", "curve": 0.283, "c2": 0.35, "c3": 0.652, "c4": 0.72 },
+					{ "time": 2.0667, "color": "ffffff2a", "curve": 0.4, "c2": 0.59, "c3": 0.775 },
+					{ "time": 2.1333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "cast1/shifa/0001" },
+					{ "time": 0.0667, "name": "cast1/shifa/0002" },
+					{ "time": 0.1333, "name": "cast1/shifa/0003" },
+					{ "time": 0.2, "name": "cast1/shifa/0004" },
+					{ "time": 0.2667, "name": "cast1/shifa/0005" },
+					{ "time": 0.3333, "name": "cast1/shifa/0006" },
+					{ "time": 0.4, "name": "cast1/shifa/0007" },
+					{ "time": 0.4667, "name": "cast1/shifa/0008" },
+					{ "time": 0.5333, "name": "cast1/shifa/0001" },
+					{ "time": 0.6, "name": "cast1/shifa/0002" },
+					{ "time": 0.6667, "name": "cast1/shifa/0003" },
+					{ "time": 0.7333, "name": "cast1/shifa/0004" },
+					{ "time": 0.8, "name": "cast1/shifa/0005" },
+					{ "time": 0.8667, "name": "cast1/shifa/0006" },
+					{ "time": 0.9333, "name": "cast1/shifa/0007" },
+					{ "time": 1, "name": "cast1/shifa/0008" },
+					{ "time": 1.0667, "name": "cast1/shifa/0001" },
+					{ "time": 1.1333, "name": "cast1/shifa/0002" },
+					{ "time": 1.2, "name": "cast1/shifa/0003" },
+					{ "time": 1.2667, "name": "cast1/shifa/0004" },
+					{ "time": 1.3333, "name": "cast1/shifa/0005" },
+					{ "time": 1.4, "name": "cast1/shifa/0006" },
+					{ "time": 1.4667, "name": "cast1/shifa/0007" },
+					{ "time": 1.5333, "name": "cast1/shifa/0008" },
+					{ "time": 1.6, "name": "cast1/shifa/0001" },
+					{ "time": 1.6667, "name": "cast1/shifa/0002" },
+					{ "time": 1.7333, "name": "cast1/shifa/0003" },
+					{ "time": 1.8, "name": "cast1/shifa/0004" },
+					{ "time": 1.8667, "name": "cast1/shifa/0005" },
+					{ "time": 1.9333, "name": "cast1/shifa/0006" },
+					{ "time": 2, "name": "cast1/shifa/0007" },
+					{ "time": 2.0667, "name": "cast1/shifa/0008" },
+					{ "time": 2.1333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"shifa": {
+				"translate": [
+					{ "x": -8.59, "y": -105.2 }
+				]
+			}
+		}
+	}
+}
+}

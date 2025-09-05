@@ -1,0 +1,79 @@
+{
+"skeleton": { "hash": "4reiAHp80lMAo/PoGYUWHVNXso4", "spine": "3.8.99", "images": "./images/", "audio": "F:/工作/项目3立绘/楚汉战斗/制作/关羽" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "gongji_dg", "parent": "gongji", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_dun", "parent": "jineng", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_dun_tuowei", "parent": "jineng", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_dun_sg", "parent": "jineng", "scaleX": 4, "scaleY": 4 }
+],
+"slots": [
+	{ "name": "effect/fk_gj_dg/fk_gj_dg_00027", "bone": "gongji_dg" },
+	{ "name": "effect/fk_jn_glow/fk_jn_glow_00015", "bone": "jineng_dun_sg", "blend": "additive" },
+	{ "name": "effect/fk_jn_glow/fk_jn_xl_00000", "bone": "jineng_dun" },
+	{ "name": "effect/fk_jn_glow/fk_jn_zd_00016", "bone": "jineng_dun_tuowei" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/fk_gj_dg/fk_gj_dg_00027": {
+				"effect/fk_gj_dg/fk_gj_dg_00027": { "x": 0.5, "width": 465, "height": 412 },
+				"effect/fk_gj_dg/fk_gj_dg_00028": { "x": 0.5, "width": 465, "height": 412 },
+				"effect/fk_gj_dg/fk_gj_dg_00029": { "x": 0.5, "width": 465, "height": 412 },
+				"effect/fk_gj_dg/fk_gj_dg_00030": { "x": 0.5, "width": 465, "height": 412 },
+				"effect/fk_gj_dg/fk_gj_dg_00031": { "x": 0.5, "width": 465, "height": 412 },
+				"effect/fk_gj_dg/fk_gj_dg_00032": { "x": 0.5, "width": 465, "height": 412 },
+				"effect/fk_gj_dg/fk_gj_dg_00033": { "x": 0.5, "width": 465, "height": 412 },
+				"effect/fk_gj_dg/fk_gj_dg_00034": { "x": 0.5, "width": 465, "height": 412 }
+			},
+			"effect/fk_jn_glow/fk_jn_glow_00015": {
+				"effect/fk_jn_glow/fk_jn_glow_00015": { "width": 178, "height": 296 }
+			},
+			"effect/fk_jn_glow/fk_jn_xl_00000": {
+				"effect/fk_jn_glow/fk_jn_xl_00000": { "width": 70, "height": 178 }
+			},
+			"effect/fk_jn_glow/fk_jn_zd_00016": {
+				"effect/fk_jn_glow/fk_jn_zd_00016": { "x": 0.5, "width": 163, "height": 178 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_lijing_skill_01_2": {
+		"slots": {
+			"effect/fk_jn_glow/fk_jn_xl_00000": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.4333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "effect/fk_jn_glow/fk_jn_xl_00000" },
+					{ "time": 0.8667, "name": null }
+				]
+			},
+			"effect/fk_jn_glow/fk_jn_zd_00016": {
+				"color": [
+					{ "time": 0.9333, "color": "ffffffff" },
+					{ "time": 1.0667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.8667, "name": "effect/fk_jn_glow/fk_jn_zd_00016" },
+					{ "time": 1.0667, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jineng_dun_tuowei": {
+				"translate": [
+					{ "time": 0.8667 },
+					{ "time": 1.0667, "x": 669.01 }
+				]
+			}
+		}
+	}
+}
+}

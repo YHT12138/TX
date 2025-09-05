@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "69a9fd48-4e33-4f57-85f6-1911bb190da6",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_zhanbushi_skill_01_1": {
+      "ver": "1.0.6",
+      "uuid": "b663de0a-9171-43f5-9e5e-80da408d9441",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "69a9fd48-4e33-4f57-85f6-1911bb190da6",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -91,
+      "offsetY": 71,
+      "trimX": 2,
+      "trimY": 42,
+      "width": 326,
+      "height": 286,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

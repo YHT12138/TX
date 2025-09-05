@@ -1,0 +1,188 @@
+{
+"skeleton": {
+	"hash": "ZuRjRM7hbf7HldUu4Ztt+Q0q3QA",
+	"spine": "3.8.99",
+	"x": -287.91,
+	"y": -59.3,
+	"width": 570,
+	"height": 785.14,
+	"images": "./images/",
+	"audio": "F:/工作/不明项目10/战斗/孙尚香/images"
+},
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{
+		"name": "jineng_fashe",
+		"parent": "jineng",
+		"rotation": -60,
+		"x": -1002.98,
+		"y": 1737.21,
+		"scaleX": 2,
+		"scaleY": 2
+	},
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{
+		"name": "jineng_zidan1",
+		"parent": "jineng",
+		"rotation": -60,
+		"x": -1003,
+		"y": 1737.25,
+		"scaleX": 2,
+		"scaleY": 2
+	},
+	{
+		"name": "jineng_zidan2",
+		"parent": "jineng",
+		"rotation": -50,
+		"x": -1003,
+		"y": 1737.25,
+		"scaleX": 2,
+		"scaleY": 2
+	},
+	{
+		"name": "jineng_zidan3",
+		"parent": "jineng",
+		"rotation": -40,
+		"x": -1003,
+		"y": 1737.25,
+		"scaleX": 2,
+		"scaleY": 2
+	},
+	{
+		"name": "jineng_zidan4",
+		"parent": "jineng",
+		"rotation": -62,
+		"x": -1003,
+		"y": 1737.25,
+		"scaleX": 2,
+		"scaleY": 2
+	},
+	{
+		"name": "jineng_zidan5",
+		"parent": "jineng",
+		"rotation": -65,
+		"x": -1100.29,
+		"y": 1691.88,
+		"scaleX": 2,
+		"scaleY": 2
+	},
+	{ "name": "x", "parent": "effect" },
+	{ "name": "xi", "parent": "x" },
+	{ "name": "jjl", "parent": "x" },
+	{ "name": "ju2", "parent": "x" },
+	{ "name": "g", "parent": "x" },
+	{ "name": "xs", "parent": "x" }
+],
+"slots": [
+	{ "name": "effect/gongji/ssx_gj_j_00000", "bone": "gongji_zidan" },
+	{ "name": "effect/gongji/ssx_gj_j_0", "bone": "jineng_zidan1" },
+	{ "name": "effect/gongji/ssx_gj_j_1", "bone": "jineng_zidan2" },
+	{ "name": "effect/gongji/ssx_gj_j_2", "bone": "jineng_zidan3" },
+	{ "name": "effect/gongji/ssx_gj_j_3", "bone": "jineng_zidan4" },
+	{ "name": "effect/gongji/ssx_gj_j_4", "bone": "jineng_zidan5" },
+	{ "name": "effect/jineng/ssx_jn_gong_00000", "bone": "jineng_fashe" },
+	{ "name": "effect/xiao", "bone": "xi" },
+	{ "name": "effect/xiao/xulinengliang_12", "bone": "jjl" },
+	{ "name": "effect/xiao/xulinengliang_13", "bone": "jjl", "blend": "additive" },
+	{ "name": "effect/xiao/xuligangmang_27", "bone": "ju2", "blend": "additive" },
+	{ "name": "effect/xiao/guangyun1", "bone": "g", "blend": "additive" },
+	{ "name": "effect/xiao/baodian02_02", "bone": "xs" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/ssx_gj_j_0": {
+				"effect/gongji/ssx_gj_j_00000": { "width": 556, "height": 100 }
+			},
+			"effect/gongji/ssx_gj_j_00000": {
+				"effect/gongji/ssx_gj_j_00000": { "width": 556, "height": 100 }
+			},
+			"effect/gongji/ssx_gj_j_1": {
+				"effect/gongji/ssx_gj_j_00000": { "width": 556, "height": 100 }
+			},
+			"effect/gongji/ssx_gj_j_2": {
+				"effect/gongji/ssx_gj_j_00000": { "width": 556, "height": 100 }
+			},
+			"effect/gongji/ssx_gj_j_3": {
+				"effect/gongji/ssx_gj_j_00000": { "width": 556, "height": 100 }
+			},
+			"effect/gongji/ssx_gj_j_4": {
+				"effect/gongji/ssx_gj_j_00000": { "width": 556, "height": 100 }
+			},
+			"effect/jineng/ssx_jn_gong_00000": {
+				"effect/jineng/ssx_jn_gong_00000": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00002": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00004": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00006": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00008": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00010": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00012": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00014": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00016": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00018": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00020": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00022": { "width": 912, "height": 848 },
+				"effect/jineng/ssx_jn_gong_00024": { "width": 912, "height": 848 }
+			},
+			"effect/xiao": {
+				"effect/xiao": { "width": 509, "height": 545 }
+			},
+			"effect/xiao/baodian02_02": {
+				"effect/xiao/baodian02_02": { "width": 158, "height": 126 },
+				"effect/xiao/baodian02_05": { "width": 158, "height": 126 },
+				"effect/xiao/baodian02_06": { "width": 158, "height": 126 },
+				"effect/xiao/baodian02_07": { "width": 158, "height": 126 },
+				"effect/xiao/baodian02_08": { "width": 158, "height": 126 }
+			},
+			"effect/xiao/guangyun1": {
+				"effect/xiao/guangyun1": { "width": 237, "height": 236 }
+			},
+			"effect/xiao/xuligangmang_27": {
+				"effect/xiao/xuligangmang_27": { "width": 132, "height": 117 },
+				"effect/xiao/xuligangmang_29": { "width": 132, "height": 117 },
+				"effect/xiao/xuligangmang_31": { "width": 132, "height": 117 }
+			},
+			"effect/xiao/xulinengliang_12": {
+				"effect/xiao/xulinengliang_12": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_14": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_16": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_18": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_20": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_22": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_24": { "width": 160, "height": 166 }
+			},
+			"effect/xiao/xulinengliang_13": {
+				"effect/xiao/xulinengliang_12": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_14": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_16": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_18": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_20": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_22": { "width": 160, "height": 166 },
+				"effect/xiao/xulinengliang_24": { "width": 160, "height": 166 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_direnjie_skill_01_1": {
+		"slots": {
+			"effect/gongji/ssx_gj_j_00000": {
+				"attachment": [
+					{ "name": "effect/gongji/ssx_gj_j_00000" }
+				]
+			}
+		},
+		"bones": {
+			"gongji_zidan": {
+				"translate": [
+					{ "x": -312.65 }
+				]
+			}
+		}
+	}
+}
+}

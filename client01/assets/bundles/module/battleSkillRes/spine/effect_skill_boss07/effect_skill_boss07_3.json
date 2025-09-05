@@ -1,0 +1,68 @@
+{
+"skeleton": { "hash": "0y3HMschbCNGjAamfHQ7uNR7viA", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗_玄武/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "zengqi", "parent": "effect" }
+],
+"slots": [
+	{ "name": "effect/xw_jn_qi/xw_jn_qi_00", "bone": "zengqi" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/xw_jn_qi/xw_jn_qi_00": {
+				"effect/xw_jn_qi/xw_jn_qi_00": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_02": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_04": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_06": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_08": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_10": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_12": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_14": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_16": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_18": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_20": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_22": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_24": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_26": { "width": 696, "height": 904 },
+				"effect/xw_jn_qi/xw_jn_qi_28": { "width": 696, "height": 904 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss07_3": {
+		"slots": {
+			"effect/xw_jn_qi/xw_jn_qi_00": {
+				"attachment": [
+					{ "name": "effect/xw_jn_qi/xw_jn_qi_00" },
+					{ "time": 0.0667, "name": "effect/xw_jn_qi/xw_jn_qi_02" },
+					{ "time": 0.1333, "name": "effect/xw_jn_qi/xw_jn_qi_04" },
+					{ "time": 0.2, "name": "effect/xw_jn_qi/xw_jn_qi_06" },
+					{ "time": 0.2667, "name": "effect/xw_jn_qi/xw_jn_qi_08" },
+					{ "time": 0.3333, "name": "effect/xw_jn_qi/xw_jn_qi_10" },
+					{ "time": 0.4, "name": "effect/xw_jn_qi/xw_jn_qi_12" },
+					{ "time": 0.4667, "name": "effect/xw_jn_qi/xw_jn_qi_14" },
+					{ "time": 0.5333, "name": "effect/xw_jn_qi/xw_jn_qi_16" },
+					{ "time": 0.6, "name": "effect/xw_jn_qi/xw_jn_qi_18" },
+					{ "time": 0.6667, "name": "effect/xw_jn_qi/xw_jn_qi_20" },
+					{ "time": 0.7333, "name": "effect/xw_jn_qi/xw_jn_qi_22" },
+					{ "time": 0.8, "name": "effect/xw_jn_qi/xw_jn_qi_24" },
+					{ "time": 0.8667, "name": "effect/xw_jn_qi/xw_jn_qi_26" },
+					{ "time": 0.9333, "name": "effect/xw_jn_qi/xw_jn_qi_28" },
+					{ "time": 1, "name": "effect/xw_jn_qi/xw_jn_qi_00" }
+				]
+			}
+		},
+		"bones": {
+			"zengqi": {
+				"translate": [
+					{ "y": 244.51 }
+				]
+			}
+		}
+	}
+}
+}

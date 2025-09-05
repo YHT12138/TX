@@ -1,0 +1,21 @@
+{
+  "name": "itemrendercomponent-quickadd",
+  "version": "0.0.1",
+  "description": "The package template for getting started.",
+  "author": "Cocos Creator",
+  "main": "main.js",
+  "scene-script": "scene.js",
+  "main-menu": {
+    "i18n:MAIN_MENU.package.title/itemrendercomponent-quickadd/open": {
+      "message": "itemrendercomponent-quickadd:open",
+      "accelerator": "F4"      
+    }
+  },
+  "panel": {
+    "main": "panel/index.js",
+    "type": "dockable",
+    "title": "itemrendercomponent-quickadd",
+    "width": 400,
+    "height": 300
+  }
+}

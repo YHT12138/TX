@@ -1,0 +1,27 @@
+
+common_qingming.png
+size: 512, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+gm1
+  rotate: true
+  xy: 1, 351
+  size: 109, 137
+  orig: 109, 137
+  offset: 0, 0
+  index: -1
+gm2
+  rotate: true
+  xy: 139, 351
+  size: 109, 137
+  orig: 109, 137
+  offset: 0, 0
+  index: -1
+men
+  rotate: false
+  xy: 1, 1
+  size: 460, 349
+  orig: 460, 349
+  offset: 0, 0
+  index: -1

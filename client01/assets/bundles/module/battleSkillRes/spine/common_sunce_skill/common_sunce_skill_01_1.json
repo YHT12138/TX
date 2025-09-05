@@ -1,0 +1,53 @@
+{
+"skeleton": { "hash": "kCK1VISzWrxVxPaWWWAa+O/3scI", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/孙策_补充技能特效", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "canying", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/sc_bd_xl_00000", "bone": "canying" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/sc_bd_xl_00000": {
+				"images/sc_bd_xl_00000": { "width": 1516, "height": 476 },
+				"images/sc_bd_xl_00002": { "width": 1516, "height": 476 },
+				"images/sc_bd_xl_00004": { "width": 1516, "height": 476 },
+				"images/sc_bd_xl_00006": { "width": 1516, "height": 476 },
+				"images/sc_bd_xl_00008": { "width": 1516, "height": 476 },
+				"images/sc_bd_xl_00010": { "width": 1516, "height": 476 },
+				"images/sc_bd_xl_00012": { "width": 1516, "height": 476 },
+				"images/sc_bd_xl_00014": { "width": 1516, "height": 476 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_sunce_skill_01_1": {
+		"slots": {
+			"images/sc_bd_xl_00000": {
+				"attachment": [
+					{ "name": "images/sc_bd_xl_00000" },
+					{ "time": 0.0667, "name": "images/sc_bd_xl_00002" },
+					{ "time": 0.1333, "name": "images/sc_bd_xl_00004" },
+					{ "time": 0.2, "name": "images/sc_bd_xl_00006" },
+					{ "time": 0.2667, "name": "images/sc_bd_xl_00008" },
+					{ "time": 0.3333, "name": "images/sc_bd_xl_00010" },
+					{ "time": 0.4, "name": "images/sc_bd_xl_00012" },
+					{ "time": 0.4667, "name": "images/sc_bd_xl_00014" },
+					{ "time": 0.5333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"canying": {
+				"translate": [
+					{ "y": 322.23 }
+				]
+			}
+		}
+	}
+}
+}

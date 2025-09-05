@@ -1,0 +1,74 @@
+{
+"skeleton": { "hash": "Gjc+toaviirT9icf1w288oGAB5I", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗_白虎/images", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "zhua", "parent": "effect", "scaleX": 2, "scaleY": 2 },
+	{ "name": "hit", "parent": "effect", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/bh_gj_z/bh_gj_z_00018", "bone": "zhua" },
+	{ "name": "effect/bh_gj_hit/bh_gj_hit_00000", "bone": "hit" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/bh_gj_hit/bh_gj_hit_00000": {
+				"effect/bh_gj_hit/bh_gj_hit_00000": { "width": 480, "height": 480 },
+				"effect/bh_gj_hit/bh_gj_hit_00002": { "width": 480, "height": 480 },
+				"effect/bh_gj_hit/bh_gj_hit_00004": { "width": 480, "height": 480 },
+				"effect/bh_gj_hit/bh_gj_hit_00006": { "width": 480, "height": 480 },
+				"effect/bh_gj_hit/bh_gj_hit_00008": { "width": 480, "height": 480 },
+				"effect/bh_gj_hit/bh_gj_hit_00010": { "width": 480, "height": 480 }
+			},
+			"effect/bh_gj_z/bh_gj_z_00018": {
+				"effect/bh_gj_z/bh_gj_z_00018": { "y": 0.5, "width": 442, "height": 419 },
+				"effect/bh_gj_z/bh_gj_z_00020": { "y": 0.5, "width": 442, "height": 419 },
+				"effect/bh_gj_z/bh_gj_z_00022": { "y": 0.5, "width": 442, "height": 419 },
+				"effect/bh_gj_z/bh_gj_z_00024": { "y": 0.5, "width": 442, "height": 419 },
+				"effect/bh_gj_z/bh_gj_z_00026": { "y": 0.5, "width": 442, "height": 419 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss09_1": {
+		"slots": {
+			"effect/bh_gj_hit/bh_gj_hit_00000": {
+				"attachment": [
+					{ "time": 0.6667, "name": "effect/bh_gj_hit/bh_gj_hit_00000" },
+					{ "time": 0.7333, "name": "effect/bh_gj_hit/bh_gj_hit_00002" },
+					{ "time": 0.8, "name": "effect/bh_gj_hit/bh_gj_hit_00004" },
+					{ "time": 0.8667, "name": "effect/bh_gj_hit/bh_gj_hit_00006" },
+					{ "time": 0.9333, "name": "effect/bh_gj_hit/bh_gj_hit_00008" },
+					{ "time": 1, "name": "effect/bh_gj_hit/bh_gj_hit_00010" },
+					{ "time": 1.0667, "name": null }
+				]
+			},
+			"effect/bh_gj_z/bh_gj_z_00018": {
+				"attachment": [
+					{ "time": 0.6, "name": "effect/bh_gj_z/bh_gj_z_00018" },
+					{ "time": 0.6667, "name": "effect/bh_gj_z/bh_gj_z_00020" },
+					{ "time": 0.7333, "name": "effect/bh_gj_z/bh_gj_z_00022" },
+					{ "time": 0.8, "name": "effect/bh_gj_z/bh_gj_z_00024" },
+					{ "time": 0.8667, "name": "effect/bh_gj_z/bh_gj_z_00026" },
+					{ "time": 0.9333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"hit": {
+				"translate": [
+					{ "time": 0.6667, "x": 529.28, "y": 123.5 }
+				]
+			},
+			"zhua": {
+				"translate": [
+					{ "time": 0.6, "x": 309.45, "y": 229.98 }
+				]
+			}
+		}
+	}
+}
+}

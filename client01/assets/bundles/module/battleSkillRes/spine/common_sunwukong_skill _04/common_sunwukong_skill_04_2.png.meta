@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "b3255108-409f-4bd1-a76a-a6b372ca2b69",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "common_sunwukong_skill_04_2": {
+      "ver": "1.0.6",
+      "uuid": "3307c449-f4e9-4171-a0ed-58d19dcefccb",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "b3255108-409f-4bd1-a76a-a6b372ca2b69",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1.5,
+      "offsetY": -16.5,
+      "trimX": 2,
+      "trimY": 38,
+      "width": 249,
+      "height": 213,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

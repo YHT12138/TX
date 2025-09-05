@@ -1,0 +1,66 @@
+{
+"skeleton": { "hash": "zVTkOB64z28t9Cjyt1q0tLKZH3w", "spine": "3.8.99", "images": "./images/", "audio": "D:/工作/楚汉/廖化" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_hit", "parent": "jineng", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_daoguang", "parent": "jineng", "scaleX": 4, "scaleY": 4 },
+	{ "name": "gongji_daoguang", "parent": "gongji", "scaleX": 4, "scaleY": 4 }
+],
+"slots": [
+	{ "name": "effect/gongji/lh_gj_dg_00021", "bone": "gongji_daoguang" },
+	{ "name": "effect/jineng/lh_jn_dg/lh_jn_dg_00022", "bone": "jineng_daoguang" },
+	{ "name": "effect/jineng/lh_jn_hit/lh_jn_hit_00000", "bone": "jineng_hit" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/lh_gj_dg_00021": {
+				"effect/gongji/lh_gj_dg_00021": { "x": 0.5, "width": 561, "height": 396 },
+				"effect/gongji/lh_gj_dg_00023": { "x": 0.5, "width": 561, "height": 396 },
+				"effect/gongji/lh_gj_dg_00025": { "x": 0.5, "width": 561, "height": 396 },
+				"effect/gongji/lh_gj_dg_00027": { "x": 0.5, "width": 561, "height": 396 }
+			},
+			"effect/jineng/lh_jn_dg/lh_jn_dg_00022": {
+				"effect/jineng/lh_jn_dg/lh_jn_dg_00022": { "y": 0.5, "width": 682, "height": 501 },
+				"effect/jineng/lh_jn_dg/lh_jn_dg_00024": { "y": 0.5, "width": 682, "height": 501 },
+				"effect/jineng/lh_jn_dg/lh_jn_dg_00026": { "y": 0.5, "width": 682, "height": 501 },
+				"effect/jineng/lh_jn_dg/lh_jn_dg_00028": { "y": 0.5, "width": 682, "height": 501 }
+			},
+			"effect/jineng/lh_jn_hit/lh_jn_hit_00000": {
+				"effect/jineng/lh_jn_hit/lh_jn_hit_00000": { "width": 720, "height": 600 },
+				"effect/jineng/lh_jn_hit/lh_jn_hit_00002": { "width": 720, "height": 600 },
+				"effect/jineng/lh_jn_hit/lh_jn_hit_00004": { "width": 720, "height": 600 },
+				"effect/jineng/lh_jn_hit/lh_jn_hit_00006": { "width": 720, "height": 600 },
+				"effect/jineng/lh_jn_hit/lh_jn_hit_00008": { "width": 720, "height": 600 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_linchon_skill_01_3": {
+		"slots": {
+			"effect/jineng/lh_jn_hit/lh_jn_hit_00000": {
+				"attachment": [
+					{ "name": "effect/jineng/lh_jn_hit/lh_jn_hit_00000" },
+					{ "time": 0.0667, "name": "effect/jineng/lh_jn_hit/lh_jn_hit_00002" },
+					{ "time": 0.1333, "name": "effect/jineng/lh_jn_hit/lh_jn_hit_00004" },
+					{ "time": 0.2, "name": "effect/jineng/lh_jn_hit/lh_jn_hit_00006" },
+					{ "time": 0.2667, "name": "effect/jineng/lh_jn_hit/lh_jn_hit_00008" },
+					{ "time": 0.3333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jineng_hit": {
+				"rotate": [
+					{ "angle": 45 }
+				]
+			}
+		}
+	}
+}
+}

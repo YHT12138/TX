@@ -1,0 +1,53 @@
+{
+"skeleton": { "hash": "yGO5bCll46Q4cQNaXhfyn3Ud/iY", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗_混沌/images", "audio": "G:/工作文件_刘/05月/0508_楚汉战斗_混沌/楚汉战斗_混沌_spine" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "gongji_chong", "parent": "gongji" }
+],
+"slots": [
+	{ "name": "effect/gongji/hd_gj_cc/hd_gj_cc_00", "bone": "gongji_chong" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/hd_gj_cc/hd_gj_cc_00": {
+				"effect/gongji/hd_gj_cc/hd_gj_cc_00": { "width": 1832, "height": 1364 },
+				"effect/gongji/hd_gj_cc/hd_gj_cc_02": { "width": 1832, "height": 1364 },
+				"effect/gongji/hd_gj_cc/hd_gj_cc_04": { "width": 1832, "height": 1364 },
+				"effect/gongji/hd_gj_cc/hd_gj_cc_06": { "width": 1832, "height": 1364 },
+				"effect/gongji/hd_gj_cc/hd_gj_cc_08": { "width": 1832, "height": 1364 },
+				"effect/gongji/hd_gj_cc/hd_gj_cc_10": { "width": 1832, "height": 1364 },
+				"effect/gongji/hd_gj_cc/hd_gj_cc_12": { "width": 1832, "height": 1364 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss02_1": {
+		"slots": {
+			"effect/gongji/hd_gj_cc/hd_gj_cc_00": {
+				"attachment": [
+					{ "time": 0.5333, "name": "effect/gongji/hd_gj_cc/hd_gj_cc_00" },
+					{ "time": 0.6, "name": "effect/gongji/hd_gj_cc/hd_gj_cc_02" },
+					{ "time": 0.6667, "name": "effect/gongji/hd_gj_cc/hd_gj_cc_04" },
+					{ "time": 0.7333, "name": "effect/gongji/hd_gj_cc/hd_gj_cc_06" },
+					{ "time": 0.8, "name": "effect/gongji/hd_gj_cc/hd_gj_cc_08" },
+					{ "time": 0.8667, "name": "effect/gongji/hd_gj_cc/hd_gj_cc_10" },
+					{ "time": 0.9333, "name": "effect/gongji/hd_gj_cc/hd_gj_cc_12" },
+					{ "time": 1, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"gongji_chong": {
+				"translate": [
+					{ "time": 0.5333, "y": 315.37 }
+				]
+			}
+		}
+	}
+}
+}

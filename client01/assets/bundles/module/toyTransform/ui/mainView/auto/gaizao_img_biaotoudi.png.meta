@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "e6e75733-215e-437a-843e-3aa84a1cac61",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 350,
+  "height": 92,
+  "platformSettings": {},
+  "subMetas": {
+    "gaizao_img_biaotoudi": {
+      "ver": "1.0.6",
+      "uuid": "98944fe2-f6e2-4856-85e0-f2c587de1ec3",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "e6e75733-215e-437a-843e-3aa84a1cac61",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 349,
+      "height": 91,
+      "rawWidth": 350,
+      "rawHeight": 92,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+"skeleton": { "hash": "mMu0yfYCVDQz9XJuHpeAJLNuJhg", "spine": "3.8.99", "images": "./images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "bd", "parent": "root" },
+	{ "name": "kaihua", "parent": "root" },
+	{ "name": "xingguang", "parent": "root" },
+	{ "name": "xishou", "parent": "root" }
+],
+"slots": [
+	{ "name": "kaihua", "bone": "kaihua" },
+	{ "name": "xingguang", "bone": "xingguang" },
+	{ "name": "xishou", "bone": "xishou" },
+	{ "name": "bd", "bone": "bd" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"bd": {
+				"cast2/kuosan/bdkuosan1": { "width": 417, "height": 436 },
+				"cast2/kuosan/bdkuosan2": { "width": 417, "height": 436 },
+				"cast2/kuosan/bdkuosan3": { "width": 417, "height": 436 },
+				"cast2/kuosan/bdkuosan4": { "width": 417, "height": 436 },
+				"cast2/kuosan/bdkuosan5": { "width": 417, "height": 436 },
+				"cast2/kuosan/bdkuosan6": { "width": 417, "height": 436 },
+				"cast2/kuosan/bdkuosan7": { "width": 417, "height": 436 },
+				"cast2/kuosan/bdkuosan8": { "width": 417, "height": 436 }
+			},
+			"kaihua": {
+				"cast2/kaihua/kaihua1": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua2": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua3": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua4": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua5": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua6": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua7": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua8": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua9": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua10": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua11": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua12": { "width": 291, "height": 343 },
+				"cast2/kaihua/kaihua13": { "width": 291, "height": 343 }
+			},
+			"xingguang": {
+				"cast2/xingguang/xguang1": { "width": 277, "height": 376 },
+				"cast2/xingguang/xguang2": { "width": 277, "height": 376 },
+				"cast2/xingguang/xguang3": { "width": 277, "height": 376 },
+				"cast2/xingguang/xguang4": { "width": 277, "height": 376 },
+				"cast2/xingguang/xguang5": { "width": 277, "height": 376 },
+				"cast2/xingguang/xguang6": { "width": 277, "height": 376 },
+				"cast2/xingguang/xguang7": { "width": 277, "height": 376 },
+				"cast2/xingguang/xguang8": { "width": 277, "height": 376 },
+				"cast2/xingguang/xguang9": { "width": 277, "height": 376 },
+				"cast2/xingguang/xguang10": { "width": 277, "height": 376 }
+			},
+			"xishou": {
+				"cast2/xishou/xishou1": { "width": 364, "height": 314 },
+				"cast2/xishou/xishou2": { "width": 364, "height": 314 },
+				"cast2/xishou/xishou3": { "width": 364, "height": 314 },
+				"cast2/xishou/xishou4": { "width": 364, "height": 314 },
+				"cast2/xishou/xishou5": { "width": 364, "height": 314 },
+				"cast2/xishou/xishou6": { "width": 364, "height": 314 },
+				"cast2/xishou/xishou7": { "width": 364, "height": 314 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_tianming_07": {
+		"slots": {
+			"bd": {
+				"attachment": [
+					{ "time": 1.5333, "name": "cast2/kuosan/bdkuosan1" },
+					{ "time": 1.6333, "name": "cast2/kuosan/bdkuosan2" },
+					{ "time": 1.7333, "name": "cast2/kuosan/bdkuosan3" },
+					{ "time": 1.8333, "name": "cast2/kuosan/bdkuosan4" },
+					{ "time": 1.9333, "name": "cast2/kuosan/bdkuosan5" },
+					{ "time": 2.0333, "name": "cast2/kuosan/bdkuosan6" },
+					{ "time": 2.1333, "name": "cast2/kuosan/bdkuosan7" },
+					{ "time": 2.2333, "name": "cast2/kuosan/bdkuosan8" },
+					{ "time": 2.3333, "name": null }
+				]
+			},
+			"kaihua": {
+				"attachment": [
+					{ "time": 0.3333, "name": "cast2/kaihua/kaihua1" },
+					{ "time": 0.4333, "name": "cast2/kaihua/kaihua2" },
+					{ "time": 0.5333, "name": "cast2/kaihua/kaihua3" },
+					{ "time": 0.6333, "name": "cast2/kaihua/kaihua4" },
+					{ "time": 0.7333, "name": "cast2/kaihua/kaihua5" },
+					{ "time": 0.8333, "name": "cast2/kaihua/kaihua6" },
+					{ "time": 0.9333, "name": "cast2/kaihua/kaihua7" },
+					{ "time": 1.0333, "name": "cast2/kaihua/kaihua8" },
+					{ "time": 1.1333, "name": "cast2/kaihua/kaihua9" },
+					{ "time": 1.2333, "name": "cast2/kaihua/kaihua10" },
+					{ "time": 1.3333, "name": "cast2/kaihua/kaihua11" },
+					{ "time": 1.4333, "name": "cast2/kaihua/kaihua12" },
+					{ "time": 1.5333, "name": "cast2/kaihua/kaihua13" },
+					{ "time": 1.6333, "name": null }
+				]
+			},
+			"xingguang": {
+				"attachment": [
+					{ "time": 0.3333, "name": "cast2/xingguang/xguang1" },
+					{ "time": 0.4333, "name": "cast2/xingguang/xguang2" },
+					{ "time": 0.5333, "name": "cast2/xingguang/xguang3" },
+					{ "time": 0.6333, "name": "cast2/xingguang/xguang4" },
+					{ "time": 0.7333, "name": "cast2/xingguang/xguang5" },
+					{ "time": 0.8333, "name": "cast2/xingguang/xguang6" },
+					{ "time": 0.9333, "name": "cast2/xingguang/xguang7" },
+					{ "time": 1.0333, "name": "cast2/xingguang/xguang8" },
+					{ "time": 1.1333, "name": "cast2/xingguang/xguang9" },
+					{ "time": 1.2333, "name": "cast2/xingguang/xguang10" },
+					{ "time": 1.3333, "name": null }
+				]
+			},
+			"xishou": {
+				"attachment": [
+					{ "time": 0.8333, "name": "cast2/xishou/xishou1" },
+					{ "time": 0.9333, "name": "cast2/xishou/xishou2" },
+					{ "time": 1.0333, "name": "cast2/xishou/xishou3" },
+					{ "time": 1.1333, "name": "cast2/xishou/xishou4" },
+					{ "time": 1.2333, "name": "cast2/xishou/xishou5" },
+					{ "time": 1.3333, "name": "cast2/xishou/xishou6" },
+					{ "time": 1.4333, "name": "cast2/xishou/xishou7" },
+					{ "time": 1.5333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"xingguang": {
+				"translate": [
+					{ "x": -33.59, "y": 77.52 }
+				]
+			},
+			"kaihua": {
+				"translate": [
+					{ "x": -9.04, "y": 52.97 }
+				]
+			},
+			"xishou": {
+				"translate": [
+					{ "x": -6.46, "y": 45.22 }
+				],
+				"scale": [
+					{ "x": 1.335, "y": 1.335 }
+				]
+			},
+			"bd": {
+				"translate": [
+					{ "x": -11.63, "y": -12.92 }
+				],
+				"scale": [
+					{ "x": 1.382, "y": 1.382 }
+				]
+			}
+		}
+	}
+}
+}

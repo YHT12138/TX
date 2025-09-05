@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a3169223-4c80-4c3e-8e34-38fa66a09d9e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 128,
+  "height": 128,
+  "platformSettings": {},
+  "subMetas": {
+    "common_icon_xiushan2": {
+      "ver": "1.0.6",
+      "uuid": "b4adc518-33f5-4785-bf62-e20e4e249840",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a3169223-4c80-4c3e-8e34-38fa66a09d9e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1,
+      "offsetY": -5,
+      "trimX": 6,
+      "trimY": 21,
+      "width": 118,
+      "height": 96,
+      "rawWidth": 128,
+      "rawHeight": 128,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

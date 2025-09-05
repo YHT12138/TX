@@ -1,0 +1,41 @@
+
+ui_feixing.png
+size: 512, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+guangdian
+  rotate: true
+  xy: 2, 330
+  size: 95, 96
+  orig: 720, 1280
+  offset: 313, 592
+  index: -1
+guangqiu
+  rotate: false
+  xy: 100, 272
+  size: 155, 153
+  orig: 720, 1280
+  offset: 281, 562
+  index: -1
+kuosanbo
+  rotate: true
+  xy: 257, 178
+  size: 247, 250
+  orig: 720, 1280
+  offset: 241, 517
+  index: -1
+tuowei
+  rotate: true
+  xy: 54, 427
+  size: 80, 450
+  orig: 80, 450
+  offset: 0, 0
+  index: -1
+xingxing
+  rotate: true
+  xy: 2, 463
+  size: 44, 50
+  orig: 720, 1280
+  offset: 370, 615
+  index: -1

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "325e7805-3c89-446e-81dd-21b454af21ac",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 69,
+  "height": 64,
+  "platformSettings": {},
+  "subMetas": {
+    "gaizao_icon_qugan3": {
+      "ver": "1.0.6",
+      "uuid": "cb4770b6-cfca-43a0-acc3-271febb21aa3",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "325e7805-3c89-446e-81dd-21b454af21ac",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0.5,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 6,
+      "width": 68,
+      "height": 52,
+      "rawWidth": 69,
+      "rawHeight": 64,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

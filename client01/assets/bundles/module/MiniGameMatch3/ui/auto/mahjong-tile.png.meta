@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "8c59a248-f07b-43f3-b9b5-818220d59469",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 80,
+  "height": 88,
+  "platformSettings": {},
+  "subMetas": {
+    "mahjong-tile": {
+      "ver": "1.0.6",
+      "uuid": "d99a817f-83b8-410d-9375-ec59f90a8057",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "8c59a248-f07b-43f3-b9b5-818220d59469",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 80,
+      "height": 87,
+      "rawWidth": 80,
+      "rawHeight": 88,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

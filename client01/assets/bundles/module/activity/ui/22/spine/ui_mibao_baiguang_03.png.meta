@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "06174fa1-d415-4da3-b1f9-9e8fa8b647bd",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "ui_mibao_baiguang_03": {
+      "ver": "1.0.6",
+      "uuid": "7a52f95b-9e23-4745-9b28-495cd84e3945",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "06174fa1-d415-4da3-b1f9-9e8fa8b647bd",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -48,
+      "offsetY": 48,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 156,
+      "height": 156,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "49ed4809-a1e7-436b-a1d7-5801057d1576",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "common_wangzhaojun_skill_01_4": {
+      "ver": "1.0.6",
+      "uuid": "37abb91d-7c5a-457f-a219-f7f576e0011b",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "49ed4809-a1e7-436b-a1d7-5801057d1576",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -20.5,
+      "offsetY": 26.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 467,
+      "height": 199,
+      "rawWidth": 512,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

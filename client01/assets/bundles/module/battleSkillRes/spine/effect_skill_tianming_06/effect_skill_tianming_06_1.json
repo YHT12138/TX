@@ -1,0 +1,317 @@
+{
+"skeleton": { "hash": "MWzi3814tvauFRwTg0MMdIeTLAs", "spine": "3.8.99", "images": "./0/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "efx", "parent": "root" },
+	{ "name": "zhilian_buff", "parent": "efx" },
+	{ "name": "zhilian_buff2", "parent": "efx" }
+],
+"slots": [
+	{ "name": "zhilian_buff_b1", "bone": "zhilian_buff", "color": "0000007d" },
+	{ "name": "zhilian_buff_a1", "bone": "zhilian_buff", "blend": "additive" },
+	{ "name": "zhilian_buff_b2", "bone": "zhilian_buff2", "color": "0000007d" },
+	{ "name": "zhilian_buff_a2", "bone": "zhilian_buff2", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"zhilian_buff_a1": {
+				"zhilian_buff_00000": { "width": 200, "height": 100 },
+				"zhilian_buff_00001": { "width": 200, "height": 100 },
+				"zhilian_buff_00002": { "width": 200, "height": 100 },
+				"zhilian_buff_00003": { "width": 200, "height": 100 },
+				"zhilian_buff_00004": { "width": 200, "height": 100 },
+				"zhilian_buff_00005": { "width": 200, "height": 100 },
+				"zhilian_buff_00006": { "width": 200, "height": 100 },
+				"zhilian_buff_00007": { "width": 200, "height": 100 }
+			},
+			"zhilian_buff_a2": {
+				"zhilian_buff_00000": { "width": 200, "height": 100 },
+				"zhilian_buff_00001": { "width": 200, "height": 100 },
+				"zhilian_buff_00002": { "width": 200, "height": 100 },
+				"zhilian_buff_00003": { "width": 200, "height": 100 },
+				"zhilian_buff_00004": { "width": 200, "height": 100 },
+				"zhilian_buff_00005": { "width": 200, "height": 100 },
+				"zhilian_buff_00006": { "width": 200, "height": 100 },
+				"zhilian_buff_00007": { "width": 200, "height": 100 }
+			},
+			"zhilian_buff_b1": {
+				"zhilian_buff_00000": { "width": 200, "height": 100 },
+				"zhilian_buff_00001": { "width": 200, "height": 100 },
+				"zhilian_buff_00002": { "width": 200, "height": 100 },
+				"zhilian_buff_00003": { "width": 200, "height": 100 },
+				"zhilian_buff_00004": { "width": 200, "height": 100 },
+				"zhilian_buff_00005": { "width": 200, "height": 100 },
+				"zhilian_buff_00006": { "width": 200, "height": 100 },
+				"zhilian_buff_00007": { "width": 200, "height": 100 }
+			},
+			"zhilian_buff_b2": {
+				"zhilian_buff_00000": { "width": 200, "height": 100 },
+				"zhilian_buff_00001": { "width": 200, "height": 100 },
+				"zhilian_buff_00002": { "width": 200, "height": 100 },
+				"zhilian_buff_00003": { "width": 200, "height": 100 },
+				"zhilian_buff_00004": { "width": 200, "height": 100 },
+				"zhilian_buff_00005": { "width": 200, "height": 100 },
+				"zhilian_buff_00006": { "width": 200, "height": 100 },
+				"zhilian_buff_00007": { "width": 200, "height": 100 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_tianming_06_1": {
+		"slots": {
+			"zhilian_buff_a1": {
+				"attachment": [
+					{ "name": "zhilian_buff_00000" },
+					{ "time": 0.0667, "name": "zhilian_buff_00002" },
+					{ "time": 0.1333, "name": "zhilian_buff_00004" },
+					{ "time": 0.2, "name": "zhilian_buff_00006" },
+					{ "time": 0.2667, "name": "zhilian_buff_00000" },
+					{ "time": 0.3333, "name": "zhilian_buff_00002" },
+					{ "time": 0.4, "name": "zhilian_buff_00004" },
+					{ "time": 0.4667, "name": "zhilian_buff_00006" },
+					{ "time": 0.5333, "name": "zhilian_buff_00000" },
+					{ "time": 0.6, "name": "zhilian_buff_00002" },
+					{ "time": 0.6667, "name": "zhilian_buff_00004" },
+					{ "time": 0.7333, "name": "zhilian_buff_00006" },
+					{ "time": 0.8, "name": "zhilian_buff_00000" },
+					{ "time": 0.8667, "name": "zhilian_buff_00002" },
+					{ "time": 0.9333, "name": "zhilian_buff_00004" },
+					{ "time": 1, "name": "zhilian_buff_00006" },
+					{ "time": 1.0667, "name": "zhilian_buff_00000" },
+					{ "time": 1.1333, "name": "zhilian_buff_00002" },
+					{ "time": 1.2, "name": "zhilian_buff_00004" },
+					{ "time": 1.2667, "name": "zhilian_buff_00006" },
+					{ "time": 1.3333, "name": "zhilian_buff_00000" },
+					{ "time": 1.4, "name": "zhilian_buff_00002" },
+					{ "time": 1.4667, "name": "zhilian_buff_00004" },
+					{ "time": 1.5333, "name": "zhilian_buff_00006" },
+					{ "time": 1.6, "name": "zhilian_buff_00000" },
+					{ "time": 1.6667, "name": "zhilian_buff_00002" },
+					{ "time": 1.7333, "name": "zhilian_buff_00004" },
+					{ "time": 1.8, "name": "zhilian_buff_00006" },
+					{ "time": 1.8667, "name": "zhilian_buff_00000" },
+					{ "time": 1.9333, "name": "zhilian_buff_00002" },
+					{ "time": 2, "name": "zhilian_buff_00004" },
+					{ "time": 2.0667, "name": "zhilian_buff_00006" },
+					{ "time": 2.1333, "name": "zhilian_buff_00000" },
+					{ "time": 2.2, "name": "zhilian_buff_00002" },
+					{ "time": 2.2667, "name": "zhilian_buff_00004" },
+					{ "time": 2.3333, "name": "zhilian_buff_00006" },
+					{ "time": 2.4, "name": "zhilian_buff_00000" },
+					{ "time": 2.4667, "name": "zhilian_buff_00002" },
+					{ "time": 2.5333, "name": "zhilian_buff_00004" },
+					{ "time": 2.6, "name": "zhilian_buff_00006" },
+					{ "time": 2.6667, "name": "zhilian_buff_00000" },
+					{ "time": 2.7333, "name": "zhilian_buff_00002" },
+					{ "time": 2.8, "name": "zhilian_buff_00004" },
+					{ "time": 2.8667, "name": "zhilian_buff_00006" },
+					{ "time": 2.9333, "name": "zhilian_buff_00000" }
+				]
+			},
+			"zhilian_buff_a2": {
+				"attachment": [
+					{ "name": "zhilian_buff_00000" },
+					{ "time": 0.0667, "name": "zhilian_buff_00002" },
+					{ "time": 0.1333, "name": "zhilian_buff_00004" },
+					{ "time": 0.2, "name": "zhilian_buff_00006" },
+					{ "time": 0.2667, "name": "zhilian_buff_00000" },
+					{ "time": 0.3333, "name": "zhilian_buff_00002" },
+					{ "time": 0.4, "name": "zhilian_buff_00004" },
+					{ "time": 0.4667, "name": "zhilian_buff_00006" },
+					{ "time": 0.5333, "name": "zhilian_buff_00000" },
+					{ "time": 0.6, "name": "zhilian_buff_00002" },
+					{ "time": 0.6667, "name": "zhilian_buff_00004" },
+					{ "time": 0.7333, "name": "zhilian_buff_00006" },
+					{ "time": 0.8, "name": "zhilian_buff_00000" },
+					{ "time": 0.8667, "name": "zhilian_buff_00002" },
+					{ "time": 0.9333, "name": "zhilian_buff_00004" },
+					{ "time": 1, "name": "zhilian_buff_00006" },
+					{ "time": 1.0667, "name": "zhilian_buff_00000" },
+					{ "time": 1.1333, "name": "zhilian_buff_00002" },
+					{ "time": 1.2, "name": "zhilian_buff_00004" },
+					{ "time": 1.2667, "name": "zhilian_buff_00006" },
+					{ "time": 1.3333, "name": "zhilian_buff_00000" },
+					{ "time": 1.4, "name": "zhilian_buff_00002" },
+					{ "time": 1.4667, "name": "zhilian_buff_00004" },
+					{ "time": 1.5333, "name": "zhilian_buff_00006" },
+					{ "time": 1.6, "name": "zhilian_buff_00000" },
+					{ "time": 1.6667, "name": "zhilian_buff_00002" },
+					{ "time": 1.7333, "name": "zhilian_buff_00004" },
+					{ "time": 1.8, "name": "zhilian_buff_00006" },
+					{ "time": 1.8667, "name": "zhilian_buff_00000" },
+					{ "time": 1.9333, "name": "zhilian_buff_00002" },
+					{ "time": 2, "name": "zhilian_buff_00004" },
+					{ "time": 2.0667, "name": "zhilian_buff_00006" },
+					{ "time": 2.1333, "name": "zhilian_buff_00000" },
+					{ "time": 2.2, "name": "zhilian_buff_00002" },
+					{ "time": 2.2667, "name": "zhilian_buff_00004" },
+					{ "time": 2.3333, "name": "zhilian_buff_00006" },
+					{ "time": 2.4, "name": "zhilian_buff_00000" },
+					{ "time": 2.4667, "name": "zhilian_buff_00002" },
+					{ "time": 2.5333, "name": "zhilian_buff_00004" },
+					{ "time": 2.6, "name": "zhilian_buff_00006" },
+					{ "time": 2.6667, "name": "zhilian_buff_00000" },
+					{ "time": 2.7333, "name": "zhilian_buff_00002" },
+					{ "time": 2.8, "name": "zhilian_buff_00004" },
+					{ "time": 2.8667, "name": "zhilian_buff_00006" },
+					{ "time": 2.9333, "name": "zhilian_buff_00000" }
+				]
+			},
+			"zhilian_buff_b1": {
+				"color": [
+					{ "color": "000000d7", "curve": "stepped" },
+					{ "time": 2.9333, "color": "000000d7" }
+				],
+				"attachment": [
+					{ "name": "zhilian_buff_00000" },
+					{ "time": 0.0667, "name": "zhilian_buff_00002" },
+					{ "time": 0.1333, "name": "zhilian_buff_00004" },
+					{ "time": 0.2, "name": "zhilian_buff_00006" },
+					{ "time": 0.2667, "name": "zhilian_buff_00000" },
+					{ "time": 0.3333, "name": "zhilian_buff_00002" },
+					{ "time": 0.4, "name": "zhilian_buff_00004" },
+					{ "time": 0.4667, "name": "zhilian_buff_00006" },
+					{ "time": 0.5333, "name": "zhilian_buff_00000" },
+					{ "time": 0.6, "name": "zhilian_buff_00002" },
+					{ "time": 0.6667, "name": "zhilian_buff_00004" },
+					{ "time": 0.7333, "name": "zhilian_buff_00006" },
+					{ "time": 0.8, "name": "zhilian_buff_00000" },
+					{ "time": 0.8667, "name": "zhilian_buff_00002" },
+					{ "time": 0.9333, "name": "zhilian_buff_00004" },
+					{ "time": 1, "name": "zhilian_buff_00006" },
+					{ "time": 1.0667, "name": "zhilian_buff_00000" },
+					{ "time": 1.1333, "name": "zhilian_buff_00002" },
+					{ "time": 1.2, "name": "zhilian_buff_00004" },
+					{ "time": 1.2667, "name": "zhilian_buff_00006" },
+					{ "time": 1.3333, "name": "zhilian_buff_00000" },
+					{ "time": 1.4, "name": "zhilian_buff_00002" },
+					{ "time": 1.4667, "name": "zhilian_buff_00004" },
+					{ "time": 1.5333, "name": "zhilian_buff_00006" },
+					{ "time": 1.6, "name": "zhilian_buff_00000" },
+					{ "time": 1.6667, "name": "zhilian_buff_00002" },
+					{ "time": 1.7333, "name": "zhilian_buff_00004" },
+					{ "time": 1.8, "name": "zhilian_buff_00006" },
+					{ "time": 1.8667, "name": "zhilian_buff_00000" },
+					{ "time": 1.9333, "name": "zhilian_buff_00002" },
+					{ "time": 2, "name": "zhilian_buff_00004" },
+					{ "time": 2.0667, "name": "zhilian_buff_00006" },
+					{ "time": 2.1333, "name": "zhilian_buff_00000" },
+					{ "time": 2.2, "name": "zhilian_buff_00002" },
+					{ "time": 2.2667, "name": "zhilian_buff_00004" },
+					{ "time": 2.3333, "name": "zhilian_buff_00006" },
+					{ "time": 2.4, "name": "zhilian_buff_00000" },
+					{ "time": 2.4667, "name": "zhilian_buff_00002" },
+					{ "time": 2.5333, "name": "zhilian_buff_00004" },
+					{ "time": 2.6, "name": "zhilian_buff_00006" },
+					{ "time": 2.6667, "name": "zhilian_buff_00000" },
+					{ "time": 2.7333, "name": "zhilian_buff_00002" },
+					{ "time": 2.8, "name": "zhilian_buff_00004" },
+					{ "time": 2.8667, "name": "zhilian_buff_00006" },
+					{ "time": 2.9333, "name": "zhilian_buff_00000" }
+				]
+			},
+			"zhilian_buff_b2": {
+				"color": [
+					{ "color": "000000d7", "curve": "stepped" },
+					{ "time": 2.9333, "color": "000000d7" }
+				],
+				"attachment": [
+					{ "name": "zhilian_buff_00000" },
+					{ "time": 0.0667, "name": "zhilian_buff_00002" },
+					{ "time": 0.1333, "name": "zhilian_buff_00004" },
+					{ "time": 0.2, "name": "zhilian_buff_00006" },
+					{ "time": 0.2667, "name": "zhilian_buff_00000" },
+					{ "time": 0.3333, "name": "zhilian_buff_00002" },
+					{ "time": 0.4, "name": "zhilian_buff_00004" },
+					{ "time": 0.4667, "name": "zhilian_buff_00006" },
+					{ "time": 0.5333, "name": "zhilian_buff_00000" },
+					{ "time": 0.6, "name": "zhilian_buff_00002" },
+					{ "time": 0.6667, "name": "zhilian_buff_00004" },
+					{ "time": 0.7333, "name": "zhilian_buff_00006" },
+					{ "time": 0.8, "name": "zhilian_buff_00000" },
+					{ "time": 0.8667, "name": "zhilian_buff_00002" },
+					{ "time": 0.9333, "name": "zhilian_buff_00004" },
+					{ "time": 1, "name": "zhilian_buff_00006" },
+					{ "time": 1.0667, "name": "zhilian_buff_00000" },
+					{ "time": 1.1333, "name": "zhilian_buff_00002" },
+					{ "time": 1.2, "name": "zhilian_buff_00004" },
+					{ "time": 1.2667, "name": "zhilian_buff_00006" },
+					{ "time": 1.3333, "name": "zhilian_buff_00000" },
+					{ "time": 1.4, "name": "zhilian_buff_00002" },
+					{ "time": 1.4667, "name": "zhilian_buff_00004" },
+					{ "time": 1.5333, "name": "zhilian_buff_00006" },
+					{ "time": 1.6, "name": "zhilian_buff_00000" },
+					{ "time": 1.6667, "name": "zhilian_buff_00002" },
+					{ "time": 1.7333, "name": "zhilian_buff_00004" },
+					{ "time": 1.8, "name": "zhilian_buff_00006" },
+					{ "time": 1.8667, "name": "zhilian_buff_00000" },
+					{ "time": 1.9333, "name": "zhilian_buff_00002" },
+					{ "time": 2, "name": "zhilian_buff_00004" },
+					{ "time": 2.0667, "name": "zhilian_buff_00006" },
+					{ "time": 2.1333, "name": "zhilian_buff_00000" },
+					{ "time": 2.2, "name": "zhilian_buff_00002" },
+					{ "time": 2.2667, "name": "zhilian_buff_00004" },
+					{ "time": 2.3333, "name": "zhilian_buff_00006" },
+					{ "time": 2.4, "name": "zhilian_buff_00000" },
+					{ "time": 2.4667, "name": "zhilian_buff_00002" },
+					{ "time": 2.5333, "name": "zhilian_buff_00004" },
+					{ "time": 2.6, "name": "zhilian_buff_00006" },
+					{ "time": 2.6667, "name": "zhilian_buff_00000" },
+					{ "time": 2.7333, "name": "zhilian_buff_00002" },
+					{ "time": 2.8, "name": "zhilian_buff_00004" },
+					{ "time": 2.8667, "name": "zhilian_buff_00006" },
+					{ "time": 2.9333, "name": "zhilian_buff_00000" }
+				]
+			}
+		},
+		"bones": {
+			"zhilian_buff": {
+				"rotate": [
+					{ "angle": -17.94, "curve": "stepped" },
+					{ "time": 2.9333, "angle": -17.94 }
+				],
+				"translate": [
+					{ "y": 112.56, "curve": "stepped" },
+					{ "time": 2.9333, "y": 112.56 }
+				],
+				"scale": [
+					{ "x": 1.012, "y": 1.012 },
+					{ "time": 0.7333, "x": 0.778, "y": 0.626 },
+					{ "time": 1.4667, "x": 1.012, "y": 1.012 },
+					{ "time": 2.2, "x": 0.778, "y": 0.626 },
+					{ "time": 2.9333, "x": 1.012, "y": 1.012 }
+				]
+			},
+			"zhilian_buff2": {
+				"rotate": [
+					{ "angle": 44.8, "curve": "stepped" },
+					{ "time": 2.9333, "angle": 44.8 }
+				],
+				"translate": [
+					{ "y": 112.56, "curve": "stepped" },
+					{ "time": 2.9333, "y": 112.56 }
+				],
+				"scale": [
+					{ "x": 0.739, "y": 0.739 },
+					{ "time": 0.7333, "x": 0.629, "y": 0.51 },
+					{ "time": 1.4667, "x": 0.739, "y": 0.739 },
+					{ "time": 2.2, "x": 0.629, "y": 0.51 },
+					{ "time": 2.9333, "x": 0.739, "y": 0.739 }
+				],
+				"shear": [
+					{ "x": 8.09, "y": 13.07, "curve": "stepped" },
+					{ "time": 2.9333, "x": 8.09, "y": 13.07 }
+				]
+			},
+			"efx": {
+				"translate": [
+					{ "y": -104.36 }
+				]
+			}
+		}
+	}
+}
+}

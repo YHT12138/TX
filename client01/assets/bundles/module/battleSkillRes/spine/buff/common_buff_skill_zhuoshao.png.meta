@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "7c179b06-0627-43ed-8f3d-5d57a09c18b8",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 543,
+  "height": 543,
+  "platformSettings": {},
+  "subMetas": {
+    "common_buff_skill_zhuoshao": {
+      "ver": "1.0.6",
+      "uuid": "9262a36f-c43d-4cd1-b8d0-8e02d5e255de",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "7c179b06-0627-43ed-8f3d-5d57a09c18b8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -129,
+      "trimX": 2,
+      "trimY": 260,
+      "width": 539,
+      "height": 281,
+      "rawWidth": 543,
+      "rawHeight": 543,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

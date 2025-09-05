@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "1a8988bb-8e0c-4e55-8235-92c7bd6736b4",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 1024,
+  "platformSettings": {},
+  "subMetas": {
+    "common_gangtiexia_skill_02_1": {
+      "ver": "1.0.6",
+      "uuid": "1afc8c72-e274-409e-bc3b-cb4ed220512c",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "1a8988bb-8e0c-4e55-8235-92c7bd6736b4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1,
+      "offsetY": -85,
+      "trimX": 2,
+      "trimY": 174,
+      "width": 1018,
+      "height": 846,
+      "rawWidth": 1024,
+      "rawHeight": 1024,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

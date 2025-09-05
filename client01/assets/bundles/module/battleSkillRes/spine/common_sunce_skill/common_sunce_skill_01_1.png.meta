@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "0a33a83d-f68a-4efd-b8e8-005d8767628e",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 2048,
+  "height": 2048,
+  "platformSettings": {},
+  "subMetas": {
+    "common_sunce_skill_01_1": {
+      "ver": "1.0.6",
+      "uuid": "3fc9e4cc-5485-4b7e-bd06-a258dbc97779",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "0a33a83d-f68a-4efd-b8e8-005d8767628e",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -49,
+      "offsetY": 207.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 1946,
+      "height": 1629,
+      "rawWidth": 2048,
+      "rawHeight": 2048,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "f9667a0b-df81-4486-a9fb-10ad8b27fc53",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 256,
+  "height": 256,
+  "platformSettings": {},
+  "subMetas": {
+    "common_chengyaojin_skill_03_1_3": {
+      "ver": "1.0.6",
+      "uuid": "abdf6f95-8444-4453-8e3b-a404b9a6591b",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "f9667a0b-df81-4486-a9fb-10ad8b27fc53",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -11,
+      "offsetY": -12.5,
+      "trimX": 2,
+      "trimY": 49,
+      "width": 230,
+      "height": 183,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

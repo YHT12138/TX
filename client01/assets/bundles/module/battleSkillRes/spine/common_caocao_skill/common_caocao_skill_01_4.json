@@ -1,0 +1,1489 @@
+{
+"skeleton": { "hash": "Nugzx8/GQbTiabvYH6Hv/nBNsJw", "spine": "3.8.99", "images": "./images/", "audio": "E:/工作/春节/36楚汉战斗/制作/项羽" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_hit", "parent": "jineng", "x": 53.35, "y": 36.94, "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_dg", "parent": "jineng", "scaleX": 4, "scaleY": 4 },
+	{ "name": "gongji_dg", "parent": "gongji", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jl", "parent": "jineng" },
+	{ "name": "glow3", "parent": "jl" },
+	{ "name": "glow", "parent": "jl" },
+	{ "name": "jl5", "parent": "jl" },
+	{ "name": "jl4", "parent": "jl" },
+	{ "name": "b3", "parent": "jl" },
+	{ "name": "b4", "parent": "b3" },
+	{ "name": "b5", "parent": "b3" },
+	{ "name": "b6", "parent": "jl" },
+	{ "name": "b7", "parent": "b6" },
+	{ "name": "b8", "parent": "b6" },
+	{ "name": "ba", "parent": "jl" },
+	{ "name": "qdt", "parent": "effect" },
+	{ "name": "qtd", "parent": "qdt", "scaleX": 0.239, "scaleY": 0.239 },
+	{ "name": "h7", "parent": "qtd", "x": 2.39, "y": -64.61 },
+	{ "name": "h2", "parent": "qtd" },
+	{ "name": "h4", "parent": "qtd" },
+	{ "name": "qtd2", "parent": "qdt", "scaleX": 0.239, "scaleY": 0.239 },
+	{ "name": "h8", "parent": "qtd2", "x": 2.39, "y": -64.61 },
+	{ "name": "h10", "parent": "qtd2" },
+	{ "name": "h11", "parent": "qtd2" },
+	{ "name": "qtd3", "parent": "qdt", "scaleX": 0.239, "scaleY": 0.239 },
+	{ "name": "h12", "parent": "qtd3", "x": 2.39, "y": -64.61 },
+	{ "name": "h15", "parent": "qtd3" },
+	{ "name": "h16", "parent": "qtd3" },
+	{ "name": "lj", "parent": "qdt" }
+],
+"slots": [
+	{ "name": "effect/jineng/xy_jn_dg/xy_jn_dg_00025", "bone": "jineng_dg" },
+	{ "name": "effect/jineng/xy_jn_hit/xy_jn_hit_00000", "bone": "jineng_hit" },
+	{ "name": "effect/xy_gj_dg/xy_gj_dg_00012", "bone": "gongji_dg" },
+	{ "name": "effect/jineng/xy_jn_jl/long_shenglong002_slq3", "bone": "b4", "color": "000000ff" },
+	{ "name": "effect/jineng/xy_jn_jl/long_shenglong002_slq4", "bone": "b7", "color": "000000ff" },
+	{ "name": "effect/jineng/xy_jn_jl/long_shenglong002_slq2", "bone": "jl4", "color": "000000ff" },
+	{ "name": "effect/jineng/xy_jn_jl/1_00000", "bone": "glow3", "blend": "additive" },
+	{ "name": "effect/jineng/xy_jn_jl/combo1_juqi18", "bone": "jl5", "blend": "additive" },
+	{ "name": "effect/jineng/xy_jn_jl/combo1_juqi19", "bone": "jl5", "blend": "additive" },
+	{ "name": "effect/jineng/xy_jn_jl/combo1_juqi20", "bone": "jl5", "blend": "additive" },
+	{ "name": "effect/jineng/xy_jn_jl/h3_2", "bone": "b5" },
+	{ "name": "effect/jineng/xy_jn_jl/h3_3", "bone": "b8" },
+	{ "name": "effect/jineng/xy_jn_jl/juqi2", "bone": "glow", "blend": "additive" },
+	{ "name": "effect/jineng/xy_jn_jl/juqi3", "bone": "glow", "blend": "additive" },
+	{ "name": "effect/jineng/ba", "bone": "ba" },
+	{ "name": "effect/buff/qdt", "bone": "qtd" },
+	{ "name": "effect/buff/skill2_2_0001", "bone": "h7", "blend": "additive" },
+	{ "name": "effect/buff/lh_1", "bone": "h4", "blend": "additive" },
+	{ "name": "effect/buff/qdt2", "bone": "qtd2" },
+	{ "name": "effect/buff/h_4", "bone": "h11", "blend": "additive" },
+	{ "name": "effect/buff/skill2_2_1", "bone": "h8", "blend": "additive" },
+	{ "name": "effect/buff/lh_3", "bone": "h10", "blend": "additive" },
+	{ "name": "effect/buff/qdt3", "bone": "qtd3" },
+	{ "name": "effect/buff/skill2_2_2", "bone": "h12", "blend": "additive" },
+	{ "name": "effect/buff/lh_01", "bone": "h2", "blend": "additive" },
+	{ "name": "effect/buff/h_6", "bone": "h16", "blend": "additive" },
+	{ "name": "effect/buff/lh_5", "bone": "h15", "blend": "additive" },
+	{ "name": "qdtl", "bone": "lj", "attachment": "qdtl" }
+],
+"path": [
+	{
+		"name": "qdtl",
+		"bones": [ "qtd", "qtd2", "qtd3" ],
+		"target": "qdtl",
+		"spacingMode": "percent"
+	}
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/buff/h_4": {
+				"effect/buff/h_01": { "width": 128, "height": 128 },
+				"effect/buff/h_02": { "width": 128, "height": 128 },
+				"effect/buff/h_03": { "width": 128, "height": 128 },
+				"effect/buff/h_04": { "width": 128, "height": 128 },
+				"effect/buff/h_05": { "width": 128, "height": 128 },
+				"effect/buff/h_06": { "width": 128, "height": 128 },
+				"effect/buff/h_07": { "width": 128, "height": 128 },
+				"effect/buff/h_08": { "width": 128, "height": 128 },
+				"effect/buff/h_09": { "width": 128, "height": 128 },
+				"effect/buff/h_10": { "width": 128, "height": 128 },
+				"effect/buff/h_11": { "width": 128, "height": 128 },
+				"effect/buff/h_12": { "width": 128, "height": 128 },
+				"effect/buff/h_13": { "width": 128, "height": 128 },
+				"effect/buff/h_14": { "width": 128, "height": 128 },
+				"effect/buff/h_15": { "width": 128, "height": 128 },
+				"effect/buff/h_16": { "width": 128, "height": 128 }
+			},
+			"effect/buff/h_6": {
+				"effect/buff/h_01": { "width": 128, "height": 128 },
+				"effect/buff/h_02": { "width": 128, "height": 128 },
+				"effect/buff/h_03": { "width": 128, "height": 128 },
+				"effect/buff/h_04": { "width": 128, "height": 128 },
+				"effect/buff/h_05": { "width": 128, "height": 128 },
+				"effect/buff/h_06": { "width": 128, "height": 128 },
+				"effect/buff/h_07": { "width": 128, "height": 128 },
+				"effect/buff/h_08": { "width": 128, "height": 128 },
+				"effect/buff/h_09": { "width": 128, "height": 128 },
+				"effect/buff/h_10": { "width": 128, "height": 128 },
+				"effect/buff/h_11": { "width": 128, "height": 128 },
+				"effect/buff/h_12": { "width": 128, "height": 128 },
+				"effect/buff/h_13": { "width": 128, "height": 128 },
+				"effect/buff/h_14": { "width": 128, "height": 128 },
+				"effect/buff/h_15": { "width": 128, "height": 128 },
+				"effect/buff/h_16": { "width": 128, "height": 128 }
+			},
+			"effect/buff/lh_01": {
+				"effect/buff/lh_01": { "width": 128, "height": 128 },
+				"effect/buff/lh_02": { "width": 128, "height": 128 },
+				"effect/buff/lh_03": { "width": 128, "height": 128 },
+				"effect/buff/lh_04": { "width": 128, "height": 128 },
+				"effect/buff/lh_05": { "width": 128, "height": 128 },
+				"effect/buff/lh_06": { "width": 128, "height": 128 },
+				"effect/buff/lh_07": { "width": 128, "height": 128 },
+				"effect/buff/lh_08": { "width": 128, "height": 128 },
+				"effect/buff/lh_09": { "width": 128, "height": 128 },
+				"effect/buff/lh_10": { "width": 128, "height": 128 },
+				"effect/buff/lh_11": { "width": 128, "height": 128 },
+				"effect/buff/lh_12": { "width": 128, "height": 128 },
+				"effect/buff/lh_13": { "width": 128, "height": 128 },
+				"effect/buff/lh_14": { "width": 128, "height": 128 },
+				"effect/buff/lh_15": { "width": 128, "height": 128 },
+				"effect/buff/lh_16": { "width": 128, "height": 128 }
+			},
+			"effect/buff/lh_1": {
+				"effect/buff/lh_01": { "width": 128, "height": 128 },
+				"effect/buff/lh_02": { "width": 128, "height": 128 },
+				"effect/buff/lh_03": { "width": 128, "height": 128 },
+				"effect/buff/lh_04": { "width": 128, "height": 128 },
+				"effect/buff/lh_05": { "width": 128, "height": 128 },
+				"effect/buff/lh_06": { "width": 128, "height": 128 },
+				"effect/buff/lh_07": { "width": 128, "height": 128 },
+				"effect/buff/lh_08": { "width": 128, "height": 128 },
+				"effect/buff/lh_09": { "width": 128, "height": 128 },
+				"effect/buff/lh_10": { "width": 128, "height": 128 },
+				"effect/buff/lh_11": { "width": 128, "height": 128 },
+				"effect/buff/lh_12": { "width": 128, "height": 128 },
+				"effect/buff/lh_13": { "width": 128, "height": 128 },
+				"effect/buff/lh_14": { "width": 128, "height": 128 },
+				"effect/buff/lh_15": { "width": 128, "height": 128 },
+				"effect/buff/lh_16": { "width": 128, "height": 128 }
+			},
+			"effect/buff/lh_3": {
+				"effect/buff/lh_01": { "width": 128, "height": 128 },
+				"effect/buff/lh_02": { "width": 128, "height": 128 },
+				"effect/buff/lh_03": { "width": 128, "height": 128 },
+				"effect/buff/lh_04": { "width": 128, "height": 128 },
+				"effect/buff/lh_05": { "width": 128, "height": 128 },
+				"effect/buff/lh_06": { "width": 128, "height": 128 },
+				"effect/buff/lh_07": { "width": 128, "height": 128 },
+				"effect/buff/lh_08": { "width": 128, "height": 128 },
+				"effect/buff/lh_09": { "width": 128, "height": 128 },
+				"effect/buff/lh_10": { "width": 128, "height": 128 },
+				"effect/buff/lh_11": { "width": 128, "height": 128 },
+				"effect/buff/lh_12": { "width": 128, "height": 128 },
+				"effect/buff/lh_13": { "width": 128, "height": 128 },
+				"effect/buff/lh_14": { "width": 128, "height": 128 },
+				"effect/buff/lh_15": { "width": 128, "height": 128 },
+				"effect/buff/lh_16": { "width": 128, "height": 128 }
+			},
+			"effect/buff/lh_5": {
+				"effect/buff/lh_01": { "width": 128, "height": 128 },
+				"effect/buff/lh_02": { "width": 128, "height": 128 },
+				"effect/buff/lh_03": { "width": 128, "height": 128 },
+				"effect/buff/lh_04": { "width": 128, "height": 128 },
+				"effect/buff/lh_05": { "width": 128, "height": 128 },
+				"effect/buff/lh_06": { "width": 128, "height": 128 },
+				"effect/buff/lh_07": { "width": 128, "height": 128 },
+				"effect/buff/lh_08": { "width": 128, "height": 128 },
+				"effect/buff/lh_09": { "width": 128, "height": 128 },
+				"effect/buff/lh_10": { "width": 128, "height": 128 },
+				"effect/buff/lh_11": { "width": 128, "height": 128 },
+				"effect/buff/lh_12": { "width": 128, "height": 128 },
+				"effect/buff/lh_13": { "width": 128, "height": 128 },
+				"effect/buff/lh_14": { "width": 128, "height": 128 },
+				"effect/buff/lh_15": { "width": 128, "height": 128 },
+				"effect/buff/lh_16": { "width": 128, "height": 128 }
+			},
+			"effect/buff/qdt": {
+				"effect/buff/qdt": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 540, -540, -540, -540, -540, 540, 540, 540 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 1080,
+					"height": 1080
+				}
+			},
+			"effect/buff/qdt2": {
+				"effect/buff/qdt": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 540, -540, -540, -540, -540, 540, 540, 540 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 1080,
+					"height": 1080
+				}
+			},
+			"effect/buff/qdt3": {
+				"effect/buff/qdt": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 540, -540, -540, -540, -540, 540, 540, 540 ],
+					"hull": 4,
+					"edges": [ 0, 2, 2, 4, 4, 6, 0, 6 ],
+					"width": 1080,
+					"height": 1080
+				}
+			},
+			"effect/buff/skill2_2_0001": {
+				"effect/buff/skill2_2_0001": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0003": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0005": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0007": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0009": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0011": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0013": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 }
+			},
+			"effect/buff/skill2_2_1": {
+				"effect/buff/skill2_2_0001": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0003": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0005": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0007": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0009": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0011": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0013": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 }
+			},
+			"effect/buff/skill2_2_2": {
+				"effect/buff/skill2_2_0001": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0003": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0005": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0007": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0009": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0011": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 },
+				"effect/buff/skill2_2_0013": { "x": -2.39, "y": 64.61, "width": 154, "height": 181 }
+			},
+			"effect/jineng/ba": {
+				"effect/jineng/ba": { "width": 730, "height": 937 }
+			},
+			"effect/jineng/xy_jn_dg/xy_jn_dg_00025": {
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00025": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00026": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00027": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00028": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00029": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00030": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00031": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 },
+				"effect/jineng/xy_jn_dg/xy_jn_dg_00032": { "x": 0.5, "y": 0.5, "width": 709, "height": 549 }
+			},
+			"effect/jineng/xy_jn_hit/xy_jn_hit_00000": {
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00000": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00001": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00002": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00003": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00004": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00005": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00006": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 },
+				"effect/jineng/xy_jn_hit/xy_jn_hit_00007": { "x": 0.5, "y": 0.5, "width": 353, "height": 333 }
+			},
+			"effect/jineng/xy_jn_jl/1_00000": {
+				"effect/jineng/xy_jn_jl/1_00000": { "width": 45, "height": 45 },
+				"effect/jineng/xy_jn_jl/1_00004": { "width": 45, "height": 45 },
+				"effect/jineng/xy_jn_jl/1_00008": { "width": 45, "height": 45 },
+				"effect/jineng/xy_jn_jl/1_00012": { "width": 45, "height": 45 }
+			},
+			"effect/jineng/xy_jn_jl/combo1_juqi18": {
+				"effect/jineng/xy_jn_jl/combo1_juqi11": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi12": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi13": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi14": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi15": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi16": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi17": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi18": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.75973, 1, 0.6424, 1, 0.5016, 1, 0.35227, 1, 0, 1, 0, 0.27594, 0, 0, 0.15387, 0, 0.26907, 0, 1, 0, 0.27973, 0.16586, 0.31173, 0.29898, 0.3736, 0.4705, 0.48027, 0.63434, 0.5848, 0.70858, 0.764, 0.66506, 0.73627, 0.57802, 0.7064, 0.63946, 0.604, 0.60618, 0.63336, 0.65526, 0.63813, 0.48842, 0.78533, 0.41674, 0.924, 0.52682, 0.94533, 0.72138, 0.8856, 0.8801, 0.21147, 0.84426, 0.08347, 0.70602, 0.0344, 0.50122, 0.6936, 0.74698, 0.71103, 0.43421, 0.86116, 0.45621, 0.15173, 0.15818, 0.15387, 0.29386, 0.1688, 0.41674, 0.19867, 0.5601, 0.252, 0.65738, 0.33733, 0.7649, 0.4504, 0.8289, 0.58907, 0.85962, 0.68933, 0.8545, 0.7832, 0.8033, 0.82587, 0.70858, 0.84933, 0.57034, 0.7896, 0.49098, 0.69147, 0.50634, 0.66373, 0.5857, 0.67338, 0.64661 ],
+					"triangles": [ 32, 7, 8, 22, 11, 9, 6, 7, 32, 32, 8, 9, 11, 32, 9, 33, 32, 11, 6, 32, 33, 11, 30, 12, 33, 11, 12, 34, 33, 12, 9, 10, 22, 22, 30, 11, 31, 22, 10, 21, 13, 12, 34, 12, 13, 30, 21, 12, 44, 22, 31, 30, 22, 44, 34, 28, 6, 34, 6, 33, 45, 21, 30, 45, 30, 44, 23, 31, 10, 24, 23, 10, 35, 34, 13, 28, 34, 35, 43, 44, 31, 43, 31, 23, 17, 45, 44, 17, 44, 43, 46, 21, 45, 46, 45, 17, 21, 14, 13, 19, 21, 46, 19, 14, 21, 18, 46, 17, 47, 46, 18, 20, 19, 46, 47, 20, 46, 36, 35, 13, 36, 13, 14, 16, 17, 43, 18, 17, 16, 27, 28, 35, 27, 35, 36, 15, 14, 19, 15, 19, 20, 42, 16, 43, 10, 0, 24, 43, 23, 24, 42, 43, 24, 29, 47, 18, 29, 18, 16, 20, 47, 29, 15, 20, 29, 37, 36, 14, 41, 16, 42, 29, 16, 41, 38, 37, 14, 38, 14, 15, 26, 27, 36, 26, 36, 37, 29, 39, 15, 40, 29, 41, 40, 39, 29, 38, 15, 39, 25, 42, 24, 41, 42, 25, 4, 37, 38, 26, 37, 4, 1, 40, 41, 1, 41, 25, 28, 5, 6, 5, 28, 27, 5, 27, 26, 5, 26, 4, 3, 38, 39, 4, 38, 3, 2, 39, 40, 2, 40, 1, 3, 39, 2, 25, 24, 0, 1, 25, 0 ],
+					"vertices": [ 90, -75, 46.75, -75, 25.63, -75, 0.29, -75, -26.59, -75, -90, -75, -90, 33.61, -90, 75, -62.3, 75, -41.57, 75, 90, 75, -39.65, 50.12, -33.89, 30.15, -22.75, 4.42, -3.55, -20.15, 15.26, -31.29, 47.52, -24.76, 42.53, -11.7, 37.15, -20.92, 18.72, -15.93, 24, -23.29, 24.86, 1.74, 51.36, 12.49, 76.32, -4.02, 80.16, -33.21, 69.41, -57.02, -51.94, -51.64, -74.98, -30.9, -83.81, -0.18, 34.85, -37.05, 37.99, 9.87, 65.01, 6.57, -62.69, 51.27, -62.3, 30.92, -59.62, 12.49, -54.24, -9.02, -44.64, -23.61, -29.28, -39.74, -8.93, -49.34, 16.03, -53.94, 34.08, -53.18, 50.98, -45.5, 58.66, -31.29, 62.88, -10.55, 52.13, 1.35, 34.46, -0.95, 29.47, -12.86, 31.21, -21.99 ],
+					"hull": 11,
+					"edges": [ 0, 20, 18, 20, 18, 22, 22, 24, 24, 26, 26, 28, 28, 30, 32, 34, 34, 36, 40, 38, 38, 42, 46, 48, 48, 50, 0, 2, 50, 2, 2, 4, 4, 6, 6, 8, 8, 10, 8, 52, 52, 54, 54, 56, 10, 12, 12, 14, 56, 12, 30, 58, 58, 32, 42, 60, 60, 44, 44, 62, 62, 46, 14, 16, 16, 18, 16, 64, 64, 66, 66, 68, 68, 70, 70, 72, 72, 74, 74, 76, 76, 78, 78, 80, 80, 82, 82, 84, 84, 86, 86, 88, 88, 90, 90, 92, 36, 94, 94, 40, 92, 94 ],
+					"width": 180,
+					"height": 150
+				}
+			},
+			"effect/jineng/xy_jn_jl/combo1_juqi19": {
+				"effect/jineng/xy_jn_jl/combo1_juqi11": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi12": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi13": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi14": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi15": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi16": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi17": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi18": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.75973, 1, 0.6424, 1, 0.5016, 1, 0.35227, 1, 0, 1, 0, 0.27594, 0, 0, 0.15387, 0, 0.26907, 0, 1, 0, 0.27973, 0.16586, 0.31173, 0.29898, 0.3736, 0.4705, 0.48027, 0.63434, 0.5848, 0.70858, 0.764, 0.66506, 0.73627, 0.57802, 0.7064, 0.63946, 0.604, 0.60618, 0.63336, 0.65526, 0.63813, 0.48842, 0.78533, 0.41674, 0.924, 0.52682, 0.94533, 0.72138, 0.8856, 0.8801, 0.21147, 0.84426, 0.08347, 0.70602, 0.0344, 0.50122, 0.6936, 0.74698, 0.71103, 0.43421, 0.86116, 0.45621, 0.15173, 0.15818, 0.15387, 0.29386, 0.1688, 0.41674, 0.19867, 0.5601, 0.252, 0.65738, 0.33733, 0.7649, 0.4504, 0.8289, 0.58907, 0.85962, 0.68933, 0.8545, 0.7832, 0.8033, 0.82587, 0.70858, 0.84933, 0.57034, 0.7896, 0.49098, 0.69147, 0.50634, 0.66373, 0.5857, 0.67338, 0.64661 ],
+					"triangles": [ 32, 7, 8, 22, 11, 9, 6, 7, 32, 32, 8, 9, 11, 32, 9, 33, 32, 11, 6, 32, 33, 11, 30, 12, 33, 11, 12, 34, 33, 12, 9, 10, 22, 22, 30, 11, 31, 22, 10, 21, 13, 12, 34, 12, 13, 30, 21, 12, 44, 22, 31, 30, 22, 44, 34, 28, 6, 34, 6, 33, 45, 21, 30, 45, 30, 44, 23, 31, 10, 24, 23, 10, 35, 34, 13, 28, 34, 35, 43, 44, 31, 43, 31, 23, 17, 45, 44, 17, 44, 43, 46, 21, 45, 46, 45, 17, 21, 14, 13, 19, 21, 46, 19, 14, 21, 18, 46, 17, 47, 46, 18, 20, 19, 46, 47, 20, 46, 36, 35, 13, 36, 13, 14, 16, 17, 43, 18, 17, 16, 27, 28, 35, 27, 35, 36, 15, 14, 19, 15, 19, 20, 42, 16, 43, 10, 0, 24, 43, 23, 24, 42, 43, 24, 29, 47, 18, 29, 18, 16, 20, 47, 29, 15, 20, 29, 37, 36, 14, 41, 16, 42, 29, 16, 41, 38, 37, 14, 38, 14, 15, 26, 27, 36, 26, 36, 37, 29, 39, 15, 40, 29, 41, 40, 39, 29, 38, 15, 39, 25, 42, 24, 41, 42, 25, 4, 37, 38, 26, 37, 4, 1, 40, 41, 1, 41, 25, 28, 5, 6, 5, 28, 27, 5, 27, 26, 5, 26, 4, 3, 38, 39, 4, 38, 3, 2, 39, 40, 2, 40, 1, 3, 39, 2, 25, 24, 0, 1, 25, 0 ],
+					"vertices": [ 38.89, -60.31, 40.27, -17.09, 40.95, 4.02, 41.76, 29.35, 42.62, 56.22, 44.65, 119.59, 153.2, 116.11, 194.57, 114.79, 193.69, 87.11, 193.02, 66.38, 188.81, -65.12, 168.09, 65.26, 147.95, 60.14, 121.88, 49.84, 96.7, 31.43, 84.97, 12.98, 90.46, -19.47, 103.67, -14.89, 94.63, -9.23, 100.21, 9.04, 92.68, 3.99, 117.67, 2.33, 127.57, -24.5, 110.26, -48.91, 80.97, -51.82, 57.52, -40.31, 66.78, 80.8, 88.24, 103.16, 119.23, 111.01, 78.59, -6.41, 125.38, -11.05, 121.21, -37.95, 169.98, 88.25, 149.63, 88.52, 131.12, 86.42, 109.46, 81.74, 94.56, 72.61, 77.95, 57.77, 67.71, 37.74, 62.3, 12.94, 62.49, -5.12, 69.63, -22.26, 83.58, -30.39, 104.17, -35.27, 116.41, -24.91, 114.67, -7.18, 102.94, -1.81, 93.75, -3.25 ],
+					"hull": 11,
+					"edges": [ 0, 20, 18, 20, 18, 22, 22, 24, 24, 26, 26, 28, 28, 30, 32, 34, 34, 36, 40, 38, 38, 42, 46, 48, 48, 50, 0, 2, 50, 2, 2, 4, 4, 6, 6, 8, 8, 10, 8, 52, 52, 54, 54, 56, 10, 12, 12, 14, 56, 12, 30, 58, 58, 32, 42, 60, 60, 44, 44, 62, 62, 46, 14, 16, 16, 18, 16, 64, 64, 66, 66, 68, 68, 70, 70, 72, 72, 74, 74, 76, 76, 78, 78, 80, 80, 82, 82, 84, 84, 86, 86, 88, 88, 90, 90, 92, 36, 94, 94, 40, 92, 94 ],
+					"width": 180,
+					"height": 150
+				}
+			},
+			"effect/jineng/xy_jn_jl/combo1_juqi20": {
+				"effect/jineng/xy_jn_jl/combo1_juqi11": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi12": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi13": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi14": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi15": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi16": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi17": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/combo1_juqi18", "width": 180, "height": 150 },
+				"effect/jineng/xy_jn_jl/combo1_juqi18": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.75973, 1, 0.6424, 1, 0.5016, 1, 0.35227, 1, 0, 1, 0, 0.27594, 0, 0, 0.15387, 0, 0.26907, 0, 1, 0, 0.27973, 0.16586, 0.31173, 0.29898, 0.3736, 0.4705, 0.48027, 0.63434, 0.5848, 0.70858, 0.764, 0.66506, 0.73627, 0.57802, 0.7064, 0.63946, 0.604, 0.60618, 0.63336, 0.65526, 0.63813, 0.48842, 0.78533, 0.41674, 0.924, 0.52682, 0.94533, 0.72138, 0.8856, 0.8801, 0.21147, 0.84426, 0.08347, 0.70602, 0.0344, 0.50122, 0.6936, 0.74698, 0.71103, 0.43421, 0.86116, 0.45621, 0.15173, 0.15818, 0.15387, 0.29386, 0.1688, 0.41674, 0.19867, 0.5601, 0.252, 0.65738, 0.33733, 0.7649, 0.4504, 0.8289, 0.58907, 0.85962, 0.68933, 0.8545, 0.7832, 0.8033, 0.82587, 0.70858, 0.84933, 0.57034, 0.7896, 0.49098, 0.69147, 0.50634, 0.66373, 0.5857, 0.67338, 0.64661 ],
+					"triangles": [ 32, 7, 8, 22, 11, 9, 6, 7, 32, 32, 8, 9, 11, 32, 9, 33, 32, 11, 6, 32, 33, 11, 30, 12, 33, 11, 12, 34, 33, 12, 9, 10, 22, 22, 30, 11, 31, 22, 10, 21, 13, 12, 34, 12, 13, 30, 21, 12, 44, 22, 31, 30, 22, 44, 34, 28, 6, 34, 6, 33, 45, 21, 30, 45, 30, 44, 23, 31, 10, 24, 23, 10, 35, 34, 13, 28, 34, 35, 43, 44, 31, 43, 31, 23, 17, 45, 44, 17, 44, 43, 46, 21, 45, 46, 45, 17, 21, 14, 13, 19, 21, 46, 19, 14, 21, 18, 46, 17, 47, 46, 18, 20, 19, 46, 47, 20, 46, 36, 35, 13, 36, 13, 14, 16, 17, 43, 18, 17, 16, 27, 28, 35, 27, 35, 36, 15, 14, 19, 15, 19, 20, 42, 16, 43, 10, 0, 24, 43, 23, 24, 42, 43, 24, 29, 47, 18, 29, 18, 16, 20, 47, 29, 15, 20, 29, 37, 36, 14, 41, 16, 42, 29, 16, 41, 38, 37, 14, 38, 14, 15, 26, 27, 36, 26, 36, 37, 29, 39, 15, 40, 29, 41, 40, 39, 29, 38, 15, 39, 25, 42, 24, 41, 42, 25, 4, 37, 38, 26, 37, 4, 1, 40, 41, 1, 41, 25, 28, 5, 6, 5, 28, 27, 5, 27, 26, 5, 26, 4, 3, 38, 39, 4, 38, 3, 2, 39, 40, 2, 40, 1, 3, 39, 2, 25, 24, 0, 1, 25, 0 ],
+					"vertices": [ 33.8, 18.02, 70.4, -5.01, 88.28, -16.25, 109.73, -29.75, 132.48, -44.06, 186.15, -77.83, 128.32, -169.76, 106.28, -204.79, 82.84, -190.04, 65.28, -179, -46.08, -108.94, 76.91, -156.92, 82.67, -136.95, 86.94, -109.24, 83.78, -78.22, 73.78, -58.77, 43, -47.12, 40.27, -60.83, 49.73, -55.89, 62.67, -69.93, 62.12, -60.89, 48.07, -81.61, 19.92, -76.61, 7.58, -49.34, 19.87, -22.59, 41.65, -8.16, 141.5, -77.33, 149.96, -107.15, 141.07, -137.86, 60.27, -43.47, 32.63, -81.51, 11.51, -64.33, 95.8, -170.16, 106.31, -152.73, 113.85, -135.7, 120.75, -114.64, 120.39, -97.17, 115.98, -75.34, 103.87, -56.38, 85.19, -39.19, 69.51, -30.23, 51.12, -27.73, 37.05, -35.67, 22.43, -50.97, 25.19, -66.77, 41.37, -74.23, 51.94, -66.81, 55.33, -58.15 ],
+					"hull": 11,
+					"edges": [ 0, 20, 18, 20, 18, 22, 22, 24, 24, 26, 26, 28, 28, 30, 32, 34, 34, 36, 40, 38, 38, 42, 46, 48, 48, 50, 0, 2, 50, 2, 2, 4, 4, 6, 6, 8, 8, 10, 8, 52, 52, 54, 54, 56, 10, 12, 12, 14, 56, 12, 30, 58, 58, 32, 42, 60, 60, 44, 44, 62, 62, 46, 14, 16, 16, 18, 16, 64, 64, 66, 66, 68, 68, 70, 70, 72, 72, 74, 74, 76, 76, 78, 78, 80, 80, 82, 82, 84, 84, 86, 86, 88, 88, 90, 90, 92, 36, 94, 94, 40, 92, 94 ],
+					"width": 180,
+					"height": 150
+				}
+			},
+			"effect/jineng/xy_jn_jl/h3_2": {
+				"effect/jineng/xy_jn_jl/h3_1": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_3": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_5": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_7": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_9": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_11": { "width": 180, "height": 240 }
+			},
+			"effect/jineng/xy_jn_jl/h3_3": {
+				"effect/jineng/xy_jn_jl/h3_1": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_3": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_5": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_7": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_9": { "width": 180, "height": 240 },
+				"effect/jineng/xy_jn_jl/h3_11": { "width": 180, "height": 240 }
+			},
+			"effect/jineng/xy_jn_jl/juqi2": {
+				"effect/jineng/xy_jn_jl/juqi02": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi03": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi04": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi05": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi06": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi07": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi08": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi09": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi10": { "width": 120, "height": 120 }
+			},
+			"effect/jineng/xy_jn_jl/juqi3": {
+				"effect/jineng/xy_jn_jl/juqi02": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi03": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi04": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi05": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi06": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi07": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi08": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi09": { "width": 120, "height": 120 },
+				"effect/jineng/xy_jn_jl/juqi10": { "width": 120, "height": 120 }
+			},
+			"effect/jineng/xy_jn_jl/long_shenglong002_slq2": {
+				"effect/jineng/xy_jn_jl/long_shenglong002_slq": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0.8, 0, 0.6, 0, 0.4, 0, 0.2, 0, 0, 1, 0, 1, 0.2, 1, 0.4, 1, 0.6, 1, 0.8 ],
+					"triangles": [ 0, 1, 11, 1, 2, 11, 11, 2, 10, 2, 3, 10, 10, 3, 9, 3, 4, 9, 9, 4, 8, 4, 5, 8, 8, 5, 7, 5, 6, 7 ],
+					"vertices": [ 38, -98.5, -38, -98.5, -38, -59.1, -38, -19.7, -38, 19.7, -38, 59.1, -38, 98.5, 38, 98.5, 38, 59.1, 38, 19.7, 38, -19.7, 38, -59.1 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 0 ],
+					"width": 76,
+					"height": 197
+				},
+				"effect/jineng/xy_jn_jl/long_shenglong005_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong006_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong007_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong008_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong009_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong010_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong011_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong012_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 }
+			},
+			"effect/jineng/xy_jn_jl/long_shenglong002_slq3": {
+				"effect/jineng/xy_jn_jl/long_shenglong002_slq": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0.8, 0, 0.6, 0, 0.4, 0, 0.2, 0, 0, 1, 0, 1, 0.2, 1, 0.4, 1, 0.6, 1, 0.8 ],
+					"triangles": [ 0, 1, 11, 1, 2, 11, 11, 2, 10, 2, 3, 10, 10, 3, 9, 3, 4, 9, 9, 4, 8, 4, 5, 8, 8, 5, 7, 5, 6, 7 ],
+					"vertices": [ 38, -98.5, -38, -98.5, -38, -59.1, -38, -19.7, -38, 19.7, -38, 59.1, -38, 98.5, 38, 98.5, 38, 59.1, 38, 19.7, 38, -19.7, 38, -59.1 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 0 ],
+					"width": 76,
+					"height": 197
+				},
+				"effect/jineng/xy_jn_jl/long_shenglong005_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong006_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong007_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong008_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong009_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong010_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong011_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong012_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 }
+			},
+			"effect/jineng/xy_jn_jl/long_shenglong002_slq4": {
+				"effect/jineng/xy_jn_jl/long_shenglong002_slq": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0.8, 0, 0.6, 0, 0.4, 0, 0.2, 0, 0, 1, 0, 1, 0.2, 1, 0.4, 1, 0.6, 1, 0.8 ],
+					"triangles": [ 0, 1, 11, 1, 2, 11, 11, 2, 10, 2, 3, 10, 10, 3, 9, 3, 4, 9, 9, 4, 8, 4, 5, 8, 8, 5, 7, 5, 6, 7 ],
+					"vertices": [ 38, -98.5, -38, -98.5, -38, -59.1, -38, -19.7, -38, 19.7, -38, 59.1, -38, 98.5, 38, 98.5, 38, 59.1, 38, 19.7, 38, -19.7, 38, -59.1 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 0 ],
+					"width": 76,
+					"height": 197
+				},
+				"effect/jineng/xy_jn_jl/long_shenglong005_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong006_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong007_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong008_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong009_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong010_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong011_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 },
+				"effect/jineng/xy_jn_jl/long_shenglong012_slq": { "type": "linkedmesh", "parent": "effect/jineng/xy_jn_jl/long_shenglong002_slq", "width": 76, "height": 197 }
+			},
+			"effect/xy_gj_dg/xy_gj_dg_00012": {
+				"effect/xy_gj_dg/xy_gj_dg_00012": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00013": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00014": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00015": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00016": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00017": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00018": { "y": 0.5, "width": 576, "height": 475 },
+				"effect/xy_gj_dg/xy_gj_dg_00019": { "y": 0.5, "width": 576, "height": 475 }
+			},
+			"qdtl": {
+				"qdtl": {
+					"type": "path",
+					"closed": true,
+					"lengths": [ 302.37, 615.3, 920.05, 1226.62 ],
+					"vertexCount": 12,
+					"vertices": [ -102.3, 198.35, 0, 198.35, 111.26, 198.35, 196.75, 102.57, 195.59, 5.26, 194.38, -96.64, 94.12, -199.74, -7.04, -199.1, -101.36, -198.51, -204.4, -93.33, -204.15, 2.39, -203.91, 93.97 ]
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"common_caocao_skill_01_4": {
+		"slots": {
+			"effect/buff/h_4": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffbc" },
+					{ "time": 1, "color": "ffffffbf" },
+					{ "time": 1.6667, "color": "ffffffbc" },
+					{ "time": 2.3333, "color": "ffffffbf" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.1333, "name": "effect/buff/h_01" },
+					{ "time": 0.1667, "name": "effect/buff/h_02" },
+					{ "time": 0.2, "name": "effect/buff/h_03" },
+					{ "time": 0.2333, "name": "effect/buff/h_04" },
+					{ "time": 0.2667, "name": "effect/buff/h_05" },
+					{ "time": 0.3, "name": "effect/buff/h_06" },
+					{ "time": 0.3333, "name": "effect/buff/h_07" },
+					{ "time": 0.3667, "name": "effect/buff/h_08" },
+					{ "time": 0.4, "name": "effect/buff/h_09" },
+					{ "time": 0.4333, "name": "effect/buff/h_10" },
+					{ "time": 0.4667, "name": "effect/buff/h_11" },
+					{ "time": 0.5, "name": "effect/buff/h_12" },
+					{ "time": 0.5333, "name": "effect/buff/h_13" },
+					{ "time": 0.5667, "name": "effect/buff/h_14" },
+					{ "time": 0.6, "name": "effect/buff/h_15" },
+					{ "time": 0.6333, "name": "effect/buff/h_16" },
+					{ "time": 0.6667, "name": null },
+					{ "time": 0.7333, "name": "effect/buff/h_01" },
+					{ "time": 0.7667, "name": "effect/buff/h_02" },
+					{ "time": 0.8, "name": "effect/buff/h_03" },
+					{ "time": 0.8333, "name": "effect/buff/h_04" },
+					{ "time": 0.8667, "name": "effect/buff/h_05" },
+					{ "time": 0.9, "name": "effect/buff/h_06" },
+					{ "time": 0.9333, "name": "effect/buff/h_07" },
+					{ "time": 0.9667, "name": "effect/buff/h_08" },
+					{ "time": 1, "name": "effect/buff/h_09" },
+					{ "time": 1.0333, "name": "effect/buff/h_10" },
+					{ "time": 1.0667, "name": "effect/buff/h_11" },
+					{ "time": 1.1, "name": "effect/buff/h_12" },
+					{ "time": 1.1333, "name": "effect/buff/h_13" },
+					{ "time": 1.1667, "name": "effect/buff/h_14" },
+					{ "time": 1.2, "name": "effect/buff/h_15" },
+					{ "time": 1.2333, "name": "effect/buff/h_16" },
+					{ "time": 1.2667, "name": null },
+					{ "time": 1.4667, "name": "effect/buff/h_01" },
+					{ "time": 1.5, "name": "effect/buff/h_02" },
+					{ "time": 1.5333, "name": "effect/buff/h_03" },
+					{ "time": 1.5667, "name": "effect/buff/h_04" },
+					{ "time": 1.6, "name": "effect/buff/h_05" },
+					{ "time": 1.6333, "name": "effect/buff/h_06" },
+					{ "time": 1.6667, "name": "effect/buff/h_07" },
+					{ "time": 1.7, "name": "effect/buff/h_08" },
+					{ "time": 1.7333, "name": "effect/buff/h_09" },
+					{ "time": 1.7667, "name": "effect/buff/h_10" },
+					{ "time": 1.8, "name": "effect/buff/h_11" },
+					{ "time": 1.8333, "name": "effect/buff/h_12" },
+					{ "time": 1.8667, "name": "effect/buff/h_13" },
+					{ "time": 1.9, "name": "effect/buff/h_14" },
+					{ "time": 1.9333, "name": "effect/buff/h_15" },
+					{ "time": 1.9667, "name": "effect/buff/h_16" },
+					{ "time": 2, "name": null },
+					{ "time": 2.0667, "name": "effect/buff/h_01" },
+					{ "time": 2.1, "name": "effect/buff/h_02" },
+					{ "time": 2.1333, "name": "effect/buff/h_03" },
+					{ "time": 2.1667, "name": "effect/buff/h_04" },
+					{ "time": 2.2, "name": "effect/buff/h_05" },
+					{ "time": 2.2333, "name": "effect/buff/h_06" },
+					{ "time": 2.2667, "name": "effect/buff/h_07" },
+					{ "time": 2.3, "name": "effect/buff/h_08" },
+					{ "time": 2.3333, "name": "effect/buff/h_09" },
+					{ "time": 2.3667, "name": "effect/buff/h_10" },
+					{ "time": 2.4, "name": "effect/buff/h_11" },
+					{ "time": 2.4333, "name": "effect/buff/h_12" },
+					{ "time": 2.4667, "name": "effect/buff/h_13" },
+					{ "time": 2.5, "name": "effect/buff/h_14" },
+					{ "time": 2.5333, "name": "effect/buff/h_15" },
+					{ "time": 2.5667, "name": "effect/buff/h_16" },
+					{ "time": 2.6, "name": null }
+				]
+			},
+			"effect/buff/h_6": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffbc" },
+					{ "time": 1, "color": "ffffffbf" },
+					{ "time": 1.6667, "color": "ffffffbc" },
+					{ "time": 2.3333, "color": "ffffffbf" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 0.1333, "name": "effect/buff/h_01" },
+					{ "time": 0.1667, "name": "effect/buff/h_02" },
+					{ "time": 0.2, "name": "effect/buff/h_03" },
+					{ "time": 0.2333, "name": "effect/buff/h_04" },
+					{ "time": 0.2667, "name": "effect/buff/h_05" },
+					{ "time": 0.3, "name": "effect/buff/h_06" },
+					{ "time": 0.3333, "name": "effect/buff/h_07" },
+					{ "time": 0.3667, "name": "effect/buff/h_08" },
+					{ "time": 0.4, "name": "effect/buff/h_09" },
+					{ "time": 0.4333, "name": "effect/buff/h_10" },
+					{ "time": 0.4667, "name": "effect/buff/h_11" },
+					{ "time": 0.5, "name": "effect/buff/h_12" },
+					{ "time": 0.5333, "name": "effect/buff/h_13" },
+					{ "time": 0.5667, "name": "effect/buff/h_14" },
+					{ "time": 0.6, "name": "effect/buff/h_15" },
+					{ "time": 0.6333, "name": "effect/buff/h_16" },
+					{ "time": 0.6667, "name": null },
+					{ "time": 0.7333, "name": "effect/buff/h_01" },
+					{ "time": 0.7667, "name": "effect/buff/h_02" },
+					{ "time": 0.8, "name": "effect/buff/h_03" },
+					{ "time": 0.8333, "name": "effect/buff/h_04" },
+					{ "time": 0.8667, "name": "effect/buff/h_05" },
+					{ "time": 0.9, "name": "effect/buff/h_06" },
+					{ "time": 0.9333, "name": "effect/buff/h_07" },
+					{ "time": 0.9667, "name": "effect/buff/h_08" },
+					{ "time": 1, "name": "effect/buff/h_09" },
+					{ "time": 1.0333, "name": "effect/buff/h_10" },
+					{ "time": 1.0667, "name": "effect/buff/h_11" },
+					{ "time": 1.1, "name": "effect/buff/h_12" },
+					{ "time": 1.1333, "name": "effect/buff/h_13" },
+					{ "time": 1.1667, "name": "effect/buff/h_14" },
+					{ "time": 1.2, "name": "effect/buff/h_15" },
+					{ "time": 1.2333, "name": "effect/buff/h_16" },
+					{ "time": 1.2667, "name": null },
+					{ "time": 1.4667, "name": "effect/buff/h_01" },
+					{ "time": 1.5, "name": "effect/buff/h_02" },
+					{ "time": 1.5333, "name": "effect/buff/h_03" },
+					{ "time": 1.5667, "name": "effect/buff/h_04" },
+					{ "time": 1.6, "name": "effect/buff/h_05" },
+					{ "time": 1.6333, "name": "effect/buff/h_06" },
+					{ "time": 1.6667, "name": "effect/buff/h_07" },
+					{ "time": 1.7, "name": "effect/buff/h_08" },
+					{ "time": 1.7333, "name": "effect/buff/h_09" },
+					{ "time": 1.7667, "name": "effect/buff/h_10" },
+					{ "time": 1.8, "name": "effect/buff/h_11" },
+					{ "time": 1.8333, "name": "effect/buff/h_12" },
+					{ "time": 1.8667, "name": "effect/buff/h_13" },
+					{ "time": 1.9, "name": "effect/buff/h_14" },
+					{ "time": 1.9333, "name": "effect/buff/h_15" },
+					{ "time": 1.9667, "name": "effect/buff/h_16" },
+					{ "time": 2, "name": null },
+					{ "time": 2.0667, "name": "effect/buff/h_01" },
+					{ "time": 2.1, "name": "effect/buff/h_02" },
+					{ "time": 2.1333, "name": "effect/buff/h_03" },
+					{ "time": 2.1667, "name": "effect/buff/h_04" },
+					{ "time": 2.2, "name": "effect/buff/h_05" },
+					{ "time": 2.2333, "name": "effect/buff/h_06" },
+					{ "time": 2.2667, "name": "effect/buff/h_07" },
+					{ "time": 2.3, "name": "effect/buff/h_08" },
+					{ "time": 2.3333, "name": "effect/buff/h_09" },
+					{ "time": 2.3667, "name": "effect/buff/h_10" },
+					{ "time": 2.4, "name": "effect/buff/h_11" },
+					{ "time": 2.4333, "name": "effect/buff/h_12" },
+					{ "time": 2.4667, "name": "effect/buff/h_13" },
+					{ "time": 2.5, "name": "effect/buff/h_14" },
+					{ "time": 2.5333, "name": "effect/buff/h_15" },
+					{ "time": 2.5667, "name": "effect/buff/h_16" },
+					{ "time": 2.6, "name": null }
+				]
+			},
+			"effect/buff/lh_01": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffbc" },
+					{ "time": 1, "color": "ffffffbf" },
+					{ "time": 1.6667, "color": "ffffffbc" },
+					{ "time": 2.3333, "color": "ffffffbf" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/lh_01" },
+					{ "time": 0.0333, "name": "effect/buff/lh_02" },
+					{ "time": 0.0667, "name": "effect/buff/lh_03" },
+					{ "time": 0.1, "name": "effect/buff/lh_04" },
+					{ "time": 0.1333, "name": "effect/buff/lh_05" },
+					{ "time": 0.1667, "name": "effect/buff/lh_06" },
+					{ "time": 0.2, "name": "effect/buff/lh_07" },
+					{ "time": 0.2333, "name": "effect/buff/lh_08" },
+					{ "time": 0.2667, "name": "effect/buff/lh_09" },
+					{ "time": 0.3, "name": "effect/buff/lh_10" },
+					{ "time": 0.3333, "name": "effect/buff/lh_11" },
+					{ "time": 0.3667, "name": "effect/buff/lh_12" },
+					{ "time": 0.4, "name": "effect/buff/lh_13" },
+					{ "time": 0.4333, "name": "effect/buff/lh_14" },
+					{ "time": 0.4667, "name": "effect/buff/lh_15" },
+					{ "time": 0.5, "name": "effect/buff/lh_16" },
+					{ "time": 0.5333, "name": null },
+					{ "time": 0.6, "name": "effect/buff/lh_01" },
+					{ "time": 0.6333, "name": "effect/buff/lh_02" },
+					{ "time": 0.6667, "name": "effect/buff/lh_03" },
+					{ "time": 0.7, "name": "effect/buff/lh_04" },
+					{ "time": 0.7333, "name": "effect/buff/lh_05" },
+					{ "time": 0.7667, "name": "effect/buff/lh_06" },
+					{ "time": 0.8, "name": "effect/buff/lh_07" },
+					{ "time": 0.8333, "name": "effect/buff/lh_08" },
+					{ "time": 0.8667, "name": "effect/buff/lh_09" },
+					{ "time": 0.9, "name": "effect/buff/lh_10" },
+					{ "time": 0.9333, "name": "effect/buff/lh_11" },
+					{ "time": 0.9667, "name": "effect/buff/lh_12" },
+					{ "time": 1, "name": "effect/buff/lh_13" },
+					{ "time": 1.0333, "name": "effect/buff/lh_14" },
+					{ "time": 1.0667, "name": "effect/buff/lh_15" },
+					{ "time": 1.1, "name": "effect/buff/lh_16" },
+					{ "time": 1.1333, "name": null },
+					{ "time": 1.3333, "name": "effect/buff/lh_01" },
+					{ "time": 1.3667, "name": "effect/buff/lh_02" },
+					{ "time": 1.4, "name": "effect/buff/lh_03" },
+					{ "time": 1.4333, "name": "effect/buff/lh_04" },
+					{ "time": 1.4667, "name": "effect/buff/lh_05" },
+					{ "time": 1.5, "name": "effect/buff/lh_06" },
+					{ "time": 1.5333, "name": "effect/buff/lh_07" },
+					{ "time": 1.5667, "name": "effect/buff/lh_08" },
+					{ "time": 1.6, "name": "effect/buff/lh_09" },
+					{ "time": 1.6333, "name": "effect/buff/lh_10" },
+					{ "time": 1.6667, "name": "effect/buff/lh_11" },
+					{ "time": 1.7, "name": "effect/buff/lh_12" },
+					{ "time": 1.7333, "name": "effect/buff/lh_13" },
+					{ "time": 1.7667, "name": "effect/buff/lh_14" },
+					{ "time": 1.8, "name": "effect/buff/lh_15" },
+					{ "time": 1.8333, "name": "effect/buff/lh_16" },
+					{ "time": 1.8667, "name": null },
+					{ "time": 1.9333, "name": "effect/buff/lh_01" },
+					{ "time": 1.9667, "name": "effect/buff/lh_02" },
+					{ "time": 2, "name": "effect/buff/lh_03" },
+					{ "time": 2.0333, "name": "effect/buff/lh_04" },
+					{ "time": 2.0667, "name": "effect/buff/lh_05" },
+					{ "time": 2.1, "name": "effect/buff/lh_06" },
+					{ "time": 2.1333, "name": "effect/buff/lh_07" },
+					{ "time": 2.1667, "name": "effect/buff/lh_08" },
+					{ "time": 2.2, "name": "effect/buff/lh_09" },
+					{ "time": 2.2333, "name": "effect/buff/lh_10" },
+					{ "time": 2.2667, "name": "effect/buff/lh_11" },
+					{ "time": 2.3, "name": "effect/buff/lh_12" },
+					{ "time": 2.3333, "name": "effect/buff/lh_13" },
+					{ "time": 2.3667, "name": "effect/buff/lh_14" },
+					{ "time": 2.4, "name": "effect/buff/lh_15" },
+					{ "time": 2.4333, "name": "effect/buff/lh_16" },
+					{ "time": 2.4667, "name": null }
+				]
+			},
+			"effect/buff/lh_1": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffbc" },
+					{ "time": 1, "color": "ffffffbf" },
+					{ "time": 1.6667, "color": "ffffffbc" },
+					{ "time": 2.3333, "color": "ffffffbf" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/lh_09" },
+					{ "time": 0.0333, "name": "effect/buff/lh_10" },
+					{ "time": 0.0667, "name": "effect/buff/lh_11" },
+					{ "time": 0.1, "name": "effect/buff/lh_12" },
+					{ "time": 0.1333, "name": "effect/buff/lh_13" },
+					{ "time": 0.1667, "name": "effect/buff/lh_14" },
+					{ "time": 0.2, "name": "effect/buff/lh_15" },
+					{ "time": 0.2333, "name": "effect/buff/lh_16" },
+					{ "time": 0.2667, "name": null },
+					{ "time": 0.5, "name": "effect/buff/lh_01" },
+					{ "time": 0.5333, "name": "effect/buff/lh_02" },
+					{ "time": 0.5667, "name": "effect/buff/lh_03" },
+					{ "time": 0.6, "name": "effect/buff/lh_04" },
+					{ "time": 0.6333, "name": "effect/buff/lh_05" },
+					{ "time": 0.6667, "name": "effect/buff/lh_06" },
+					{ "time": 0.7, "name": "effect/buff/lh_07" },
+					{ "time": 0.7333, "name": "effect/buff/lh_08" },
+					{ "time": 0.7667, "name": "effect/buff/lh_09" },
+					{ "time": 0.8, "name": "effect/buff/lh_10" },
+					{ "time": 0.8333, "name": "effect/buff/lh_11" },
+					{ "time": 0.8667, "name": "effect/buff/lh_12" },
+					{ "time": 0.9, "name": "effect/buff/lh_13" },
+					{ "time": 0.9333, "name": "effect/buff/lh_14" },
+					{ "time": 0.9667, "name": "effect/buff/lh_15" },
+					{ "time": 1, "name": "effect/buff/lh_16" },
+					{ "time": 1.0333, "name": null },
+					{ "time": 1.1, "name": "effect/buff/lh_01" },
+					{ "time": 1.1333, "name": "effect/buff/lh_02" },
+					{ "time": 1.1667, "name": "effect/buff/lh_03" },
+					{ "time": 1.2, "name": "effect/buff/lh_04" },
+					{ "time": 1.2333, "name": "effect/buff/lh_05" },
+					{ "time": 1.2667, "name": "effect/buff/lh_06" },
+					{ "time": 1.3, "name": "effect/buff/lh_07" },
+					{ "time": 1.3333, "name": "effect/buff/lh_09" },
+					{ "time": 1.3667, "name": "effect/buff/lh_10" },
+					{ "time": 1.4, "name": "effect/buff/lh_11" },
+					{ "time": 1.4333, "name": "effect/buff/lh_12" },
+					{ "time": 1.4667, "name": "effect/buff/lh_13" },
+					{ "time": 1.5, "name": "effect/buff/lh_14" },
+					{ "time": 1.5333, "name": "effect/buff/lh_15" },
+					{ "time": 1.5667, "name": "effect/buff/lh_16" },
+					{ "time": 1.6, "name": null },
+					{ "time": 1.8333, "name": "effect/buff/lh_01" },
+					{ "time": 1.8667, "name": "effect/buff/lh_02" },
+					{ "time": 1.9, "name": "effect/buff/lh_03" },
+					{ "time": 1.9333, "name": "effect/buff/lh_04" },
+					{ "time": 1.9667, "name": "effect/buff/lh_05" },
+					{ "time": 2, "name": "effect/buff/lh_06" },
+					{ "time": 2.0333, "name": "effect/buff/lh_07" },
+					{ "time": 2.0667, "name": "effect/buff/lh_08" },
+					{ "time": 2.1, "name": "effect/buff/lh_09" },
+					{ "time": 2.1333, "name": "effect/buff/lh_10" },
+					{ "time": 2.1667, "name": "effect/buff/lh_11" },
+					{ "time": 2.2, "name": "effect/buff/lh_12" },
+					{ "time": 2.2333, "name": "effect/buff/lh_13" },
+					{ "time": 2.2667, "name": "effect/buff/lh_14" },
+					{ "time": 2.3, "name": "effect/buff/lh_15" },
+					{ "time": 2.3333, "name": "effect/buff/lh_16" },
+					{ "time": 2.3667, "name": null },
+					{ "time": 2.4333, "name": "effect/buff/lh_01" },
+					{ "time": 2.4667, "name": "effect/buff/lh_02" },
+					{ "time": 2.5, "name": "effect/buff/lh_03" },
+					{ "time": 2.5333, "name": "effect/buff/lh_04" },
+					{ "time": 2.5667, "name": "effect/buff/lh_05" },
+					{ "time": 2.6, "name": "effect/buff/lh_06" },
+					{ "time": 2.6333, "name": "effect/buff/lh_07" },
+					{ "time": 2.6667, "name": "effect/buff/lh_08" }
+				]
+			},
+			"effect/buff/lh_3": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffbc" },
+					{ "time": 1, "color": "ffffffbf" },
+					{ "time": 1.6667, "color": "ffffffbc" },
+					{ "time": 2.3333, "color": "ffffffbf" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/lh_09" },
+					{ "time": 0.0333, "name": "effect/buff/lh_10" },
+					{ "time": 0.0667, "name": "effect/buff/lh_11" },
+					{ "time": 0.1, "name": "effect/buff/lh_12" },
+					{ "time": 0.1333, "name": "effect/buff/lh_13" },
+					{ "time": 0.1667, "name": "effect/buff/lh_14" },
+					{ "time": 0.2, "name": "effect/buff/lh_15" },
+					{ "time": 0.2333, "name": "effect/buff/lh_16" },
+					{ "time": 0.2667, "name": null },
+					{ "time": 0.5, "name": "effect/buff/lh_01" },
+					{ "time": 0.5333, "name": "effect/buff/lh_02" },
+					{ "time": 0.5667, "name": "effect/buff/lh_03" },
+					{ "time": 0.6, "name": "effect/buff/lh_04" },
+					{ "time": 0.6333, "name": "effect/buff/lh_05" },
+					{ "time": 0.6667, "name": "effect/buff/lh_06" },
+					{ "time": 0.7, "name": "effect/buff/lh_07" },
+					{ "time": 0.7333, "name": "effect/buff/lh_08" },
+					{ "time": 0.7667, "name": "effect/buff/lh_09" },
+					{ "time": 0.8, "name": "effect/buff/lh_10" },
+					{ "time": 0.8333, "name": "effect/buff/lh_11" },
+					{ "time": 0.8667, "name": "effect/buff/lh_12" },
+					{ "time": 0.9, "name": "effect/buff/lh_13" },
+					{ "time": 0.9333, "name": "effect/buff/lh_14" },
+					{ "time": 0.9667, "name": "effect/buff/lh_15" },
+					{ "time": 1, "name": "effect/buff/lh_16" },
+					{ "time": 1.0333, "name": null },
+					{ "time": 1.1, "name": "effect/buff/lh_01" },
+					{ "time": 1.1333, "name": "effect/buff/lh_02" },
+					{ "time": 1.1667, "name": "effect/buff/lh_03" },
+					{ "time": 1.2, "name": "effect/buff/lh_04" },
+					{ "time": 1.2333, "name": "effect/buff/lh_05" },
+					{ "time": 1.2667, "name": "effect/buff/lh_06" },
+					{ "time": 1.3, "name": "effect/buff/lh_07" },
+					{ "time": 1.3333, "name": "effect/buff/lh_09" },
+					{ "time": 1.3667, "name": "effect/buff/lh_10" },
+					{ "time": 1.4, "name": "effect/buff/lh_11" },
+					{ "time": 1.4333, "name": "effect/buff/lh_12" },
+					{ "time": 1.4667, "name": "effect/buff/lh_13" },
+					{ "time": 1.5, "name": "effect/buff/lh_14" },
+					{ "time": 1.5333, "name": "effect/buff/lh_15" },
+					{ "time": 1.5667, "name": "effect/buff/lh_16" },
+					{ "time": 1.6, "name": null },
+					{ "time": 1.8333, "name": "effect/buff/lh_01" },
+					{ "time": 1.8667, "name": "effect/buff/lh_02" },
+					{ "time": 1.9, "name": "effect/buff/lh_03" },
+					{ "time": 1.9333, "name": "effect/buff/lh_04" },
+					{ "time": 1.9667, "name": "effect/buff/lh_05" },
+					{ "time": 2, "name": "effect/buff/lh_06" },
+					{ "time": 2.0333, "name": "effect/buff/lh_07" },
+					{ "time": 2.0667, "name": "effect/buff/lh_08" },
+					{ "time": 2.1, "name": "effect/buff/lh_09" },
+					{ "time": 2.1333, "name": "effect/buff/lh_10" },
+					{ "time": 2.1667, "name": "effect/buff/lh_11" },
+					{ "time": 2.2, "name": "effect/buff/lh_12" },
+					{ "time": 2.2333, "name": "effect/buff/lh_13" },
+					{ "time": 2.2667, "name": "effect/buff/lh_14" },
+					{ "time": 2.3, "name": "effect/buff/lh_15" },
+					{ "time": 2.3333, "name": "effect/buff/lh_16" },
+					{ "time": 2.3667, "name": null },
+					{ "time": 2.4333, "name": "effect/buff/lh_01" },
+					{ "time": 2.4667, "name": "effect/buff/lh_02" },
+					{ "time": 2.5, "name": "effect/buff/lh_03" },
+					{ "time": 2.5333, "name": "effect/buff/lh_04" },
+					{ "time": 2.5667, "name": "effect/buff/lh_05" },
+					{ "time": 2.6, "name": "effect/buff/lh_06" },
+					{ "time": 2.6333, "name": "effect/buff/lh_07" },
+					{ "time": 2.6667, "name": "effect/buff/lh_08" }
+				]
+			},
+			"effect/buff/lh_5": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffbc" },
+					{ "time": 1, "color": "ffffffbf" },
+					{ "time": 1.6667, "color": "ffffffbc" },
+					{ "time": 2.3333, "color": "ffffffbf" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/lh_09" },
+					{ "time": 0.0333, "name": "effect/buff/lh_10" },
+					{ "time": 0.0667, "name": "effect/buff/lh_11" },
+					{ "time": 0.1, "name": "effect/buff/lh_12" },
+					{ "time": 0.1333, "name": "effect/buff/lh_13" },
+					{ "time": 0.1667, "name": "effect/buff/lh_14" },
+					{ "time": 0.2, "name": "effect/buff/lh_15" },
+					{ "time": 0.2333, "name": "effect/buff/lh_16" },
+					{ "time": 0.2667, "name": null },
+					{ "time": 0.5, "name": "effect/buff/lh_01" },
+					{ "time": 0.5333, "name": "effect/buff/lh_02" },
+					{ "time": 0.5667, "name": "effect/buff/lh_03" },
+					{ "time": 0.6, "name": "effect/buff/lh_04" },
+					{ "time": 0.6333, "name": "effect/buff/lh_05" },
+					{ "time": 0.6667, "name": "effect/buff/lh_06" },
+					{ "time": 0.7, "name": "effect/buff/lh_07" },
+					{ "time": 0.7333, "name": "effect/buff/lh_08" },
+					{ "time": 0.7667, "name": "effect/buff/lh_09" },
+					{ "time": 0.8, "name": "effect/buff/lh_10" },
+					{ "time": 0.8333, "name": "effect/buff/lh_11" },
+					{ "time": 0.8667, "name": "effect/buff/lh_12" },
+					{ "time": 0.9, "name": "effect/buff/lh_13" },
+					{ "time": 0.9333, "name": "effect/buff/lh_14" },
+					{ "time": 0.9667, "name": "effect/buff/lh_15" },
+					{ "time": 1, "name": "effect/buff/lh_16" },
+					{ "time": 1.0333, "name": null },
+					{ "time": 1.1, "name": "effect/buff/lh_01" },
+					{ "time": 1.1333, "name": "effect/buff/lh_02" },
+					{ "time": 1.1667, "name": "effect/buff/lh_03" },
+					{ "time": 1.2, "name": "effect/buff/lh_04" },
+					{ "time": 1.2333, "name": "effect/buff/lh_05" },
+					{ "time": 1.2667, "name": "effect/buff/lh_06" },
+					{ "time": 1.3, "name": "effect/buff/lh_07" },
+					{ "time": 1.3333, "name": "effect/buff/lh_09" },
+					{ "time": 1.3667, "name": "effect/buff/lh_10" },
+					{ "time": 1.4, "name": "effect/buff/lh_11" },
+					{ "time": 1.4333, "name": "effect/buff/lh_12" },
+					{ "time": 1.4667, "name": "effect/buff/lh_13" },
+					{ "time": 1.5, "name": "effect/buff/lh_14" },
+					{ "time": 1.5333, "name": "effect/buff/lh_15" },
+					{ "time": 1.5667, "name": "effect/buff/lh_16" },
+					{ "time": 1.6, "name": null },
+					{ "time": 1.8333, "name": "effect/buff/lh_01" },
+					{ "time": 1.8667, "name": "effect/buff/lh_02" },
+					{ "time": 1.9, "name": "effect/buff/lh_03" },
+					{ "time": 1.9333, "name": "effect/buff/lh_04" },
+					{ "time": 1.9667, "name": "effect/buff/lh_05" },
+					{ "time": 2, "name": "effect/buff/lh_06" },
+					{ "time": 2.0333, "name": "effect/buff/lh_07" },
+					{ "time": 2.0667, "name": "effect/buff/lh_08" },
+					{ "time": 2.1, "name": "effect/buff/lh_09" },
+					{ "time": 2.1333, "name": "effect/buff/lh_10" },
+					{ "time": 2.1667, "name": "effect/buff/lh_11" },
+					{ "time": 2.2, "name": "effect/buff/lh_12" },
+					{ "time": 2.2333, "name": "effect/buff/lh_13" },
+					{ "time": 2.2667, "name": "effect/buff/lh_14" },
+					{ "time": 2.3, "name": "effect/buff/lh_15" },
+					{ "time": 2.3333, "name": "effect/buff/lh_16" },
+					{ "time": 2.3667, "name": null },
+					{ "time": 2.4333, "name": "effect/buff/lh_01" },
+					{ "time": 2.4667, "name": "effect/buff/lh_02" },
+					{ "time": 2.5, "name": "effect/buff/lh_03" },
+					{ "time": 2.5333, "name": "effect/buff/lh_04" },
+					{ "time": 2.5667, "name": "effect/buff/lh_05" },
+					{ "time": 2.6, "name": "effect/buff/lh_06" },
+					{ "time": 2.6333, "name": "effect/buff/lh_07" },
+					{ "time": 2.6667, "name": "effect/buff/lh_08" }
+				]
+			},
+			"effect/buff/qdt": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.6667, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 2.3333, "color": "ffffffff" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/qdt" },
+					{ "time": 1.3333, "name": "effect/buff/qdt" }
+				]
+			},
+			"effect/buff/qdt2": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.6667, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 2.3333, "color": "ffffffff" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/qdt" },
+					{ "time": 1.3333, "name": "effect/buff/qdt" }
+				]
+			},
+			"effect/buff/qdt3": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 1.6667, "color": "ffffffff", "curve": "stepped" },
+					{ "time": 2.3333, "color": "ffffffff" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/qdt" },
+					{ "time": 1.3333, "name": "effect/buff/qdt" }
+				]
+			},
+			"effect/buff/skill2_2_0001": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffbc" },
+					{ "time": 1, "color": "ffffffbf" },
+					{ "time": 1.6667, "color": "ffffffbc" },
+					{ "time": 2.3333, "color": "ffffffbf" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/skill2_2_0001" },
+					{ "time": 0.0667, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 0.1333, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 0.2, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 0.2667, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 0.3333, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 0.4, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 0.4667, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 0.5333, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 0.6, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 0.6667, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 0.7333, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 0.8, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 0.8667, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 0.9333, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 1, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 1.0667, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 1.1333, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 1.2, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 1.2667, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 1.3333, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 1.4, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 1.4667, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 1.5333, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 1.6, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 1.6667, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 1.7333, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 1.8, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 1.8667, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 1.9333, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 2, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 2.0667, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 2.1333, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 2.2, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 2.2667, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 2.3333, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 2.4, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 2.4667, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 2.5333, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 2.6, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 2.6667, "name": "effect/buff/skill2_2_0013" }
+				]
+			},
+			"effect/buff/skill2_2_1": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffbc" },
+					{ "time": 1, "color": "ffffffbf" },
+					{ "time": 1.6667, "color": "ffffffbc" },
+					{ "time": 2.3333, "color": "ffffffbf" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/skill2_2_0001" },
+					{ "time": 0.0667, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 0.1333, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 0.2, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 0.2667, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 0.3333, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 0.4, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 0.4667, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 0.5333, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 0.6, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 0.6667, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 0.7333, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 0.8, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 0.8667, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 0.9333, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 1, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 1.0667, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 1.1333, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 1.2, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 1.2667, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 1.3333, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 1.4, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 1.4667, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 1.5333, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 1.6, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 1.6667, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 1.7333, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 1.8, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 1.8667, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 1.9333, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 2, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 2.0667, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 2.1333, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 2.2, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 2.2667, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 2.3333, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 2.4, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 2.4667, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 2.5333, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 2.6, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 2.6667, "name": "effect/buff/skill2_2_0013" }
+				]
+			},
+			"effect/buff/skill2_2_2": {
+				"color": [
+					{ "color": "ffffff00" },
+					{ "time": 0.3333, "color": "ffffffbc" },
+					{ "time": 1, "color": "ffffffbf" },
+					{ "time": 1.6667, "color": "ffffffbc" },
+					{ "time": 2.3333, "color": "ffffffbf" },
+					{ "time": 2.6667, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/buff/skill2_2_0001" },
+					{ "time": 0.0667, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 0.1333, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 0.2, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 0.2667, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 0.3333, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 0.4, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 0.4667, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 0.5333, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 0.6, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 0.6667, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 0.7333, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 0.8, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 0.8667, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 0.9333, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 1, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 1.0667, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 1.1333, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 1.2, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 1.2667, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 1.3333, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 1.4, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 1.4667, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 1.5333, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 1.6, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 1.6667, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 1.7333, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 1.8, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 1.8667, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 1.9333, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 2, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 2.0667, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 2.1333, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 2.2, "name": "effect/buff/skill2_2_0013" },
+					{ "time": 2.2667, "name": "effect/buff/skill2_2_0001" },
+					{ "time": 2.3333, "name": "effect/buff/skill2_2_0003" },
+					{ "time": 2.4, "name": "effect/buff/skill2_2_0005" },
+					{ "time": 2.4667, "name": "effect/buff/skill2_2_0007" },
+					{ "time": 2.5333, "name": "effect/buff/skill2_2_0009" },
+					{ "time": 2.6, "name": "effect/buff/skill2_2_0011" },
+					{ "time": 2.6667, "name": "effect/buff/skill2_2_0013" }
+				]
+			},
+			"effect/jineng/xy_jn_hit/xy_jn_hit_00000": {
+				"attachment": [
+					{ "name": null }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"rotate": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.3333 }
+				],
+				"translate": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.3333 }
+				],
+				"scale": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.3333 }
+				],
+				"shear": [
+					{ "curve": "stepped" },
+					{ "time": 0.6667, "curve": "stepped" },
+					{ "time": 1.3333 }
+				]
+			},
+			"qtd": {
+				"translate": [
+					{ "x": 406.45, "y": 169.97, "curve": "stepped" },
+					{ "time": 1.3333, "x": 406.45, "y": 169.97 }
+				]
+			},
+			"h2": {
+				"rotate": [
+					{ "time": 0.6, "angle": -54.66, "curve": "stepped" },
+					{ "time": 1.9333, "angle": -54.66 }
+				],
+				"translate": [
+					{ "x": -26.59, "y": -167.13, "curve": "stepped" },
+					{ "time": 0.6, "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 1.3333, "x": -26.59, "y": -167.13, "curve": "stepped" },
+					{ "time": 1.9333, "x": 189.58, "y": -255.81 }
+				],
+				"scale": [
+					{ "x": 5.918, "y": 5.918, "curve": "stepped" },
+					{ "time": 0.6, "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 1.3333, "x": 5.918, "y": 5.918, "curve": "stepped" },
+					{ "time": 1.9333, "x": 3.453, "y": 3.453 }
+				]
+			},
+			"h4": {
+				"rotate": [
+					{ "angle": -54.66, "curve": "stepped" },
+					{ "time": 1.1, "angle": -54.66, "curve": "stepped" },
+					{ "time": 1.3333, "angle": -54.66, "curve": "stepped" },
+					{ "time": 2.4333, "angle": -54.66 }
+				],
+				"translate": [
+					{ "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 0.5, "x": -26.59, "y": -167.13, "curve": "stepped" },
+					{ "time": 1.1, "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 1.3333, "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 1.8333, "x": -26.59, "y": -167.13, "curve": "stepped" },
+					{ "time": 2.4333, "x": 189.58, "y": -255.81 }
+				],
+				"scale": [
+					{ "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 0.5, "x": 5.918, "y": 5.918, "curve": "stepped" },
+					{ "time": 1.1, "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 1.3333, "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 1.8333, "x": 5.918, "y": 5.918, "curve": "stepped" },
+					{ "time": 2.4333, "x": 3.453, "y": 3.453 }
+				]
+			},
+			"h7": {
+				"translate": [
+					{ "x": 25.86, "y": -303.94, "curve": "stepped" },
+					{ "time": 1.3333, "x": 25.86, "y": -303.94, "curve": "stepped" },
+					{ "time": 2.6667, "x": 25.86, "y": -303.94 }
+				],
+				"scale": [
+					{ "x": 8.452, "y": 8.452, "curve": "stepped" },
+					{ "time": 1.3333, "x": 8.452, "y": 8.452, "curve": "stepped" },
+					{ "time": 2.6667, "x": 8.452, "y": 8.452 }
+				]
+			},
+			"qtd2": {
+				"translate": [
+					{ "x": 406.45, "y": 169.97, "curve": "stepped" },
+					{ "time": 1.3333, "x": 406.45, "y": 169.97 }
+				]
+			},
+			"h8": {
+				"translate": [
+					{ "x": 25.86, "y": -303.94, "curve": "stepped" },
+					{ "time": 1.3333, "x": 25.86, "y": -303.94, "curve": "stepped" },
+					{ "time": 2.6667, "x": 25.86, "y": -303.94 }
+				],
+				"scale": [
+					{ "x": 8.452, "y": 8.452, "curve": "stepped" },
+					{ "time": 1.3333, "x": 8.452, "y": 8.452, "curve": "stepped" },
+					{ "time": 2.6667, "x": 8.452, "y": 8.452 }
+				]
+			},
+			"h10": {
+				"rotate": [
+					{ "angle": -54.66, "curve": "stepped" },
+					{ "time": 1.1, "angle": -54.66, "curve": "stepped" },
+					{ "time": 1.3333, "angle": -54.66, "curve": "stepped" },
+					{ "time": 2.4333, "angle": -54.66 }
+				],
+				"translate": [
+					{ "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 0.5, "x": -26.59, "y": -167.13, "curve": "stepped" },
+					{ "time": 1.1, "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 1.3333, "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 1.8333, "x": -26.59, "y": -167.13, "curve": "stepped" },
+					{ "time": 2.4333, "x": 189.58, "y": -255.81 }
+				],
+				"scale": [
+					{ "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 0.5, "x": 5.918, "y": 5.918, "curve": "stepped" },
+					{ "time": 1.1, "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 1.3333, "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 1.8333, "x": 5.918, "y": 5.918, "curve": "stepped" },
+					{ "time": 2.4333, "x": 3.453, "y": 3.453 }
+				]
+			},
+			"h11": {
+				"rotate": [
+					{ "time": 0.7333, "angle": 7.55, "curve": "stepped" },
+					{ "time": 2.0667, "angle": 7.55 }
+				],
+				"translate": [
+					{ "time": 0.1333, "x": 266.32, "y": -205.81, "curve": "stepped" },
+					{ "time": 0.7333, "x": -240.64, "y": -44.89, "curve": "stepped" },
+					{ "time": 1.4667, "x": 266.32, "y": -205.81, "curve": "stepped" },
+					{ "time": 2.0667, "x": -240.64, "y": -44.89 }
+				],
+				"scale": [
+					{ "time": 0.1333, "x": 5.22, "y": 5.22, "curve": "stepped" },
+					{ "time": 0.7333, "x": -8.666, "y": 8.666, "curve": "stepped" },
+					{ "time": 1.4667, "x": 5.22, "y": 5.22, "curve": "stepped" },
+					{ "time": 2.0667, "x": -8.666, "y": 8.666 }
+				]
+			},
+			"qtd3": {
+				"translate": [
+					{ "x": 406.45, "y": 169.97, "curve": "stepped" },
+					{ "time": 1.3333, "x": 406.45, "y": 169.97 }
+				]
+			},
+			"h12": {
+				"translate": [
+					{ "x": 25.86, "y": -303.94, "curve": "stepped" },
+					{ "time": 1.3333, "x": 25.86, "y": -303.94, "curve": "stepped" },
+					{ "time": 2.6667, "x": 25.86, "y": -303.94 }
+				],
+				"scale": [
+					{ "x": 8.452, "y": 8.452, "curve": "stepped" },
+					{ "time": 1.3333, "x": 8.452, "y": 8.452, "curve": "stepped" },
+					{ "time": 2.6667, "x": 8.452, "y": 8.452 }
+				]
+			},
+			"h15": {
+				"rotate": [
+					{ "angle": -54.66, "curve": "stepped" },
+					{ "time": 1.1, "angle": -54.66, "curve": "stepped" },
+					{ "time": 1.3333, "angle": -54.66, "curve": "stepped" },
+					{ "time": 2.4333, "angle": -54.66 }
+				],
+				"translate": [
+					{ "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 0.5, "x": -26.59, "y": -167.13, "curve": "stepped" },
+					{ "time": 1.1, "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 1.3333, "x": 189.58, "y": -255.81, "curve": "stepped" },
+					{ "time": 1.8333, "x": -26.59, "y": -167.13, "curve": "stepped" },
+					{ "time": 2.4333, "x": 189.58, "y": -255.81 }
+				],
+				"scale": [
+					{ "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 0.5, "x": 5.918, "y": 5.918, "curve": "stepped" },
+					{ "time": 1.1, "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 1.3333, "x": 3.453, "y": 3.453, "curve": "stepped" },
+					{ "time": 1.8333, "x": 5.918, "y": 5.918, "curve": "stepped" },
+					{ "time": 2.4333, "x": 3.453, "y": 3.453 }
+				]
+			},
+			"h16": {
+				"rotate": [
+					{ "time": 0.7333, "angle": 7.55, "curve": "stepped" },
+					{ "time": 2.0667, "angle": 7.55 }
+				],
+				"translate": [
+					{ "time": 0.1333, "x": 266.32, "y": -205.81, "curve": "stepped" },
+					{ "time": 0.7333, "x": -240.64, "y": -44.89, "curve": "stepped" },
+					{ "time": 1.4667, "x": 266.32, "y": -205.81, "curve": "stepped" },
+					{ "time": 2.0667, "x": -240.64, "y": -44.89 }
+				],
+				"scale": [
+					{ "time": 0.1333, "x": 5.22, "y": 5.22, "curve": "stepped" },
+					{ "time": 0.7333, "x": -8.666, "y": 8.666, "curve": "stepped" },
+					{ "time": 1.4667, "x": 5.22, "y": 5.22, "curve": "stepped" },
+					{ "time": 2.0667, "x": -8.666, "y": 8.666 }
+				]
+			}
+		},
+		"path": {
+			"qdtl": {
+				"position": [
+					{ "position": 0.0038 },
+					{ "time": 2.6667, "position": 1 }
+				],
+				"spacing": [
+					{ "spacing": 0.3411, "curve": "stepped" },
+					{ "time": 1.3333, "spacing": 0.3411 }
+				],
+				"mix": [
+					{ "rotateMix": 0, "curve": "stepped" },
+					{ "time": 1.3333, "rotateMix": 0 }
+				]
+			}
+		},
+		"deform": {
+			"default": {
+				"effect/buff/qdt": {
+					"effect/buff/qdt": [
+						{
+							"vertices": [ 135.35791, -47.98114, -183.03088, -47.98114, -183.03052, 270.4073, 135.35803, 270.4073 ],
+							"curve": "stepped"
+						},
+						{
+							"time": 1.3333,
+							"vertices": [ 135.35791, -47.98114, -183.03088, -47.98114, -183.03052, 270.4073, 135.35803, 270.4073 ]
+						}
+					]
+				},
+				"effect/buff/qdt2": {
+					"effect/buff/qdt": [
+						{
+							"vertices": [ 135.35791, -47.98114, -183.03088, -47.98114, -183.03052, 270.4073, 135.35803, 270.4073 ],
+							"curve": "stepped"
+						},
+						{
+							"time": 1.3333,
+							"vertices": [ 135.35791, -47.98114, -183.03088, -47.98114, -183.03052, 270.4073, 135.35803, 270.4073 ]
+						}
+					]
+				},
+				"effect/buff/qdt3": {
+					"effect/buff/qdt": [
+						{
+							"vertices": [ 135.35791, -47.98114, -183.03088, -47.98114, -183.03052, 270.4073, 135.35803, 270.4073 ],
+							"curve": "stepped"
+						},
+						{
+							"time": 1.3333,
+							"vertices": [ 135.35791, -47.98114, -183.03088, -47.98114, -183.03052, 270.4073, 135.35803, 270.4073 ]
+						}
+					]
+				},
+				"qdtl": {
+					"qdtl": [
+						{
+							"vertices": [ -103.39338, -122.29437, 2.68013, -122.29433, 118.03881, -122.29428, 206.676, -61.84555, 205.47638, -0.43011, 204.22018, 63.88229, 100.26926, 128.94986, -4.62344, 128.5474, -102.41494, 128.17215, -209.25058, 61.79407, -208.99075, 1.38187, -208.74213, -56.41864 ]
+						}
+					]
+				}
+			}
+		},
+		"drawOrder": [
+			{
+				"offsets": [
+					{ "slot": "effect/buff/qdt", "offset": -15 },
+					{ "slot": "effect/buff/skill2_2_0001", "offset": -15 },
+					{ "slot": "effect/buff/lh_1", "offset": -14 },
+					{ "slot": "effect/buff/lh_01", "offset": -22 }
+				]
+			},
+			{
+				"time": 0.3,
+				"offsets": [
+					{ "slot": "effect/buff/qdt", "offset": -11 },
+					{ "slot": "effect/buff/skill2_2_0001", "offset": -11 },
+					{ "slot": "effect/buff/lh_1", "offset": -10 },
+					{ "slot": "effect/buff/qdt3", "offset": -22 },
+					{ "slot": "effect/buff/skill2_2_2", "offset": -22 },
+					{ "slot": "effect/buff/lh_01", "offset": -18 },
+					{ "slot": "effect/buff/h_6", "offset": -23 },
+					{ "slot": "effect/buff/lh_5", "offset": -23 }
+				]
+			},
+			{
+				"time": 0.4,
+				"offsets": [
+					{ "slot": "effect/buff/qdt", "offset": 9 },
+					{ "slot": "effect/buff/skill2_2_0001", "offset": 9 },
+					{ "slot": "effect/buff/lh_1", "offset": 10 },
+					{ "slot": "effect/buff/qdt3", "offset": -22 },
+					{ "slot": "effect/buff/skill2_2_2", "offset": -22 },
+					{ "slot": "effect/buff/lh_01", "offset": 2 },
+					{ "slot": "effect/buff/h_6", "offset": -23 },
+					{ "slot": "effect/buff/lh_5", "offset": -23 }
+				]
+			},
+			{
+				"time": 1.2333,
+				"offsets": [
+					{ "slot": "effect/buff/lh_1", "offset": 10 },
+					{ "slot": "effect/buff/qdt2", "offset": -18 },
+					{ "slot": "effect/buff/h_4", "offset": -18 },
+					{ "slot": "effect/buff/skill2_2_1", "offset": -18 },
+					{ "slot": "effect/buff/lh_3", "offset": -18 },
+					{ "slot": "effect/buff/qdt3", "offset": -18 },
+					{ "slot": "effect/buff/skill2_2_2", "offset": -18 },
+					{ "slot": "effect/buff/h_6", "offset": -19 },
+					{ "slot": "effect/buff/lh_5", "offset": -19 },
+					{ "slot": "qdtl", "offset": -4 }
+				]
+			},
+			{
+				"time": 1.8667,
+				"offsets": [
+					{ "slot": "effect/buff/qdt2", "offset": -18 },
+					{ "slot": "effect/buff/h_4", "offset": -17 },
+					{ "slot": "effect/buff/skill2_2_1", "offset": -19 },
+					{ "slot": "effect/buff/lh_3", "offset": -18 },
+					{ "slot": "effect/buff/lh_01", "offset": -1 },
+					{ "slot": "qdtl", "offset": -8 }
+				]
+			},
+			{
+				"time": 2.1667,
+				"offsets": [
+					{ "slot": "effect/buff/qdt", "offset": -15 },
+					{ "slot": "effect/buff/skill2_2_0001", "offset": -15 },
+					{ "slot": "effect/buff/lh_1", "offset": -14 },
+					{ "slot": "effect/buff/qdt2", "offset": 6 },
+					{ "slot": "effect/buff/h_4", "offset": 7 },
+					{ "slot": "effect/buff/skill2_2_1", "offset": 5 },
+					{ "slot": "effect/buff/lh_3", "offset": 6 },
+					{ "slot": "effect/buff/lh_01", "offset": -22 },
+					{ "slot": "qdtl", "offset": -8 }
+				]
+			}
+		]
+	}
+}
+}

@@ -1,0 +1,71 @@
+{
+"skeleton": { "hash": "GhQ5Jqa3IcUI/e1grlkSIatyawU", "spine": "3.8.99", "images": "./images/", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "jineng_hit", "parent": "jineng", "y": 112.96, "scaleX": 4, "scaleY": 4 },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_zhiliao", "parent": "jineng", "x": -28.24, "y": 31.77, "scaleX": 4, "scaleY": 4 }
+],
+"slots": [
+	{ "name": "effect/ht_gj_zd_00013", "bone": "gongji_zidan" },
+	{ "name": "effect/jineng/ht_jn_hit/ht_jn_hit_00000", "bone": "jineng_hit" },
+	{ "name": "effect/jineng/ht_jn_jx/ht_jn_jx_00000", "bone": "jineng_zhiliao" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/ht_gj_zd_00013": {
+				"effect/ht_gj_zd_00013": { "width": 170, "height": 48 }
+			},
+			"effect/jineng/ht_jn_hit/ht_jn_hit_00000": {
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00000": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00002": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00004": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00006": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00008": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00010": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00012": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00014": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00016": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00018": { "x": 0.5, "width": 385, "height": 380 },
+				"effect/jineng/ht_jn_hit/ht_jn_hit_00020": { "x": 0.5, "width": 385, "height": 380 }
+			},
+			"effect/jineng/ht_jn_jx/ht_jn_jx_00000": {
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00000": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00002": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00004": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00006": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00008": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00010": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00012": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00014": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00016": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00018": { "x": 0.5, "width": 353, "height": 330 },
+				"effect/jineng/ht_jn_jx/ht_jn_jx_00020": { "x": 0.5, "width": 353, "height": 330 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_huatuo_skill_01_4": {
+		"slots": {
+			"effect/ht_gj_zd_00013": {
+				"attachment": [
+					{ "name": "effect/ht_gj_zd_00013" }
+				]
+			}
+		},
+		"bones": {
+			"gongji_zidan": {
+				"translate": [
+					{ "x": -172.97 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "5e97a0f6-ab79-4f9b-b6db-2baab9812e67",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_shengongbao_skill_01_2": {
+      "ver": "1.0.6",
+      "uuid": "70a38ce7-bc63-4551-b5f1-de409989186f",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "5e97a0f6-ab79-4f9b-b6db-2baab9812e67",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -10,
+      "offsetY": -0.5,
+      "trimX": 2,
+      "trimY": 4,
+      "width": 488,
+      "height": 505,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

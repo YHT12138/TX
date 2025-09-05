@@ -1,0 +1,70 @@
+{
+"skeleton": { "hash": "pApv3dskCUWZ6q1ju5s0ouQmCg8", "spine": "3.8.99", "images": "./images/", "audio": "F:/工作/项目3立绘/楚汉战斗/制作/关羽" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_hit", "parent": "jineng", "scaleX": 4, "scaleY": 4 }
+],
+"slots": [
+	{ "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00000", "bone": "jineng_hit" },
+	{ "name": "effect/gongji/zl_gj_zd_00000", "bone": "gongji_zidan" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/zl_gj_zd_00000": {
+				"effect/gongji/zl_gj_zd_00000": { "width": 114, "height": 40 }
+			},
+			"effect/jineng/zl_jn_hit/zl_jn_hit_00000": {
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00001": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00002": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00003": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00004": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00005": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00006": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00007": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00008": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00009": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00010": { "width": 300, "height": 300 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_taiyizhenren_skill_01_2": {
+		"slots": {
+			"effect/jineng/zl_jn_hit/zl_jn_hit_00000": {
+				"color": [
+					{ "time": 0.3333, "color": "ffffffff" },
+					{ "time": 0.5333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00001" },
+					{ "time": 0.0667, "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00002" },
+					{ "time": 0.1, "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00003" },
+					{ "time": 0.1333, "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00004" },
+					{ "time": 0.1667, "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00005" },
+					{ "time": 0.2, "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00006" },
+					{ "time": 0.2333, "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00007" },
+					{ "time": 0.2667, "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00008" },
+					{ "time": 0.3, "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00009" },
+					{ "time": 0.3333, "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00010" },
+					{ "time": 0.5333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"jineng_hit": {
+				"scale": [
+					{ "x": 2, "y": 2 },
+					{ "time": 0.0333 }
+				]
+			}
+		}
+	}
+}
+}

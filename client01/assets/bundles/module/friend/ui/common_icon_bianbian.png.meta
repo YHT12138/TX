@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "2ade4a9c-6eba-4564-921e-0eea41cf6325",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 120,
+  "height": 120,
+  "platformSettings": {},
+  "subMetas": {
+    "common_icon_bianbian": {
+      "ver": "1.0.6",
+      "uuid": "e2f6aa1e-697c-4ec7-8a15-4515e3eb6c3d",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "2ade4a9c-6eba-4564-921e-0eea41cf6325",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 1.5,
+      "offsetY": 1,
+      "trimX": 12,
+      "trimY": 7,
+      "width": 99,
+      "height": 104,
+      "rawWidth": 120,
+      "rawHeight": 120,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

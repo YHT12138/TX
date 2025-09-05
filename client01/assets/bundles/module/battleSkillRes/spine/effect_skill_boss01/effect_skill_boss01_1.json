@@ -1,0 +1,83 @@
+{
+"skeleton": { "hash": "XiI/CC4pclVACc7NQN7U9JSdo/8", "spine": "3.8.99", "images": "E:/移动文件/0422/ss/角色/最终完成（含特效）/第三批/楚汉战斗第三批打包/楚汉战斗_穷奇/images", "audio": "G:/工作文件_刘/04月/0424_楚汉战斗_穷奇" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "gongji_zhua", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "gongji_hit", "parent": "gongji", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/qq_gj_zhua/qq_gj_zhua_00", "bone": "gongji_zhua" },
+	{ "name": "effect/gongji/qq_gj_hit/qq_gj_hit_00", "bone": "gongji_hit" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/qq_gj_hit/qq_gj_hit_00": {
+				"effect/gongji/qq_gj_hit/qq_gj_hit_00": { "width": 600, "height": 600 },
+				"effect/gongji/qq_gj_hit/qq_gj_hit_02": { "width": 600, "height": 600 },
+				"effect/gongji/qq_gj_hit/qq_gj_hit_04": { "width": 600, "height": 600 },
+				"effect/gongji/qq_gj_hit/qq_gj_hit_06": { "width": 600, "height": 600 },
+				"effect/gongji/qq_gj_hit/qq_gj_hit_08": { "width": 600, "height": 600 },
+				"effect/gongji/qq_gj_hit/qq_gj_hit_10": { "width": 600, "height": 600 },
+				"effect/gongji/qq_gj_hit/qq_gj_hit_12": { "width": 600, "height": 600 },
+				"effect/gongji/qq_gj_hit/qq_gj_hit_14": { "width": 600, "height": 600 },
+				"effect/gongji/qq_gj_hit/qq_gj_hit_16": { "width": 600, "height": 600 },
+				"effect/gongji/qq_gj_hit/qq_gj_hit_18": { "width": 600, "height": 600 }
+			},
+			"effect/gongji/qq_gj_zhua/qq_gj_zhua_00": {
+				"effect/gongji/qq_gj_zhua/qq_gj_zhua_00": { "width": 924, "height": 872 },
+				"effect/gongji/qq_gj_zhua/qq_gj_zhua_02": { "width": 924, "height": 872 },
+				"effect/gongji/qq_gj_zhua/qq_gj_zhua_04": { "width": 924, "height": 872 },
+				"effect/gongji/qq_gj_zhua/qq_gj_zhua_06": { "width": 924, "height": 872 },
+				"effect/gongji/qq_gj_zhua/qq_gj_zhua_08": { "width": 924, "height": 872 }
+			}
+		}
+	}
+],
+"animations": {
+	"effect_skill_boss01_1": {
+		"slots": {
+			"effect/gongji/qq_gj_hit/qq_gj_hit_00": {
+				"attachment": [
+					{ "time": 0.7333, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_00" },
+					{ "time": 0.8, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_02" },
+					{ "time": 0.8667, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_04" },
+					{ "time": 0.9333, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_06" },
+					{ "time": 1, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_08" },
+					{ "time": 1.0667, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_10" },
+					{ "time": 1.1333, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_12" },
+					{ "time": 1.2, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_14" },
+					{ "time": 1.2667, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_16" },
+					{ "time": 1.3333, "name": "effect/gongji/qq_gj_hit/qq_gj_hit_18" },
+					{ "time": 1.4, "name": null }
+				]
+			},
+			"effect/gongji/qq_gj_zhua/qq_gj_zhua_00": {
+				"attachment": [
+					{ "time": 0.6667, "name": "effect/gongji/qq_gj_zhua/qq_gj_zhua_00" },
+					{ "time": 0.7333, "name": "effect/gongji/qq_gj_zhua/qq_gj_zhua_02" },
+					{ "time": 0.8, "name": "effect/gongji/qq_gj_zhua/qq_gj_zhua_04" },
+					{ "time": 0.8667, "name": "effect/gongji/qq_gj_zhua/qq_gj_zhua_06" },
+					{ "time": 0.9333, "name": "effect/gongji/qq_gj_zhua/qq_gj_zhua_08" },
+					{ "time": 1, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"gongji_hit": {
+				"translate": [
+					{ "time": 0.7333, "x": 472.65, "y": 154.12 }
+				]
+			},
+			"gongji_zhua": {
+				"translate": [
+					{ "time": 0.6667, "x": 157.68, "y": 350.04 }
+				]
+			}
+		}
+	}
+}
+}

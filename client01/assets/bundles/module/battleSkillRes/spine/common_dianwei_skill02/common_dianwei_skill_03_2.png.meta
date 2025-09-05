@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "0422a44c-e394-4720-a8de-fe91305d93d4",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "common_dianwei_skill_03_2": {
+      "ver": "1.0.6",
+      "uuid": "a8352fe4-5deb-44f9-a616-6015773432c1",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "0422a44c-e394-4720-a8de-fe91305d93d4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -164.5,
+      "trimX": 2,
+      "trimY": 331,
+      "width": 508,
+      "height": 179,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

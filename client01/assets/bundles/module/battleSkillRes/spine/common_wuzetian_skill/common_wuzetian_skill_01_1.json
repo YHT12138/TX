@@ -1,0 +1,58 @@
+{
+"skeleton": { "hash": "PUer/OmSPYVndmW5AnWvSIdQ+70", "spine": "3.8.99", "images": "./images/", "audio": "G:/工作文件_刘/03月/武则天" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 2, "scaleY": 2 },
+	{ "name": "jineng_zidan", "parent": "jineng", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "effect/gongji/wzt_gj_zd_00000", "bone": "gongji_zidan" },
+	{ "name": "effect/jineng/wzt_jn_fh_00000", "bone": "jineng_zidan" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/wzt_gj_zd_00000": {
+				"effect/gongji/wzt_gj_zd_00000": { "width": 682, "height": 336 },
+				"effect/gongji/wzt_gj_zd_00002": { "width": 682, "height": 336 },
+				"effect/gongji/wzt_gj_zd_00004": { "width": 682, "height": 336 }
+			},
+			"effect/jineng/wzt_jn_fh_00000": {
+				"effect/jineng/wzt_jn_fh_00000": { "width": 1308, "height": 972 },
+				"effect/jineng/wzt_jn_fh_00002": { "width": 1308, "height": 972 },
+				"effect/jineng/wzt_jn_fh_00004": { "width": 1308, "height": 972 },
+				"effect/jineng/wzt_jn_fh_00006": { "width": 1308, "height": 972 },
+				"effect/jineng/wzt_jn_fh_00008": { "width": 1308, "height": 972 },
+				"effect/jineng/wzt_jn_fh_00010": { "width": 1308, "height": 972 },
+				"effect/jineng/wzt_jn_fh_00012": { "width": 1308, "height": 972 },
+				"effect/jineng/wzt_jn_fh_00014": { "width": 1308, "height": 972 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_wuzetian_skill_01_1": {
+		"slots": {
+			"effect/gongji/wzt_gj_zd_00000": {
+				"attachment": [
+					{ "name": "effect/gongji/wzt_gj_zd_00000" },
+					{ "time": 0.0667, "name": "effect/gongji/wzt_gj_zd_00002" },
+					{ "time": 0.1333, "name": "effect/gongji/wzt_gj_zd_00004" },
+					{ "time": 0.2, "name": "effect/gongji/wzt_gj_zd_00000" }
+				]
+			}
+		},
+		"bones": {
+			"gongji_zidan": {
+				"translate": [
+					{ "x": -229.41 }
+				]
+			}
+		}
+	}
+}
+}

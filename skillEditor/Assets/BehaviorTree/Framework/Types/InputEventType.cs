@@ -1,0 +1,4 @@
+﻿public enum InputEventType
+{
+    Update,
+}

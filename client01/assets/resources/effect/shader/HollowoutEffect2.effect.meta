@@ -1,0 +1,18 @@
+{
+  "ver": "1.0.27",
+  "uuid": "1c952334-eede-4e4b-9194-853acff17645",
+  "importer": "effect",
+  "compiledShaders": [
+    {
+      "glsl1": {
+        "vert": "\nprecision highp float;\nuniform mat4 cc_matViewProj;\nattribute vec3 a_position;\nattribute vec2 a_uv0;\nattribute vec4 a_color;\nvarying vec2 v_uv0;\nvarying vec4 v_color;\nvoid main () {\n  gl_Position = cc_matViewProj * vec4(a_position, 1);\n  v_uv0 = a_uv0;\n  v_color = a_color;\n}",
+        "frag": "\nprecision highp float;\nvarying vec2 v_uv0;\nvarying vec4 v_color;\nuniform sampler2D texture;\nuniform vec4 center1[10];\nint IsNeedBlack(in vec2 useCent,in float w,in float h) {\n  if (useCent.x <= 0.001) {\n    return 0;\n  }\n  vec2 size = vec2 (720,1280);\n  float width1 = w / size.x;\n  float height1 = h / size.y;\n  float minX = useCent.x - (width1 / 2.0);\n  float maxX = useCent.x + (width1 / 2.0);\n  float minY = useCent.y - (height1 / 2.0);\n  float maxY = useCent.y + (height1 / 2.0);\n  if (v_uv0.x >= minX && v_uv0.x <= maxX && v_uv0.y >= minY && v_uv0.y <= maxY) {\n      return 1;\n  }\n  return 0;\n}\nvoid main () {\n  vec4 color = v_color;\n  color *= texture2D(texture, v_uv0);\n  for(int i=0;i<10;i++){\n    vec4 onePos=center1[i];\n    vec2 pos=vec2(onePos.x,onePos.y);\n    int num=IsNeedBlack(pos,onePos.z,onePos.w);\n    if(num>=1){\n      discard;\n    }\n  }\n  color.a *= v_color.a;\n  gl_FragColor = color;\n}"
+      },
+      "glsl3": {
+        "vert": "\nprecision highp float;\nuniform CCGlobal {\n  mat4 cc_matView;\n  mat4 cc_matViewInv;\n  mat4 cc_matProj;\n  mat4 cc_matProjInv;\n  mat4 cc_matViewProj;\n  mat4 cc_matViewProjInv;\n  vec4 cc_cameraPos;\n  vec4 cc_time;\n  mediump vec4 cc_screenSize;\n  mediump vec4 cc_screenScale;\n};\nin vec3 a_position;\nin vec2 a_uv0;\nin vec4 a_color;\nout vec2 v_uv0;\nout vec4 v_color;\nvoid main () {\n  gl_Position = cc_matViewProj * vec4(a_position, 1);\n  v_uv0 = a_uv0;\n  v_color = a_color;\n}",
+        "frag": "\nprecision highp float;\nin vec2 v_uv0;\nin vec4 v_color;\nuniform sampler2D texture;\nuniform Properties {\n  vec4 center1[10];\n};\nint IsNeedBlack(in vec2 useCent,in float w,in float h) {\n  if (useCent.x <= 0.001) {\n    return 0;\n  }\n  vec2 size = vec2 (720,1280);\n  float width1 = w / size.x;\n  float height1 = h / size.y;\n  float minX = useCent.x - (width1 / 2.0);\n  float maxX = useCent.x + (width1 / 2.0);\n  float minY = useCent.y - (height1 / 2.0);\n  float maxY = useCent.y + (height1 / 2.0);\n  if (v_uv0.x >= minX && v_uv0.x <= maxX && v_uv0.y >= minY && v_uv0.y <= maxY) {\n      return 1;\n  }\n  return 0;\n}\nvoid main () {\n  vec4 color = v_color;\n  color *= texture(texture, v_uv0);\n  for(int i=0;i<10;i++){\n    vec4 onePos=center1[i];\n    vec2 pos=vec2(onePos.x,onePos.y);\n    int num=IsNeedBlack(pos,onePos.z,onePos.w);\n    if(num>=1){\n      discard;\n    }\n  }\n  color.a *= v_color.a;\n  gl_FragColor = color;\n}"
+      }
+    }
+  ],
+  "subMetas": {}
+}

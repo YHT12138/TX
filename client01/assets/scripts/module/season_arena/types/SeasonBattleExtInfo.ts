@@ -1,0 +1,1 @@
+export type SeasonBattleExtInfo = { grade: number; battleUuid: string; tGrade: number };

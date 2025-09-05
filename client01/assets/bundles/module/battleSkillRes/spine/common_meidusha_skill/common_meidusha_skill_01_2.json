@@ -1,0 +1,67 @@
+{
+"skeleton": { "hash": "K42dkcoZga5Ew0i/f8VxNGCfib8", "spine": "3.8.99", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "mh", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/meihuo_00000", "bone": "mh" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/meihuo_00000": {
+				"images/meihuo_00000": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00002": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00004": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00006": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00008": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00010": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00012": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00014": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00016": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00018": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00020": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00022": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00024": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00026": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 },
+				"images/meihuo_00028": { "x": 0.5, "y": 0.5, "width": 358, "height": 398 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"images/meihuo_00000": {
+				"attachment": [
+					{ "name": "images/meihuo_00000" },
+					{ "time": 0.0667, "name": "images/meihuo_00002" },
+					{ "time": 0.1333, "name": "images/meihuo_00004" },
+					{ "time": 0.2, "name": "images/meihuo_00006" },
+					{ "time": 0.2667, "name": "images/meihuo_00008" },
+					{ "time": 0.3333, "name": "images/meihuo_00010" },
+					{ "time": 0.4, "name": "images/meihuo_00012" },
+					{ "time": 0.4667, "name": "images/meihuo_00014" },
+					{ "time": 0.5333, "name": "images/meihuo_00016" },
+					{ "time": 0.6, "name": "images/meihuo_00018" },
+					{ "time": 0.6667, "name": "images/meihuo_00020" },
+					{ "time": 0.7333, "name": "images/meihuo_00022" },
+					{ "time": 0.8, "name": "images/meihuo_00024" },
+					{ "time": 0.8667, "name": "images/meihuo_00026" },
+					{ "time": 0.9333, "name": "images/meihuo_00028" },
+					{ "time": 1, "name": "images/meihuo_00000" }
+				]
+			}
+		},
+		"bones": {
+			"mh": {
+				"translate": [
+					{ "y": 210.94 }
+				]
+			}
+		}
+	}
+}
+}

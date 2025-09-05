@@ -1,0 +1,48 @@
+
+ui_miss.png
+size: 512, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+chg
+  rotate: true
+  xy: 2, 166
+  size: 133, 109
+  orig: 150, 150
+  offset: 10, 28
+  index: -1
+good
+  rotate: true
+  xy: 113, 188
+  size: 111, 39
+  orig: 115, 43
+  offset: 2, 2
+  index: -1
+huan1_0
+  rotate: false
+  xy: 2, 44
+  size: 116, 120
+  orig: 128, 128
+  offset: 6, 4
+  index: -1
+miss
+  rotate: true
+  xy: 120, 92
+  size: 94, 39
+  orig: 98, 43
+  offset: 2, 2
+  index: -1
+perfect
+  rotate: false
+  xy: 2, 2
+  size: 145, 40
+  orig: 149, 44
+  offset: 2, 2
+  index: -1
+ts_0
+  rotate: false
+  xy: 2, 301
+  size: 188, 188
+  orig: 200, 200
+  offset: 4, 7
+  index: -1

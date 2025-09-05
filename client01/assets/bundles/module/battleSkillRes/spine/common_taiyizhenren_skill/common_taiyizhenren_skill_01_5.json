@@ -1,0 +1,737 @@
+{
+"skeleton": { "hash": "KgyeKYXOblDe+XF8KyvxAt1gOMU", "spine": "3.8.99", "images": "./images/", "audio": "F:/工作/项目3立绘/楚汉战斗/制作/关羽" },
+"bones": [
+	{ "name": "root", "rotation": -1.49 },
+	{ "name": "effect", "parent": "root" },
+	{ "name": "gongji", "parent": "effect" },
+	{ "name": "jineng", "parent": "effect" },
+	{ "name": "gongji_zidan", "parent": "gongji", "scaleX": 4, "scaleY": 4 },
+	{ "name": "jineng_hit", "parent": "jineng", "scaleX": 4, "scaleY": 4 },
+	{ "name": "dian", "parent": "jineng" },
+	{ "name": "dian2", "parent": "dian" },
+	{ "name": "dian3", "parent": "dian" },
+	{ "name": "dian4", "parent": "dian" },
+	{ "name": "dian5", "parent": "dian" },
+	{ "name": "d", "parent": "dian" },
+	{ "name": "HD", "parent": "jineng" },
+	{ "name": "1", "parent": "HD", "transform": "noScale" },
+	{ "name": "2", "parent": "1", "rotation": 5.88, "x": -21.21, "y": 67.87 },
+	{ "name": "HD2", "parent": "2", "rotation": -6.8, "scaleX": 0.2458, "scaleY": 0.2458 },
+	{
+		"name": "HD3",
+		"parent": "2",
+		"rotation": -6.8,
+		"x": -174.12,
+		"y": 214.09,
+		"scaleX": 0.2458,
+		"scaleY": 0.2458
+	},
+	{
+		"name": "HD4",
+		"parent": "2",
+		"rotation": -6.8,
+		"x": 218.59,
+		"y": 197.12,
+		"scaleX": 0.2458,
+		"scaleY": 0.2458
+	},
+	{ "name": "w", "parent": "HD", "x": 53.03, "y": 364.81, "scaleX": 3.8133, "scaleY": 3.8133 },
+	{ "name": "ljj", "parent": "2", "x": 14.15, "y": -69.69 },
+	{ "name": "w2", "parent": "HD", "x": 53.03, "y": 364.81, "scaleX": 3.8133, "scaleY": 3.8133 },
+	{ "name": "w3", "parent": "HD", "x": 53.03, "y": 364.81, "scaleX": 3.8133, "scaleY": 3.8133 }
+],
+"slots": [
+	{ "name": "effect/jineng/yw/2_8", "bone": "w2", "color": "ff9d00ff" },
+	{ "name": "effect/jineng/ld/xulishandian_0", "bone": "dian4" },
+	{ "name": "effect/jineng/zl_jn_hit/zl_jn_hit_00000", "bone": "jineng_hit" },
+	{ "name": "effect/gongji/zl_gj_zd_00000", "bone": "gongji_zidan" },
+	{ "name": "effect/jineng/ld/xulishandian_00000", "bone": "dian2", "blend": "additive" },
+	{ "name": "effect/jineng/ld/1_00093", "bone": "dian3", "blend": "additive" },
+	{ "name": "effect/jineng/ld/1_93", "bone": "dian5", "blend": "additive" },
+	{ "name": "effect/jineng/ld/0_00000", "bone": "d", "blend": "additive" },
+	{ "name": "effect/jineng/HD", "bone": "HD2", "color": "ff8900ff", "blend": "additive" },
+	{ "name": "effect/jineng/HD2", "bone": "HD3", "color": "ff8900ff", "blend": "additive" },
+	{ "name": "effect/jineng/HD3", "bone": "HD4", "color": "ff8900ff", "blend": "additive" },
+	{ "name": "lj1", "bone": "ljj", "attachment": "lj1" },
+	{ "name": "effect/jineng/yw/2_00008", "bone": "w", "color": "ff9d00ff", "blend": "additive" },
+	{ "name": "effect/jineng/yw/2_9", "bone": "w3", "color": "ff9d00ff", "blend": "additive" }
+],
+"path": [
+	{
+		"name": "lj1",
+		"bones": [ "HD2", "HD3", "HD4" ],
+		"target": "lj1",
+		"spacingMode": "percent",
+		"spacing": 0.6341,
+		"rotateMix": 0
+	}
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"effect/gongji/zl_gj_zd_00000": {
+				"effect/gongji/zl_gj_zd_00000": { "width": 114, "height": 40 }
+			},
+			"effect/jineng/HD": {
+				"effect/jineng/HD": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.5, 1, 0, 1, 0, 0.75, 0, 0.5, 0, 0.25, 0, 0, 0.5, 0, 1, 0, 1, 0.25, 1, 0.5, 1, 0.75, 0.5, 0.75, 0.5, 0.5, 0.5, 0.25 ],
+					"triangles": [ 0, 1, 11, 1, 12, 11, 11, 12, 10, 12, 13, 10, 10, 13, 9, 13, 14, 9, 9, 14, 8, 14, 7, 8, 1, 2, 12, 2, 3, 12, 12, 3, 13, 3, 4, 13, 13, 4, 14, 4, 5, 14, 14, 5, 7, 5, 6, 7 ],
+					"vertices": [ 324.63, -922.03, 6.63, -922.03, -311.37, -922.03, -311.37, -666.03, -311.37, -410.03, -311.37, -154.03, -311.37, 101.97, 6.63, 101.97, 324.63, 101.97, 324.63, -154.03, 324.63, -410.03, 324.63, -666.03, 6.63, -666.03, 6.63, -410.03, 6.63, -154.03 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 0 ],
+					"width": 437,
+					"height": 652
+				}
+			},
+			"effect/jineng/HD2": {
+				"effect/jineng/HD": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.5, 1, 0, 1, 0, 0.75, 0, 0.5, 0, 0.25, 0, 0, 0.5, 0, 1, 0, 1, 0.25, 1, 0.5, 1, 0.75, 0.5, 0.75, 0.5, 0.5, 0.5, 0.25 ],
+					"triangles": [ 0, 1, 11, 1, 12, 11, 11, 12, 10, 12, 13, 10, 10, 13, 9, 13, 14, 9, 9, 14, 8, 14, 7, 8, 1, 2, 12, 2, 3, 12, 12, 3, 13, 3, 4, 13, 13, 4, 14, 4, 5, 14, 14, 5, 7, 5, 6, 7 ],
+					"vertices": [ 324.63, -922.03, 6.63, -922.03, -311.37, -922.03, -311.37, -666.03, -311.37, -410.03, -311.37, -154.03, -311.37, 101.97, 6.63, 101.97, 324.63, 101.97, 324.63, -154.03, 324.63, -410.03, 324.63, -666.03, 6.63, -666.03, 6.63, -410.03, 6.63, -154.03 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 0 ],
+					"width": 437,
+					"height": 652
+				}
+			},
+			"effect/jineng/HD3": {
+				"effect/jineng/HD": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.5, 1, 0, 1, 0, 0.75, 0, 0.5, 0, 0.25, 0, 0, 0.5, 0, 1, 0, 1, 0.25, 1, 0.5, 1, 0.75, 0.5, 0.75, 0.5, 0.5, 0.5, 0.25 ],
+					"triangles": [ 0, 1, 11, 1, 12, 11, 11, 12, 10, 12, 13, 10, 10, 13, 9, 13, 14, 9, 9, 14, 8, 14, 7, 8, 1, 2, 12, 2, 3, 12, 12, 3, 13, 3, 4, 13, 13, 4, 14, 4, 5, 14, 14, 5, 7, 5, 6, 7 ],
+					"vertices": [ 324.63, -922.03, 6.63, -922.03, -311.37, -922.03, -311.37, -666.03, -311.37, -410.03, -311.37, -154.03, -311.37, 101.97, 6.63, 101.97, 324.63, 101.97, 324.63, -154.03, 324.63, -410.03, 324.63, -666.03, 6.63, -666.03, 6.63, -410.03, 6.63, -154.03 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 0 ],
+					"width": 437,
+					"height": 652
+				}
+			},
+			"effect/jineng/ld/1_00093": {
+				"effect/jineng/ld/1_00093": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00094": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00096": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00097": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00099": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00100": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00101": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00103": { "width": 123, "height": 144 }
+			},
+			"effect/jineng/ld/1_93": {
+				"effect/jineng/ld/1_00093": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00094": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00096": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00097": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00099": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00100": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00101": { "width": 123, "height": 144 },
+				"effect/jineng/ld/1_00103": { "width": 123, "height": 144 }
+			},
+			"effect/jineng/ld/0_00000": {
+				"effect/jineng/ld/0_00000": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00004": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00006": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00008": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00010": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00012": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00014": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00016": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00019": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00021": { "width": 251, "height": 251 },
+				"effect/jineng/ld/0_00025": { "width": 251, "height": 251 }
+			},
+			"effect/jineng/ld/xulishandian_0": {
+				"effect/jineng/ld/xulishandian_00000": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00001": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00002": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00003": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00004": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00005": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00007": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00009": { "width": 504, "height": 380 }
+			},
+			"effect/jineng/ld/xulishandian_00000": {
+				"effect/jineng/ld/xulishandian_00000": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00001": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00002": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00003": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00004": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00005": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00007": { "width": 504, "height": 380 },
+				"effect/jineng/ld/xulishandian_00009": { "width": 504, "height": 380 }
+			},
+			"effect/jineng/yw/2_00008": {
+				"effect/jineng/yw/2_00008": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.8, 1, 0.6, 1, 0.4, 1, 0.2, 1, 0, 1, 0, 0, 0.2, 0, 0.4, 0, 0.6, 0, 0.8, 0, 1, 0 ],
+					"triangles": [ 0, 1, 11, 1, 10, 11, 1, 2, 10, 2, 9, 10, 2, 3, 9, 3, 8, 9, 3, 4, 8, 4, 7, 8, 4, 5, 7, 5, 6, 7 ],
+					"vertices": [ 120, -52.5, 72, -52.5, 24, -52.5, -24, -52.5, -72, -52.5, -120, -52.5, -120, 52.5, -72, 52.5, -24, 52.5, 24, 52.5, 72, 52.5, 120, 52.5 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 0 ],
+					"width": 240,
+					"height": 105
+				},
+				"effect/jineng/yw/2_00010": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00012": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00014": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00016": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00018": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00020": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00022": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00024": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00026": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00028": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00030": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00032": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 }
+			},
+			"effect/jineng/yw/2_8": {
+				"effect/jineng/yw/2_00008": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.8, 1, 0.6, 1, 0.4, 1, 0.2, 1, 0, 1, 0, 0, 0.2, 0, 0.4, 0, 0.6, 0, 0.8, 0, 1, 0 ],
+					"triangles": [ 0, 1, 11, 1, 10, 11, 1, 2, 10, 2, 9, 10, 2, 3, 9, 3, 8, 9, 3, 4, 8, 4, 7, 8, 4, 5, 7, 5, 6, 7 ],
+					"vertices": [ 120, -52.5, 72, -52.5, 24, -52.5, -24, -52.5, -72, -52.5, -120, -52.5, -120, 52.5, -72, 52.5, -24, 52.5, 24, 52.5, 72, 52.5, 120, 52.5 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 0 ],
+					"width": 240,
+					"height": 105
+				},
+				"effect/jineng/yw/2_00010": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00012": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00014": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00016": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00018": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00020": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00022": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00024": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00026": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00028": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00030": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00032": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 }
+			},
+			"effect/jineng/yw/2_9": {
+				"effect/jineng/yw/2_00008": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0.8, 1, 0.6, 1, 0.4, 1, 0.2, 1, 0, 1, 0, 0, 0.2, 0, 0.4, 0, 0.6, 0, 0.8, 0, 1, 0 ],
+					"triangles": [ 0, 1, 11, 1, 10, 11, 1, 2, 10, 2, 9, 10, 2, 3, 9, 3, 8, 9, 3, 4, 8, 4, 7, 8, 4, 5, 7, 5, 6, 7 ],
+					"vertices": [ 120, -52.5, 72, -52.5, 24, -52.5, -24, -52.5, -72, -52.5, -120, -52.5, -120, 52.5, -72, 52.5, -24, 52.5, 24, 52.5, 72, 52.5, 120, 52.5 ],
+					"hull": 12,
+					"edges": [ 0, 2, 2, 4, 4, 6, 6, 8, 8, 10, 10, 12, 12, 14, 14, 16, 16, 18, 18, 20, 20, 22, 22, 0 ],
+					"width": 240,
+					"height": 105
+				},
+				"effect/jineng/yw/2_00010": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00012": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00014": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00016": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00018": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00020": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00022": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00024": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00026": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00028": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00030": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 },
+				"effect/jineng/yw/2_00032": { "type": "linkedmesh", "parent": "effect/jineng/yw/2_00008", "width": 240, "height": 105 }
+			},
+			"effect/jineng/zl_jn_hit/zl_jn_hit_00000": {
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00001": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00002": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00003": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00004": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00005": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00006": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00007": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00008": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00009": { "width": 300, "height": 300 },
+				"effect/jineng/zl_jn_hit/zl_jn_hit_00010": { "width": 300, "height": 300 }
+			},
+			"lj1": {
+				"lj1": {
+					"type": "path",
+					"closed": true,
+					"lengths": [ 468.96, 960.71, 1433.57, 1908.04 ],
+					"vertexCount": 12,
+					"vertices": [ -323.42, -126.01, -305.71, 33.6, -288.99, 184.32, -124.03, 324.78, 24.6, 314.35, 185.75, 303.05, 321.8, 122.99, 302.17, -38.13, 283.21, -193.72, 120.79, -328.3, -35.77, -308.38, -187, -289.14 ]
+				}
+			}
+		}
+	}
+],
+"animations": {
+	"common_taiyizhenren_skill_01_5": {
+		"slots": {
+			"effect/gongji/zl_gj_zd_00000": {
+				"attachment": [
+					{ "name": null }
+				]
+			},
+			"effect/jineng/HD": {
+				"attachment": [
+					{ "name": "effect/jineng/HD" }
+				]
+			},
+			"effect/jineng/HD2": {
+				"attachment": [
+					{ "name": "effect/jineng/HD" }
+				]
+			},
+			"effect/jineng/HD3": {
+				"attachment": [
+					{ "name": "effect/jineng/HD" }
+				]
+			},
+			"effect/jineng/yw/2_00008": {
+				"attachment": [
+					{ "name": "effect/jineng/yw/2_00032" },
+					{ "time": 0.0333, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 0.0667, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 0.1, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 0.1333, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 0.1667, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 0.2, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 0.2333, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 0.2667, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 0.3, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 0.3333, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 0.3667, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 0.4, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 0.4333, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 0.4667, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 0.5, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 0.5333, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 0.5667, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 0.6, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 0.6333, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 0.6667, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 0.7, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 0.7333, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 0.7667, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 0.8, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 0.8333, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 0.8667, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 0.9, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 0.9333, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 0.9667, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 1, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 1.0333, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 1.0667, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 1.1, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 1.1333, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 1.1667, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 1.2, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 1.2333, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 1.2667, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 1.3, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 1.3333, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 1.3667, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 1.4, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 1.4333, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 1.4667, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 1.5, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 1.5333, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 1.5667, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 1.6, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 1.6333, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 1.6667, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 1.7, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 1.7333, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 1.7667, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 1.8, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 1.8333, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 1.8667, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 1.9, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 1.9333, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 1.9667, "name": "effect/jineng/yw/2_00018" }
+				]
+			},
+			"effect/jineng/yw/2_8": {
+				"attachment": [
+					{ "name": "effect/jineng/yw/2_00008" },
+					{ "time": 0.0333, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 0.0667, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 0.1, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 0.1333, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 0.1667, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 0.2, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 0.2333, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 0.2667, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 0.3, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 0.3333, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 0.3667, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 0.4, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 0.4333, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 0.4667, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 0.5, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 0.5333, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 0.5667, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 0.6, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 0.6333, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 0.6667, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 0.7, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 0.7333, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 0.7667, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 0.8, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 0.8333, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 0.8667, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 0.9, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 0.9333, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 0.9667, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 1, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 1.0333, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 1.0667, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 1.1, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 1.1333, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 1.1667, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 1.2, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 1.2333, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 1.2667, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 1.3, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 1.3333, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 1.3667, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 1.4, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 1.4333, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 1.4667, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 1.5, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 1.5333, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 1.5667, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 1.6, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 1.6333, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 1.6667, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 1.7, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 1.7333, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 1.7667, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 1.8, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 1.8333, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 1.8667, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 1.9, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 1.9333, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 1.9667, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 2, "name": "effect/jineng/yw/2_00024" }
+				]
+			},
+			"effect/jineng/yw/2_9": {
+				"attachment": [
+					{ "name": "effect/jineng/yw/2_00032" },
+					{ "time": 0.0333, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 0.0667, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 0.1, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 0.1333, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 0.1667, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 0.2, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 0.2333, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 0.2667, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 0.3, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 0.3333, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 0.3667, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 0.4, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 0.4333, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 0.4667, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 0.5, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 0.5333, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 0.5667, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 0.6, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 0.6333, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 0.6667, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 0.7, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 0.7333, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 0.7667, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 0.8, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 0.8333, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 0.8667, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 0.9, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 0.9333, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 0.9667, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 1, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 1.0333, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 1.0667, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 1.1, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 1.1333, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 1.1667, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 1.2, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 1.2333, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 1.2667, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 1.3, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 1.3333, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 1.3667, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 1.4, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 1.4333, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 1.4667, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 1.5, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 1.5333, "name": "effect/jineng/yw/2_00018" },
+					{ "time": 1.5667, "name": "effect/jineng/yw/2_00016" },
+					{ "time": 1.6, "name": "effect/jineng/yw/2_00014" },
+					{ "time": 1.6333, "name": "effect/jineng/yw/2_00012" },
+					{ "time": 1.6667, "name": "effect/jineng/yw/2_00010" },
+					{ "time": 1.7, "name": "effect/jineng/yw/2_00008" },
+					{ "time": 1.7333, "name": "effect/jineng/yw/2_00032" },
+					{ "time": 1.7667, "name": "effect/jineng/yw/2_00030" },
+					{ "time": 1.8, "name": "effect/jineng/yw/2_00028" },
+					{ "time": 1.8333, "name": "effect/jineng/yw/2_00026" },
+					{ "time": 1.8667, "name": "effect/jineng/yw/2_00024" },
+					{ "time": 1.9, "name": "effect/jineng/yw/2_00022" },
+					{ "time": 1.9333, "name": "effect/jineng/yw/2_00020" },
+					{ "time": 1.9667, "name": "effect/jineng/yw/2_00018" }
+				]
+			}
+		},
+		"bones": {
+			"root": {
+				"rotate": [
+					{}
+				],
+				"translate": [
+					{}
+				],
+				"scale": [
+					{}
+				],
+				"shear": [
+					{}
+				]
+			},
+			"HD2": {
+				"scale": [
+					{ "time": 0.3333 }
+				]
+			},
+			"ljj": {
+				"rotate": [
+					{ "angle": -6.04 }
+				],
+				"translate": [
+					{ "x": 19.26, "y": 91.93 }
+				],
+				"scale": [
+					{ "y": 0.168 }
+				]
+			},
+			"w": {
+				"translate": [
+					{ "x": -32.68, "y": -375.33 }
+				],
+				"scale": [
+					{ "x": 0.873 }
+				]
+			},
+			"w2": {
+				"translate": [
+					{ "x": -39.04, "y": -292.61 }
+				],
+				"scale": [
+					{ "x": 0.83, "y": -0.771 }
+				]
+			},
+			"w3": {
+				"translate": [
+					{ "x": -32.68, "y": -375.33 }
+				],
+				"scale": [
+					{ "x": 0.873 }
+				]
+			},
+			"gongji_zidan": {
+				"translate": [
+					{ "x": -82.23 }
+				]
+			}
+		},
+		"path": {
+			"lj1": {
+				"position": [
+					{},
+					{ "time": 2, "position": 1 }
+				]
+			}
+		},
+		"deform": {
+			"default": {
+				"effect/jineng/HD": {
+					"effect/jineng/HD": [
+						{
+							"offset": 4,
+							"vertices": [ 567.4016, 4.44812, 614.7554, 0.48462, 610.0276, 0.40564, 610.1045, -4.32068, 600.8041, -13.93005, 52.00464, 0.83984, 0, 0, 0, 0, 0, 0, 0, 0, -56.80762, 3.80908, -90.05408, 12.72815, -33.39941, 18.37451 ],
+							"curve": 0.268,
+							"c2": 0.29,
+							"c3": 0.611,
+							"c4": 0.64
+						},
+						{
+							"time": 0.0667,
+							"offset": 4,
+							"vertices": [ 310.1502, -83.94707, 344.07928, -86.78693, 340.6918, -86.84351, 340.7469, -90.22993, 334.08313, -97.11507, 37.26146, 0.60175, 0, 0, 0, 0, 0, 0, 0, 0, -40.7028, 2.72922, -64.52398, 9.11975, -23.93077, 13.16538 ],
+							"curve": 0.305,
+							"c2": 0.33,
+							"c3": 0.645,
+							"c4": 0.67
+						},
+						{
+							"time": 0.1333,
+							"offset": 4,
+							"vertices": [ 107.93439, -37.14923, 130.15317, -39.00894, 127.93484, -39.046, 127.97092, -41.26363, 123.60709, -45.77242, 24.40101, 0.39406, 0, 0, 0, 0, 0, 0, 0, 0, -26.65461, 1.78725, -42.25412, 5.97215, -15.67128, 8.62147 ],
+							"curve": 0.329,
+							"c2": 0.34,
+							"c3": 0.664,
+							"c4": 0.68
+						},
+						{ "time": 0.3333, "curve": "stepped" },
+						{ "time": 0.8667, "curve": 0.25, "c3": 0.625, "c4": 0.5 },
+						{
+							"time": 1,
+							"vertices": [ -249.46155, -71.26465, 287.2185, 4.64819, 285.6399, 102.42798, 285.6399, 102.42798, 285.6399, 102.42798, 285.6399, 102.42798, 285.6399, 102.42798, 287.2185, 4.64819, -249.46155, -71.26465, -249.46155, -71.26465, -249.46155, -71.26465, -249.46155, -71.26465, 372.9707, -6.18945, 384.99475, 6.23071, 348.32867, 5.63721 ],
+							"curve": 0.258,
+							"c3": 0.619,
+							"c4": 0.45
+						},
+						{
+							"time": 1.1333,
+							"vertices": [ -385.49884, -48.73479, 187.65533, 3.03689, 579.6376, 58.9922, 649.92334, 60.12897, 658.80273, 78.60689, 619.0906, 77.96742, 585.98364, 46.87161, 175.47061, 2.83976, -397.6836, -48.93192, -394.6374, -48.88267, -391.59125, -48.83336, -388.54504, -48.7841, 238.8168, -3.86336, 243.37157, 3.9387, 217.14719, 3.51422 ],
+							"curve": 0.363,
+							"c2": 0.44,
+							"c3": 0.755
+						},
+						{
+							"time": 1.3333,
+							"vertices": [ -619.2717, -10.01843, 16.56128, 0.26794, 652.39526, 10.55432, 644.11426, 10.42041, 635.8335, 10.28638, 627.55237, 10.15247, 619.2716, 10.01843, -16.56226, -0.26794, -652.3954, -10.55432, -644.1144, -10.42041, -635.8336, -10.28638, -627.55273, -10.15247, 8.2804, 0.13391, -4.0E-4, 0, -8.28125, -0.13403 ]
+						}
+					]
+				},
+				"effect/jineng/HD2": {
+					"effect/jineng/HD": [
+						{ "time": 0.5, "curve": "stepped" },
+						{ "time": 0.6667, "curve": 0.25, "c3": 0.75 },
+						{
+							"time": 0.8333,
+							"vertices": [ -158.8866, -2.56824, -158.8866, -2.56824, 476.95422, -10.61169, 458.52295, -4.80066, 476.65863, 7.71838, 458.62207, -10.91028, 476.85516, -4.49988, -158.8866, -2.56824, -165.09662, 3.44763, -158.8866, -2.56824, -158.8866, -2.56824, -158.8866, -2.56824, -311.76074, 1.07312, -342.11853, -11.63782, -287.71228, 25.9137 ],
+							"curve": 0.305,
+							"c3": 0.64,
+							"c4": 0.36
+						},
+						{
+							"time": 1,
+							"vertices": [ -532.645, 3.60939, -105.02299, -1.69747, 529.827, 56.99679, 514.512, 60.98265, 524.5376, 69.61713, 509.4961, 56.66643, 519.58923, 61.06772, -115.19211, -1.862, -515.476, -59.11298, -613.20807, -22.14492, -672.07294, -4.76026, -620.24677, -28.37097, -213.50612, 0.78481, -237.08615, -8.06494, -201.92523, 17.91688 ],
+							"curve": 0.314,
+							"c2": 0.24,
+							"c3": 0.649,
+							"c4": 0.58
+						},
+						{
+							"time": 1.1667,
+							"vertices": [ -619.2718, -10.01831, 16.56133, 0.26807, 652.3952, 10.55444, 644.1143, 10.42041, 635.8334, 10.28638, 627.5525, 10.15234, 619.27167, 10.01855, -16.56213, -0.26782, -652.3953, -10.5542, -644.1144, -10.42041, -635.8336, -10.28638, -627.5527, -10.15234, 8.28044, 0.13403, -4.0E-4, 0, -8.28128, -0.13403 ],
+							"curve": "stepped"
+						},
+						{
+							"time": 1.5,
+							"vertices": [ -619.2718, -10.01831, 16.56133, 0.26807, 652.3952, 10.55444, 644.1143, 10.42041, 635.8334, 10.28638, 627.5525, 10.15234, 619.27167, 10.01855, -16.56213, -0.26782, -652.3953, -10.5542, -644.1144, -10.42041, -635.8336, -10.28638, -627.5527, -10.15234, 8.28044, 0.13403, -4.0E-4, 0, -8.28128, -0.13403 ]
+						},
+						{
+							"time": 1.6667,
+							"vertices": [ -612.59924, -9.9082, 65.46619, 1.06104, 23.85852, -17.94189, 35.69641, -11.64124, 5.89899, 0.10242, 18.13318, -18.03625, -11.56378, -12.40125, 30.14258, 0.48975, -641.0987, -4.25305, -639.0918, -10.33704, -630.261, -10.19385, -621.4298, -10.05127, 229.60608, 9.83142, 255.58752, -1.96826, 183.85791, 33.54285 ],
+							"curve": 0.318,
+							"c3": 0.652,
+							"c4": 0.34
+						},
+						{
+							"time": 1.8333,
+							"vertices": [ -152.86243, -2.45838, 47.02926, 0.76222, 17.13936, -12.88901, 25.6434, -8.36277, 4.23768, 0.07357, 13.02642, -12.95679, -8.30713, -8.90874, 21.65367, 0.35182, -166.92764, -16.62914, -74.11716, -1.18673, -67.77332, -1.08387, -79.76248, -1.27698, 97.72124, 5.98074, 115.99124, 21.94909, 107.53641, 29.81289 ],
+							"curve": 0.321,
+							"c2": 0.23,
+							"c3": 0.654,
+							"c4": 0.57
+						},
+						{ "time": 2 }
+					]
+				},
+				"effect/jineng/HD3": {
+					"effect/jineng/HD": [
+						{ "curve": "stepped" },
+						{ "time": 0.3333, "curve": 0.337, "c2": 0.38, "c3": 0.678, "c4": 0.72 },
+						{
+							"time": 0.5,
+							"vertices": [ -516.8136, -87.82274, 0, 0, -1.58179, 97.77625, -1.58179, 97.77625, -1.58179, 97.77625, -1.58179, 97.77625, -1.58179, 97.77625, 0, 0, -516.8136, -87.82274, -516.8136, -87.82274, -516.8136, -87.82274, -516.8136, -87.82274, 30.55849, -4.58686, 60.87052, 6.06559, 40.63504, 0.65738 ],
+							"curve": 0.336,
+							"c2": 0.34,
+							"c3": 0.669,
+							"c4": 0.68
+						},
+						{
+							"time": 0.6667,
+							"vertices": [ -569.42236, -47.87301, 8.50357, 0.13752, 438.10147, 54.66851, 476.7263, 49.17837, 484.49915, 61.5291, 449.69165, 60.96693, 421.09363, 54.39335, -8.50411, -0.13764, -586.43024, -48.14817, -582.17816, -48.07935, -577.9263, -48.01059, -573.6743, -47.94177, 61.99773, -7.58576, 66.0849, 15.76319, 15.32176, 12.4705 ],
+							"curve": 0.336,
+							"c2": 0.35,
+							"c3": 0.67,
+							"c4": 0.68
+						},
+						{
+							"time": 0.8333,
+							"vertices": [ -619.2719, -10.01855, 16.56116, 0.26782, 652.3952, 10.5542, 644.1142, 10.42029, 635.8333, 10.28625, 627.5524, 10.15234, 619.27155, 10.01831, -16.56219, -0.26807, -652.3956, -10.55444, -644.1145, -10.42041, -635.8337, -10.2865, -627.5528, -10.15247, 8.28046, 0.13391, -4.3E-4, -1.2E-4, -8.28137, -0.13403 ],
+							"curve": "stepped"
+						},
+						{
+							"time": 1.3333,
+							"vertices": [ -619.2719, -10.01855, 16.56116, 0.26782, 652.3952, 10.5542, 644.1142, 10.42029, 635.8333, 10.28625, 627.5524, 10.15234, 619.27155, 10.01831, -16.56219, -0.26807, -652.3956, -10.55444, -644.1145, -10.42041, -635.8337, -10.2865, -627.5528, -10.15247, 8.28046, 0.13391, -4.3E-4, -1.2E-4, -8.28137, -0.13403 ],
+							"curve": 0.216,
+							"c2": 0.4,
+							"c3": 0.75
+						},
+						{
+							"time": 1.5,
+							"vertices": [ -149.5299, 174.84949, -146.66345, -2.37024, 313.04858, -80.50439, 313.04858, -80.50439, 313.04858, -80.50439, 313.04858, -80.50439, 313.04858, -80.50439, -146.66345, -2.37024, -149.5299, 174.84949, -149.5299, 174.84949, -149.5299, 174.84949, -149.5299, 174.84949, -213.68665, -15.67773, -231.92017, -22.08594, -238.328, -3.85107 ],
+							"curve": 0.265,
+							"c2": 0.31,
+							"c3": 0.608,
+							"c4": 0.65
+						},
+						{
+							"time": 1.6667,
+							"vertices": [ -66.95448, 78.29174, 13.67241, 6.33493, 182.55164, -10.91191, 103.4071, -30.52959, 91.28387, -36.83818, 91.28387, -36.83818, 134.05994, -36.14629, -65.67097, -1.06131, -66.95448, 78.29174, -66.95448, 78.29174, -66.95448, 78.29174, -66.95448, 78.29174, -34.76942, 6.19049, -103.84608, -9.88934, -106.71529, -1.72438 ],
+							"curve": 0.303,
+							"c2": 0.33,
+							"c3": 0.644,
+							"c4": 0.68
+						},
+						{ "time": 1.8333 }
+					]
+				}
+			}
+		},
+		"drawOrder": [
+			{
+				"offsets": [
+					{ "slot": "effect/jineng/HD3", "offset": -9 }
+				]
+			},
+			{
+				"time": 0.2333,
+				"offsets": [
+					{ "slot": "effect/jineng/HD", "offset": -6 },
+					{ "slot": "effect/jineng/HD3", "offset": -9 }
+				]
+			},
+			{
+				"time": 0.5,
+				"offsets": [
+					{ "slot": "effect/jineng/HD", "offset": -7 },
+					{ "slot": "effect/jineng/HD3", "offset": 3 }
+				]
+			},
+			{
+				"time": 0.8667,
+				"offsets": [
+					{ "slot": "effect/jineng/HD", "offset": 5 },
+					{ "slot": "effect/jineng/HD2", "offset": -8 },
+					{ "slot": "effect/jineng/HD3", "offset": 2 }
+				]
+			},
+			{
+				"time": 1.6333,
+				"offsets": [
+					{ "slot": "effect/jineng/HD", "offset": 4 },
+					{ "slot": "effect/jineng/HD2", "offset": 4 },
+					{ "slot": "effect/jineng/HD3", "offset": -9 }
+				]
+			}
+		]
+	}
+}
+}

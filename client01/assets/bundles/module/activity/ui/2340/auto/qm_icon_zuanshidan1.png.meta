@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "8352fa33-27e0-45b0-b168-e2bb8a7ad177",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 88,
+  "height": 88,
+  "platformSettings": {},
+  "subMetas": {
+    "qm_icon_zuanshidan1": {
+      "ver": "1.0.6",
+      "uuid": "8d1835cf-d059-43f0-8400-c087bab9d9dd",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "8352fa33-27e0-45b0-b168-e2bb8a7ad177",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -13,
+      "trimX": 3,
+      "trimY": 28,
+      "width": 82,
+      "height": 58,
+      "rawWidth": 88,
+      "rawHeight": 88,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

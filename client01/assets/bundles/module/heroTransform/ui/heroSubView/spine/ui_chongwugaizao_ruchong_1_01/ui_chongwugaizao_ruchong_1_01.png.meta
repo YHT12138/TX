@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "2b5556d8-5d2a-4ed4-a6f7-701e9fd44d78",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "ui_chongwugaizao_ruchong_1_01": {
+      "ver": "1.0.6",
+      "uuid": "9eb2646a-caab-4e08-8373-6d4fc1fb9755",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "2b5556d8-5d2a-4ed4-a6f7-701e9fd44d78",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -2.5,
+      "offsetY": -8,
+      "trimX": 2,
+      "trimY": 23,
+      "width": 503,
+      "height": 482,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

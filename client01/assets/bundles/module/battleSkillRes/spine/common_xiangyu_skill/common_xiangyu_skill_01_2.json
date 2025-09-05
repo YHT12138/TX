@@ -1,0 +1,47 @@
+{
+"skeleton": { "hash": "nzGXA2xXJJx47JOJCBGB/nlyCF8", "spine": "3.8.99", "images": "../3个通用受击特效/斩击/", "audio": "E:/qtal/1/4.10版本角色提交/3个通用受击特效/斩击" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "zj1", "parent": "root", "scaleX": 2, "scaleY": 2 }
+],
+"slots": [
+	{ "name": "images/zhanji_hit_00000", "bone": "zj1" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/zhanji_hit_00000": {
+				"images/zhanji_hit_00000": { "width": 560, "height": 360 },
+				"images/zhanji_hit_00002": { "width": 560, "height": 360 },
+				"images/zhanji_hit_00004": { "width": 560, "height": 360 },
+				"images/zhanji_hit_00006": { "width": 560, "height": 360 },
+				"images/zhanji_hit_00008": { "width": 560, "height": 360 }
+			}
+		}
+	}
+],
+"animations": {
+	"common_xiangyu_skill_01_2": {
+		"slots": {
+			"images/zhanji_hit_00000": {
+				"attachment": [
+					{ "name": "images/zhanji_hit_00000" },
+					{ "time": 0.0667, "name": "images/zhanji_hit_00002" },
+					{ "time": 0.1333, "name": "images/zhanji_hit_00004" },
+					{ "time": 0.2, "name": "images/zhanji_hit_00006" },
+					{ "time": 0.2667, "name": "images/zhanji_hit_00008" },
+					{ "time": 0.3333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"zj1": {
+				"rotate": [
+					{ "angle": 35 }
+				]
+			}
+		}
+	}
+}
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "a099a3b8-1390-4a4e-ac07-62b9a7c436e8",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 150,
+  "height": 150,
+  "platformSettings": {},
+  "subMetas": {
+    "common_icon_tangyuan2": {
+      "ver": "1.0.6",
+      "uuid": "af1da1bb-161c-4de9-b871-39d19af47b69",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "a099a3b8-1390-4a4e-ac07-62b9a7c436e8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -0.5,
+      "trimX": 22,
+      "trimY": 19,
+      "width": 106,
+      "height": 113,
+      "rawWidth": 150,
+      "rawHeight": 150,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

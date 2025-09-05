@@ -1,0 +1,57 @@
+{
+"skeleton": { "hash": "nPB48JPMb4W0uHze7BREJyS3qyY", "spine": "3.8.99", "images": "", "audio": "" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "hit1", "parent": "root" }
+],
+"slots": [
+	{ "name": "images/fk_hit_00028", "bone": "hit1" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"images/fk_hit_00028": {
+				"images/fk_hit_00028": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 },
+				"images/fk_hit_00029": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 },
+				"images/fk_hit_00030": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 },
+				"images/fk_hit_00031": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 },
+				"images/fk_hit_00032": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 },
+				"images/fk_hit_00033": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 },
+				"images/fk_hit_00034": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 },
+				"images/fk_hit_00035": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 },
+				"images/fk_hit_00036": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 },
+				"images/fk_hit_00037": { "x": 0.5, "y": 0.5, "width": 363, "height": 183 }
+			}
+		}
+	}
+],
+"animations": {
+	"animation": {
+		"slots": {
+			"images/fk_hit_00028": {
+				"attachment": [
+					{ "name": "images/fk_hit_00028" },
+					{ "time": 0.0333, "name": "images/fk_hit_00029" },
+					{ "time": 0.0667, "name": "images/fk_hit_00030" },
+					{ "time": 0.1, "name": "images/fk_hit_00031" },
+					{ "time": 0.1333, "name": "images/fk_hit_00032" },
+					{ "time": 0.1667, "name": "images/fk_hit_00033" },
+					{ "time": 0.2, "name": "images/fk_hit_00034" },
+					{ "time": 0.2333, "name": "images/fk_hit_00035" },
+					{ "time": 0.2667, "name": "images/fk_hit_00036" },
+					{ "time": 0.3, "name": "images/fk_hit_00037" },
+					{ "time": 0.3333, "name": null }
+				]
+			}
+		},
+		"bones": {
+			"hit1": {
+				"rotate": [
+					{ "angle": 50 }
+				]
+			}
+		}
+	}
+}
+}
